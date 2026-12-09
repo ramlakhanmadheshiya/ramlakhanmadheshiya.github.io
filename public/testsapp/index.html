@@ -37,6 +37,29 @@
   <h1>Test apps</h1>
   <p class="lead">Download and install directly on any Android phone. Installing a newer version updates the app and keeps its data.</p>
 
+  <section class="card" id="thinktounlock">
+    <div class="head">
+      <img src="thinktounlock/icon.png" alt="">
+      <div>
+        <p class="name">ThinkToUnlock</p>
+        <p class="meta" id="ttu-meta">Android · loading version…</p>
+      </div>
+    </div>
+    <p class="desc">Offline parental app blocker and brain-training launcher. Earn screen time via 16 offline brain games (1m / 3m / 5m) with PIN, Recovery Key, Fingerprint, Strict Focus Windows, and Timed Emergency Reset.</p>
+    <div class="buttons">
+      <a class="btn primary" id="ttu-apk" href="thinktounlock/ThinkToUnlock-1.0.0.apk" download>⬇ Download APK</a>
+    </div>
+    <details>
+      <summary>How to install &amp; set up on Android</summary>
+      <ol>
+        <li>Tap <b>Download APK</b> and open the downloaded file (allow <b>Install unknown apps</b> if asked).</li>
+        <li>Open <b>ThinkToUnlock</b>, set your <b>Parent PIN</b>, share/save your <b>Recovery Key</b> (never saved to Gallery), and set a <b>Security Question</b> + <b>Emergency Reset Delay</b> (48h recommended).</li>
+        <li>In Android/app <b>Settings</b>, enable <b>Usage Access</b>, <b>Display Over Apps</b>, <b>Device Admin</b>, and <b>Accessibility</b>. On Android 13–15 sideloaded installs, if Accessibility is grayed out, open Android <b>Settings › Apps › ThinkToUnlock › ⋮ › Allow restricted settings</b> first.</li>
+      </ol>
+      <p class="note">100% offline, standalone release APK (arm64-v8a + armeabi-v7a).</p>
+    </details>
+  </section>
+
   <section class="card" id="paytrack">
     <div class="head">
       <img src="paytrack/icon.png" alt="">
@@ -70,6 +93,11 @@
   </section>
 </main>
 <script>
+  fetch("thinktounlock/version.json", {cache: "no-store"}).then(r => r.json()).then(v => {
+    document.getElementById("ttu-meta").textContent = "Android · version " + v.version + " · " + v.size_mb + " MB · " + v.date;
+    document.getElementById("ttu-apk").href = "thinktounlock/" + (v.apk || "ThinkToUnlock-1.0.0.apk");
+  }).catch(() => { document.getElementById("ttu-meta").textContent = "Android"; });
+
   fetch("paytrack/version.json", {cache: "no-store"}).then(r => r.json()).then(v => {
     document.getElementById("pt-meta").textContent = "Android · version " + v.version + " · " + v.size_mb + " MB · " + v.date;
     // The file name has the version in it, so the download is always this version.
