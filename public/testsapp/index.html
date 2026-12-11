@@ -35,7 +35,7 @@
 <body>
 <main>
   <h1>Test apps</h1>
-  <p class="lead">Download and install directly on any Android phone. Installing a newer version updates the app and keeps its data.</p>
+  <p class="lead">Download an Android test build or open an available web edition on your phone.</p>
 
   <section class="card" id="thinktounlock">
     <div class="head">
@@ -97,12 +97,13 @@
       <img src="mbbs-pocket/icon.png" alt="">
       <div>
         <p class="name">MBBS Pocket</p>
-        <p class="meta" id="mbbs-meta">Android 8+ · version 0.1.0 · 24.7 MB</p>
+        <p class="meta" id="mbbs-meta">Android 8+ and web · version 0.2.0 · 40.9 MB</p>
       </div>
     </div>
-    <p class="desc">Offline shoulder and upper-arm study pack with anatomy notes, a 3D atlas, practice questions and timed tests.</p>
+    <p class="desc">MBBS study library, full-body 3D anatomy, and timed tests with saved results. Open the web edition in Safari on iPhone.</p>
     <div class="buttons">
-      <a class="btn primary" id="mbbs-apk" href="mbbs-pocket/MBBS-Pocket-0.1.0.apk" download>⬇ Download APK</a>
+      <a class="btn primary" href="mbbs-pocket/web/">Open web app</a>
+      <a class="btn secondary" id="mbbs-apk" href="mbbs-pocket/MBBS-Pocket-0.2.0.apk" download>⬇ Download Android APK</a>
     </div>
     <details>
       <summary>How to install on Android</summary>
@@ -129,7 +130,7 @@
     if (!r.ok) throw new Error("Version unavailable");
     return r.json();
   }).then(v => {
-    document.getElementById("mbbs-meta").textContent = "Android 8+ · version " + v.version + " · " + v.size_mb + " MB · " + v.date;
+    document.getElementById("mbbs-meta").textContent = "Android 8+ and web · version " + v.version + " · " + v.size_mb + " MB · " + v.date;
     document.getElementById("mbbs-apk").href = "mbbs-pocket/" + v.apk;
   }).catch(() => {});
 </script>

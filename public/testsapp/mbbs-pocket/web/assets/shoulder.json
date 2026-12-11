@@ -1,0 +1,614 @@
+{
+  "lessons": [
+    {
+      "id": "bones",
+      "title": "Bones & landmarks",
+      "category": "Osteology",
+      "summary": "The clavicle holds the shoulder away from the chest. The scapula provides a mobile socket, and the humerus forms the arm side of the joint.",
+      "sections": [
+        {
+          "title": "Clavicle",
+          "body": "Trace it from the sternoclavicular joint medially to the acromioclavicular joint laterally. It transmits forces from the upper limb to the axial skeleton."
+        },
+        {
+          "title": "Scapula",
+          "body": "The scapular spine separates the supraspinous and infraspinous fossae. Follow the spine laterally to the acromion. The coracoid projects anteriorly. The shallow glenoid cavity faces laterally."
+        },
+        {
+          "title": "Humerus",
+          "body": "The head articulates with the glenoid. The greater tubercle accepts three rotator cuff insertions and the lesser tubercle accepts subscapularis. The intertubercular groove carries the tendon of the long head of biceps."
+        },
+        {
+          "title": "Clinical link",
+          "body": "The axillary nerve passes near the surgical neck. A fracture here may weaken deltoid and reduce sensation over the upper lateral arm."
+        }
+      ]
+    },
+    {
+      "id": "cuff",
+      "title": "Rotator cuff",
+      "category": "Muscles",
+      "summary": "The cuff keeps the head of the humerus centered in the glenoid as larger muscles move the arm.",
+      "sections": [
+        {
+          "title": "Supraspinatus",
+          "body": "From the supraspinous fossa to the superior facet of the greater tubercle. It contributes to initiating abduction. Suprascapular nerve."
+        },
+        {
+          "title": "Infraspinatus and teres minor",
+          "body": "Both externally rotate the arm. Infraspinatus inserts on the middle facet of the greater tubercle and uses the suprascapular nerve. Teres minor inserts on the inferior facet and uses the axillary nerve."
+        },
+        {
+          "title": "Subscapularis",
+          "body": "From the anterior scapula to the lesser tubercle. It internally rotates the arm and is supplied by the upper and lower subscapular nerves."
+        },
+        {
+          "title": "Study in 3D",
+          "body": "Hide the deltoid and rotate the model. Locate the supraspinous and infraspinous fossae posteriorly, then look anteriorly for subscapularis."
+        }
+      ]
+    },
+    {
+      "id": "arm",
+      "title": "Deltoid & arm muscles",
+      "category": "Muscles",
+      "summary": "Compare the main movers at the shoulder with flexors and extensors at the elbow.",
+      "sections": [
+        {
+          "title": "Deltoid",
+          "body": "Attaches proximally to the lateral clavicle, acromion and scapular spine. All three parts converge on the deltoid tuberosity. Middle fibers abduct the arm. Anterior fibers assist flexion and posterior fibers assist extension. Axillary nerve."
+        },
+        {
+          "title": "Biceps brachii",
+          "body": "The long head begins at the supraglenoid region and the short head begins at the coracoid. The tendon inserts at the radial tuberosity. Biceps flexes the elbow and supinates the forearm. Musculocutaneous nerve."
+        },
+        {
+          "title": "Brachialis",
+          "body": "The brachialis runs from the anterior humerus to the ulna and flexes the elbow in any forearm position. It receives its main supply from the musculocutaneous nerve."
+        },
+        {
+          "title": "Triceps brachii",
+          "body": "Its long head begins at the infraglenoid tubercle. All three heads converge on the olecranon and extend the elbow. Radial nerve."
+        }
+      ]
+    },
+    {
+      "id": "nerves",
+      "title": "Nerves & clinical anatomy",
+      "category": "Clinical anatomy",
+      "summary": "Pair each nerve with its muscles and a landmark you can find on the model.",
+      "sections": [
+        {
+          "title": "Axillary nerve",
+          "body": "Supplies deltoid and teres minor. It travels with the posterior circumflex humeral artery through the quadrangular space and around the surgical neck."
+        },
+        {
+          "title": "Suprascapular nerve",
+          "body": "Passes through the suprascapular notch beneath the superior transverse scapular ligament and supplies supraspinatus and infraspinatus."
+        },
+        {
+          "title": "Musculocutaneous nerve",
+          "body": "Typically pierces coracobrachialis, supplies the anterior arm compartment and continues as the lateral cutaneous nerve of the forearm."
+        },
+        {
+          "title": "Radial nerve",
+          "body": "Supplies triceps and passes along the posterior humerus in the radial groove. A lesion there can affect wrist and finger extension."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "s1",
+      "topic": "bones",
+      "prompt": "Which structure articulates with the humeral head?",
+      "options": [
+        "Glenoid cavity",
+        "Coracoid process",
+        "Acromion",
+        "Scapular spine"
+      ],
+      "answer": 0,
+      "explanation": "The lateral glenoid cavity forms the shallow socket of the glenohumeral joint."
+    },
+    {
+      "id": "s2",
+      "topic": "bones",
+      "prompt": "The scapular spine continues laterally as the…",
+      "options": [
+        "Coracoid",
+        "Acromion",
+        "Glenoid labrum",
+        "Lesser tubercle"
+      ],
+      "answer": 1,
+      "explanation": "The acromion is the lateral continuation of the scapular spine."
+    },
+    {
+      "id": "s3",
+      "topic": "bones",
+      "prompt": "Which tendon runs in the intertubercular groove?",
+      "options": [
+        "Triceps long head",
+        "Biceps short head",
+        "Biceps long head",
+        "Brachialis"
+      ],
+      "answer": 2,
+      "explanation": "The long head of biceps traverses the groove between the two humeral tubercles."
+    },
+    {
+      "id": "s4",
+      "topic": "bones",
+      "prompt": "The coracoid projects anteriorly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The coracoid is a hook-like anterior projection of the scapula."
+    },
+    {
+      "id": "s5",
+      "topic": "bones",
+      "prompt": "The clavicle articulates medially with the acromion.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The clavicle meets the sternum medially and the acromion laterally."
+    },
+    {
+      "id": "s6",
+      "topic": "bones",
+      "prompt": "Name the two fossae separated by the scapular spine.",
+      "options": [],
+      "answer": 0,
+      "explanation": "The supraspinous fossa lies above the spine and the infraspinous fossa lies below it."
+    },
+    {
+      "id": "s7",
+      "topic": "bones",
+      "prompt": "Which landmark lies on the proximal humerus?",
+      "options": [
+        "Coracoid",
+        "Olecranon",
+        "Greater tubercle",
+        "Radial tuberosity"
+      ],
+      "answer": 2,
+      "explanation": "The greater tubercle is a proximal humeral prominence. The other choices belong to the scapula, ulna and radius."
+    },
+    {
+      "id": "s8",
+      "topic": "bones",
+      "prompt": "The glenoid lies on the lateral side of the scapula.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The lateral glenoid receives the humeral head."
+    },
+    {
+      "id": "s9",
+      "topic": "cuff",
+      "prompt": "Which cuff muscle inserts on the lesser tubercle?",
+      "options": [
+        "Teres minor",
+        "Supraspinatus",
+        "Infraspinatus",
+        "Subscapularis"
+      ],
+      "answer": 3,
+      "explanation": "Subscapularis inserts on the lesser tubercle. The other three cuff tendons insert on the greater tubercle."
+    },
+    {
+      "id": "s10",
+      "topic": "cuff",
+      "prompt": "Which nerve supplies both supra- and infraspinatus?",
+      "options": [
+        "Axillary",
+        "Suprascapular",
+        "Musculocutaneous",
+        "Radial"
+      ],
+      "answer": 1,
+      "explanation": "The suprascapular nerve supplies both muscles."
+    },
+    {
+      "id": "s11",
+      "topic": "cuff",
+      "prompt": "Which cuff muscle is located on the anterior surface of the scapula?",
+      "options": [
+        "Infraspinatus",
+        "Teres minor",
+        "Subscapularis",
+        "Supraspinatus"
+      ],
+      "answer": 2,
+      "explanation": "The subscapularis occupies the anterior subscapular fossa."
+    },
+    {
+      "id": "s12",
+      "topic": "cuff",
+      "prompt": "Teres minor assists external rotation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Teres minor and infraspinatus both externally rotate the arm."
+    },
+    {
+      "id": "s13",
+      "topic": "cuff",
+      "prompt": "The deltoid is a rotator cuff muscle.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "The cuff consists of supraspinatus, infraspinatus, teres minor and subscapularis."
+    },
+    {
+      "id": "s14",
+      "topic": "cuff",
+      "prompt": "Name the four rotator cuff muscles.",
+      "options": [],
+      "answer": 0,
+      "explanation": "Supraspinatus, infraspinatus, teres minor and subscapularis."
+    },
+    {
+      "id": "s15",
+      "topic": "cuff",
+      "prompt": "What is a shared role of all four cuff muscles?",
+      "options": [
+        "Elbow extension",
+        "Forearm supination",
+        "Centering the humeral head",
+        "Elevating the clavicle"
+      ],
+      "answer": 2,
+      "explanation": "The cuff stabilizes the humeral head in the glenoid during motion."
+    },
+    {
+      "id": "s16",
+      "topic": "cuff",
+      "prompt": "Which nerve supplies teres minor?",
+      "options": [
+        "Axillary",
+        "Radial",
+        "Suprascapular",
+        "Median"
+      ],
+      "answer": 0,
+      "explanation": "Teres minor and deltoid are both supplied by the axillary nerve."
+    },
+    {
+      "id": "s17",
+      "topic": "arm",
+      "prompt": "Where does the distal biceps tendon attach?",
+      "options": [
+        "Ulnar tuberosity",
+        "Radial tuberosity",
+        "Greater tubercle",
+        "Olecranon"
+      ],
+      "answer": 1,
+      "explanation": "Biceps inserts at the radial tuberosity, helping it supinate the forearm."
+    },
+    {
+      "id": "s18",
+      "topic": "arm",
+      "prompt": "Which muscle is a strong elbow flexor in any forearm position?",
+      "options": [
+        "Teres minor",
+        "Triceps",
+        "Deltoid",
+        "Brachialis"
+      ],
+      "answer": 3,
+      "explanation": "Brachialis inserts on the ulna and flexes regardless of forearm rotation."
+    },
+    {
+      "id": "s19",
+      "topic": "arm",
+      "prompt": "Where does the long head of triceps originate?",
+      "options": [
+        "Coracoid",
+        "Infraglenoid tubercle",
+        "Supraglenoid region",
+        "Deltoid tuberosity"
+      ],
+      "answer": 1,
+      "explanation": "The long head of triceps begins inferior to the glenoid."
+    },
+    {
+      "id": "s20",
+      "topic": "arm",
+      "prompt": "Biceps brachii supinates the forearm.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Biceps is a supinator as well as an elbow flexor."
+    },
+    {
+      "id": "s21",
+      "topic": "arm",
+      "prompt": "The triceps tendon inserts on the olecranon.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The triceps heads share an insertion on the olecranon of the ulna."
+    },
+    {
+      "id": "s22",
+      "topic": "arm",
+      "prompt": "Describe the three proximal attachments of deltoid.",
+      "options": [],
+      "answer": 0,
+      "explanation": "Lateral clavicle, acromion and scapular spine. The fibers converge on the deltoid tuberosity."
+    },
+    {
+      "id": "s23",
+      "topic": "arm",
+      "prompt": "Which part of the deltoid mainly abducts the arm?",
+      "options": [
+        "Anterior fibers",
+        "Middle fibers",
+        "Posterior fibers",
+        "All fibers primarily extend"
+      ],
+      "answer": 1,
+      "explanation": "The middle or acromial fibers primarily abduct the arm."
+    },
+    {
+      "id": "s24",
+      "topic": "arm",
+      "prompt": "The short head of biceps begins at the coracoid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "The short head attaches to the coracoid process."
+    },
+    {
+      "id": "s25",
+      "topic": "nerves",
+      "prompt": "Which nerve is at risk near the surgical neck?",
+      "options": [
+        "Median",
+        "Ulnar",
+        "Axillary",
+        "Musculocutaneous"
+      ],
+      "answer": 2,
+      "explanation": "The axillary nerve winds near the surgical neck and supplies deltoid and teres minor."
+    },
+    {
+      "id": "s26",
+      "topic": "nerves",
+      "prompt": "Which nerve typically pierces coracobrachialis?",
+      "options": [
+        "Radial",
+        "Musculocutaneous",
+        "Axillary",
+        "Ulnar"
+      ],
+      "answer": 1,
+      "explanation": "The musculocutaneous nerve typically pierces coracobrachialis before supplying the rest of the anterior arm compartment."
+    },
+    {
+      "id": "s27",
+      "topic": "nerves",
+      "prompt": "Which nerve travels in the radial groove?",
+      "options": [
+        "Radial",
+        "Suprascapular",
+        "Axillary",
+        "Median"
+      ],
+      "answer": 0,
+      "explanation": "The radial nerve runs along the posterior humerus in the radial groove."
+    },
+    {
+      "id": "s28",
+      "topic": "nerves",
+      "prompt": "The axillary nerve passes through the quadrangular space.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "It travels through the quadrangular space with the posterior circumflex humeral artery."
+    },
+    {
+      "id": "s29",
+      "topic": "nerves",
+      "prompt": "The suprascapular nerve passes above the superior transverse scapular ligament at the notch.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "At the notch the nerve passes beneath the ligament."
+    },
+    {
+      "id": "s30",
+      "topic": "nerves",
+      "prompt": "What two muscles does the axillary nerve supply?",
+      "options": [],
+      "answer": 0,
+      "explanation": "Deltoid and teres minor."
+    },
+    {
+      "id": "s31",
+      "topic": "nerves",
+      "prompt": "What accompanies the axillary nerve through the quadrangular space?",
+      "options": [
+        "Brachial artery",
+        "Posterior circumflex humeral artery",
+        "Radial artery",
+        "Suprascapular artery"
+      ],
+      "answer": 1,
+      "explanation": "The posterior circumflex humeral artery accompanies the axillary nerve through this space."
+    },
+    {
+      "id": "s32",
+      "topic": "nerves",
+      "prompt": "Numbness over the upper lateral arm and weak deltoid suggest an injury to which nerve?",
+      "options": [
+        "Axillary",
+        "Ulnar",
+        "Median",
+        "Suprascapular"
+      ],
+      "answer": 0,
+      "explanation": "The axillary nerve supplies deltoid and gives rise to the superior lateral cutaneous nerve of the arm."
+    }
+  ],
+  "structures": [
+    {
+      "id": "clavicle",
+      "name": "Clavicle",
+      "layer": "Bone",
+      "lesson": "bones",
+      "description": "Transfers force to the trunk and holds the shoulder laterally.",
+      "concepts": [
+        "FMA13322"
+      ]
+    },
+    {
+      "id": "scapula",
+      "name": "Scapula",
+      "layer": "Bone",
+      "lesson": "bones",
+      "description": "The glenoid forms the socket. The spine leads laterally to the acromion.",
+      "concepts": [
+        "FMA13395"
+      ]
+    },
+    {
+      "id": "humerus",
+      "name": "Humerus",
+      "layer": "Bone",
+      "lesson": "bones",
+      "description": "The head articulates with the glenoid. Find the proximal tubercles and shaft.",
+      "concepts": [
+        "FMA23130"
+      ]
+    },
+    {
+      "id": "deltoid",
+      "name": "Deltoid",
+      "layer": "Muscle",
+      "lesson": "arm",
+      "description": "The superficial cap of the shoulder. Its middle fibers abduct the arm.",
+      "concepts": [
+        "FMA34680",
+        "FMA34682",
+        "FMA34684"
+      ]
+    },
+    {
+      "id": "supraspinatus",
+      "name": "Supraspinatus",
+      "layer": "Muscle",
+      "lesson": "cuff",
+      "description": "Above the scapular spine. Helps initiate abduction and stabilizes the joint.",
+      "concepts": [
+        "FMA32544"
+      ]
+    },
+    {
+      "id": "infraspinatus",
+      "name": "Infraspinatus",
+      "layer": "Muscle",
+      "lesson": "cuff",
+      "description": "Below the scapular spine. Externally rotates the humerus.",
+      "concepts": [
+        "FMA32547"
+      ]
+    },
+    {
+      "id": "teres-minor",
+      "name": "Teres minor",
+      "layer": "Muscle",
+      "lesson": "cuff",
+      "description": "Along the lateral scapular border. A small external rotator.",
+      "concepts": [
+        "FMA32553"
+      ]
+    },
+    {
+      "id": "subscapularis",
+      "name": "Subscapularis",
+      "layer": "Muscle",
+      "lesson": "cuff",
+      "description": "Covers the anterior scapula and internally rotates the humerus.",
+      "concepts": [
+        "FMA13414"
+      ]
+    },
+    {
+      "id": "biceps",
+      "name": "Biceps brachii",
+      "layer": "Muscle",
+      "lesson": "arm",
+      "description": "The anterior two-headed muscle flexes the elbow and supinates the forearm.",
+      "concepts": [
+        "FMA37684",
+        "FMA37686"
+      ]
+    },
+    {
+      "id": "triceps",
+      "name": "Triceps brachii",
+      "layer": "Muscle",
+      "lesson": "arm",
+      "description": "The posterior three-headed muscle extends the elbow.",
+      "concepts": [
+        "FMA37695",
+        "FMA37697",
+        "FMA37699"
+      ]
+    },
+    {
+      "id": "brachialis",
+      "name": "Brachialis",
+      "layer": "Muscle",
+      "lesson": "arm",
+      "description": "Deep to the biceps at the distal arm. An elbow flexor.",
+      "concepts": [
+        "FMA37668"
+      ]
+    }
+  ],
+  "refs": [
+    [
+      "OpenStax · The Pectoral Girdle",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
+    ],
+    [
+      "OpenStax · Bones of the Upper Limb",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
+    ],
+    [
+      "OpenStax · Muscles of the Pectoral Girdle and Upper Limbs",
+      "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+    ],
+    [
+      "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+      "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    ]
+  ],
+  "papers": []
+}

@@ -1,0 +1,3597 @@
+[
+  {
+    "id": "left-eighth-rib",
+    "name": "Left eighth rib",
+    "concepts": [
+      "FMA8310"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-eleventh-rib",
+    "name": "Left eleventh rib",
+    "concepts": [
+      "FMA8532"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The eleventh and twelfth rib pairs are floating ribs.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major"
+    ]
+  },
+  {
+    "id": "left-fifth-rib",
+    "name": "Left fifth rib",
+    "concepts": [
+      "FMA8093"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-sternocleidomastoid",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-first-rib",
+    "name": "Left first rib",
+    "concepts": [
+      "FMA7987"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-fourth-rib",
+    "name": "Left fourth rib",
+    "concepts": [
+      "FMA8148"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-sternocleidomastoid",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-ninth-rib",
+    "name": "Left ninth rib",
+    "concepts": [
+      "FMA8391"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-second-rib",
+    "name": "Left second rib",
+    "concepts": [
+      "FMA8012"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "left-sternocleidomastoid",
+      "left-deltoid"
+    ]
+  },
+  {
+    "id": "left-seventh-rib",
+    "name": "Left seventh rib",
+    "concepts": [
+      "FMA8256"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-sixth-rib",
+    "name": "Left sixth rib",
+    "concepts": [
+      "FMA8202"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-tenth-rib",
+    "name": "Left tenth rib",
+    "concepts": [
+      "FMA8472"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-biceps-brachii",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-third-rib",
+    "name": "Left third rib",
+    "concepts": [
+      "FMA8039"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "left-sternocleidomastoid",
+      "left-deltoid"
+    ]
+  },
+  {
+    "id": "left-twelfth-rib",
+    "name": "Left twelfth rib",
+    "concepts": [
+      "FMA8534"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The eleventh and twelfth rib pairs are floating ribs.",
+    "neighbors": [
+      "left-external-oblique"
+    ]
+  },
+  {
+    "id": "right-eighth-rib",
+    "name": "Right eighth rib",
+    "concepts": [
+      "FMA8283"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-eleventh-rib",
+    "name": "Right eleventh rib",
+    "concepts": [
+      "FMA8531"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The eleventh and twelfth rib pairs are floating ribs.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major"
+    ]
+  },
+  {
+    "id": "right-fifth-rib",
+    "name": "Right fifth rib",
+    "concepts": [
+      "FMA8066"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-first-rib",
+    "name": "Right first rib",
+    "concepts": [
+      "FMA7857"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-deltoid"
+    ]
+  },
+  {
+    "id": "right-fourth-rib",
+    "name": "Right fourth rib",
+    "concepts": [
+      "FMA7957"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-ninth-rib",
+    "name": "Right ninth rib",
+    "concepts": [
+      "FMA8364"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-second-rib",
+    "name": "Right second rib",
+    "concepts": [
+      "FMA7882"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-deltoid"
+    ]
+  },
+  {
+    "id": "right-seventh-rib",
+    "name": "Right seventh rib",
+    "concepts": [
+      "FMA8229"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-sixth-rib",
+    "name": "Right sixth rib",
+    "concepts": [
+      "FMA8175"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-tenth-rib",
+    "name": "Right tenth rib",
+    "concepts": [
+      "FMA8445"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-biceps-brachii",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-third-rib",
+    "name": "Right third rib",
+    "concepts": [
+      "FMA7909"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The thoracic cage changes volume during breathing.",
+    "neighbors": [
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-deltoid"
+    ]
+  },
+  {
+    "id": "right-twelfth-rib",
+    "name": "Right twelfth rib",
+    "concepts": [
+      "FMA8533"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Helps protect the thorax and moves with breathing.",
+    "description": "Trace the rib from its vertebral articulation towards its anterior end.",
+    "fact": "The eleventh and twelfth rib pairs are floating ribs.",
+    "neighbors": [
+      "right-external-oblique"
+    ]
+  },
+  {
+    "id": "sternum",
+    "name": "Sternum",
+    "concepts": [
+      "FMA7486",
+      "FMA7487",
+      "FMA7488"
+    ],
+    "region": "Chest",
+    "layer": "Bone",
+    "lesson": "thorax",
+    "function": "Anchors costal cartilage anteriorly and helps protect the thoracic cavity.",
+    "description": "The manubrium, body and xiphoid process form the sternum.",
+    "fact": "The sternal angle is a landmark for the second costal cartilage.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "ethmoid",
+    "name": "Ethmoid",
+    "concepts": [
+      "FMA52740"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the ethmoid in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "frontal-bone",
+    "name": "Frontal bone",
+    "concepts": [
+      "FMA52734"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the frontal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": []
+  },
+  {
+    "id": "hyoid-bone",
+    "name": "Hyoid bone",
+    "concepts": [
+      "FMA52749"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Supports the tongue and provides attachment for swallowing muscles.",
+    "description": "The body is joined by greater and lesser horns.",
+    "fact": "It has no direct bony articulation with another bone.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-inferior-nasal-concha",
+    "name": "Left inferior nasal concha",
+    "concepts": [
+      "FMA54738"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the inferior nasal concha in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-lacrimal-bone",
+    "name": "Left lacrimal bone",
+    "concepts": [
+      "FMA53646"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the lacrimal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-maxilla",
+    "name": "Left maxilla",
+    "concepts": [
+      "FMA53650"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the maxilla in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-nasal-bone",
+    "name": "Left nasal bone",
+    "concepts": [
+      "FMA53648"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the nasal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-palatine-bone",
+    "name": "Left palatine bone",
+    "concepts": [
+      "FMA53656"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the palatine bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-parietal-bone",
+    "name": "Left parietal bone",
+    "concepts": [
+      "FMA52789"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the parietal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-temporal-bone",
+    "name": "Left temporal bone",
+    "concepts": [
+      "FMA52739"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the temporal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "left-zygomatic-bone",
+    "name": "Left zygomatic bone",
+    "concepts": [
+      "FMA52893"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the zygomatic bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "mandible",
+    "name": "Mandible",
+    "concepts": [
+      "FMA52748"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Moves to chew and supports the lower teeth.",
+    "description": "The body and paired rami surround the mandibular canal. The condyles form the temporomandibular joints.",
+    "fact": "The mandible is the principal movable bone of the skull.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "occipital-bone",
+    "name": "Occipital bone",
+    "concepts": [
+      "FMA52735"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the occipital bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-inferior-nasal-concha",
+    "name": "Right inferior nasal concha",
+    "concepts": [
+      "FMA54737"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the inferior nasal concha in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-lacrimal-bone",
+    "name": "Right lacrimal bone",
+    "concepts": [
+      "FMA53645"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the lacrimal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-maxilla",
+    "name": "Right maxilla",
+    "concepts": [
+      "FMA53649"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the maxilla in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-nasal-bone",
+    "name": "Right nasal bone",
+    "concepts": [
+      "FMA53647"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the nasal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-palatine-bone",
+    "name": "Right palatine bone",
+    "concepts": [
+      "FMA53655"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the palatine bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-parietal-bone",
+    "name": "Right parietal bone",
+    "concepts": [
+      "FMA52788"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the parietal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-temporal-bone",
+    "name": "Right temporal bone",
+    "concepts": [
+      "FMA52738"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the temporal bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "right-zygomatic-bone",
+    "name": "Right zygomatic bone",
+    "concepts": [
+      "FMA52892"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the zygomatic bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "sphenoid-bone",
+    "name": "Sphenoid bone",
+    "concepts": [
+      "FMA52736"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the sphenoid bone in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "vomer",
+    "name": "Vomer",
+    "concepts": [
+      "FMA9710"
+    ],
+    "region": "Head",
+    "layer": "Bone",
+    "lesson": "skull",
+    "function": "Contributes to the supporting framework of the skull.",
+    "description": "Identify the vomer in its relation to adjacent cranial or facial bones.",
+    "fact": "Look for sutures as boundaries between neighboring skull bones.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "distal-phalanx-of-left-big-toe",
+    "name": "Distal phalanx of left big toe",
+    "concepts": [
+      "FMA32651"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-fourth-toe",
+    "name": "Distal phalanx of left fourth toe",
+    "concepts": [
+      "FMA32657"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-little-toe",
+    "name": "Distal phalanx of left little toe",
+    "concepts": [
+      "FMA32659"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-second-toe",
+    "name": "Distal phalanx of left second toe",
+    "concepts": [
+      "FMA32653"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-third-toe",
+    "name": "Distal phalanx of left third toe",
+    "concepts": [
+      "FMA32655"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-big-toe",
+    "name": "Distal phalanx of right big toe",
+    "concepts": [
+      "FMA32650"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-fourth-toe",
+    "name": "Distal phalanx of right fourth toe",
+    "concepts": [
+      "FMA32656"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-little-toe",
+    "name": "Distal phalanx of right little toe",
+    "concepts": [
+      "FMA32658"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-second-toe",
+    "name": "Distal phalanx of right second toe",
+    "concepts": [
+      "FMA32652"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-third-toe",
+    "name": "Distal phalanx of right third toe",
+    "concepts": [
+      "FMA32654"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "left-calcaneus",
+    "name": "Left calcaneus",
+    "concepts": [
+      "FMA24498"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Forms the heel and transmits ground reaction forces.",
+    "description": "The calcaneal tendon attaches posteriorly.",
+    "fact": "It is the largest tarsal bone.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-cuboid-bone",
+    "name": "Left cuboid bone",
+    "concepts": [
+      "FMA24529"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-femur",
+    "name": "Left femur",
+    "concepts": [
+      "FMA24475"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Carries loads between hip and knee.",
+    "description": "Identify the head and neck, greater trochanter, shaft and distal condyles.",
+    "fact": "The femur is the longest bone in the human body.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-gastrocnemius",
+      "left-rectus-femoris",
+      "left-tibialis-anterior",
+      "left-vastus-lateralis",
+      "left-vastus-medialis",
+      "left-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "left-fibula",
+    "name": "Left fibula",
+    "concepts": [
+      "FMA24481"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Provides muscle attachments and lateral ankle stability.",
+    "description": "Its distal end forms the lateral malleolus.",
+    "fact": "The common fibular nerve wraps around its neck.",
+    "neighbors": [
+      "left-gastrocnemius",
+      "left-rectus-femoris",
+      "left-tibialis-anterior",
+      "left-vastus-lateralis",
+      "left-vastus-medialis"
+    ]
+  },
+  {
+    "id": "left-fifth-metatarsal-bone",
+    "name": "Left fifth metatarsal bone",
+    "concepts": [
+      "FMA24516"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-first-metatarsal-bone",
+    "name": "Left first metatarsal bone",
+    "concepts": [
+      "FMA24508"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-fourth-metatarsal-bone",
+    "name": "Left fourth metatarsal bone",
+    "concepts": [
+      "FMA24514"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-intermediate-cuneiform-bone",
+    "name": "Left intermediate cuneiform bone",
+    "concepts": [
+      "FMA24524"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-lateral-cuneiform-bone",
+    "name": "Left lateral cuneiform bone",
+    "concepts": [
+      "FMA24526"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-medial-cuneiform-bone",
+    "name": "Left medial cuneiform bone",
+    "concepts": [
+      "FMA24522"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-patella",
+    "name": "Left patella",
+    "concepts": [
+      "FMA24487"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Increases the leverage of the quadriceps at the knee.",
+    "description": "This sesamoid bone is embedded within the quadriceps tendon.",
+    "fact": "The patella is the largest sesamoid bone.",
+    "neighbors": [
+      "left-gastrocnemius",
+      "left-rectus-femoris",
+      "left-tibialis-anterior",
+      "left-vastus-lateralis",
+      "left-vastus-medialis"
+    ]
+  },
+  {
+    "id": "left-second-metatarsal-bone",
+    "name": "Left second metatarsal bone",
+    "concepts": [
+      "FMA24510"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-talus",
+    "name": "Left talus",
+    "concepts": [
+      "FMA24483"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transfers weight from the leg to the foot.",
+    "description": "Its trochlea articulates with the tibia and fibula.",
+    "fact": "No muscle attaches directly to the talus.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-third-metatarsal-bone",
+    "name": "Left third metatarsal bone",
+    "concepts": [
+      "FMA24512"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "left-tibia",
+    "name": "Left tibia",
+    "concepts": [
+      "FMA24478"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transmits most of the load through the leg.",
+    "description": "The proximal plateau meets the femur and the distal medial malleolus forms the medial ankle.",
+    "fact": "The tibial crest is easy to feel through the skin.",
+    "neighbors": [
+      "left-gastrocnemius",
+      "left-rectus-femoris",
+      "left-tibialis-anterior",
+      "left-vastus-lateralis",
+      "left-vastus-medialis"
+    ]
+  },
+  {
+    "id": "middle-phalanx-of-left-fourth-toe",
+    "name": "Middle phalanx of left fourth toe",
+    "concepts": [
+      "FMA32647"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-left-little-toe",
+    "name": "Middle phalanx of left little toe",
+    "concepts": [
+      "FMA230988"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-left-second-toe",
+    "name": "Middle phalanx of left second toe",
+    "concepts": [
+      "FMA32643"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-left-third-toe",
+    "name": "Middle phalanx of left third toe",
+    "concepts": [
+      "FMA32645"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-fourth-toe",
+    "name": "Middle phalanx of right fourth toe",
+    "concepts": [
+      "FMA32646"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-little-toe",
+    "name": "Middle phalanx of right little toe",
+    "concepts": [
+      "FMA230986"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-second-toe",
+    "name": "Middle phalanx of right second toe",
+    "concepts": [
+      "FMA32642"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-third-toe",
+    "name": "Middle phalanx of right third toe",
+    "concepts": [
+      "FMA32644"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "navicular-bone-of-left-foot",
+    "name": "Navicular bone of left foot",
+    "concepts": [
+      "FMA24501"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "left-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "navicular-bone-of-right-foot",
+    "name": "Navicular bone of right foot",
+    "concepts": [
+      "FMA24500"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "proximal-phalanx-of-left-big-toe",
+    "name": "Proximal phalanx of left big toe",
+    "concepts": [
+      "FMA43254"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-fourth-toe",
+    "name": "Proximal phalanx of left fourth toe",
+    "concepts": [
+      "FMA32639"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-little-toe",
+    "name": "Proximal phalanx of left little toe",
+    "concepts": [
+      "FMA32641"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-second-toe",
+    "name": "Proximal phalanx of left second toe",
+    "concepts": [
+      "FMA32635"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-third-toe",
+    "name": "Proximal phalanx of left third toe",
+    "concepts": [
+      "FMA32637"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-big-toe",
+    "name": "Proximal phalanx of right big toe",
+    "concepts": [
+      "FMA43253"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-fourth-toe",
+    "name": "Proximal phalanx of right fourth toe",
+    "concepts": [
+      "FMA32638"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-little-toe",
+    "name": "Proximal phalanx of right little toe",
+    "concepts": [
+      "FMA32640"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-second-toe",
+    "name": "Proximal phalanx of right second toe",
+    "concepts": [
+      "FMA32634"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-third-toe",
+    "name": "Proximal phalanx of right third toe",
+    "concepts": [
+      "FMA32636"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": []
+  },
+  {
+    "id": "right-calcaneus",
+    "name": "Right calcaneus",
+    "concepts": [
+      "FMA24497"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Forms the heel and transmits ground reaction forces.",
+    "description": "The calcaneal tendon attaches posteriorly.",
+    "fact": "It is the largest tarsal bone.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-cuboid-bone",
+    "name": "Right cuboid bone",
+    "concepts": [
+      "FMA24528"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-femur",
+    "name": "Right femur",
+    "concepts": [
+      "FMA24474"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Carries loads between hip and knee.",
+    "description": "Identify the head and neck, greater trochanter, shaft and distal condyles.",
+    "fact": "The femur is the longest bone in the human body.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-gastrocnemius",
+      "right-rectus-femoris",
+      "right-tibialis-anterior",
+      "right-vastus-lateralis",
+      "right-vastus-medialis",
+      "right-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "right-fibula",
+    "name": "Right fibula",
+    "concepts": [
+      "FMA24480"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Provides muscle attachments and lateral ankle stability.",
+    "description": "Its distal end forms the lateral malleolus.",
+    "fact": "The common fibular nerve wraps around its neck.",
+    "neighbors": [
+      "right-gastrocnemius",
+      "right-rectus-femoris",
+      "right-tibialis-anterior",
+      "right-vastus-lateralis",
+      "right-vastus-medialis"
+    ]
+  },
+  {
+    "id": "right-fifth-metatarsal-bone",
+    "name": "Right fifth metatarsal bone",
+    "concepts": [
+      "FMA24515"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-first-metatarsal-bone",
+    "name": "Right first metatarsal bone",
+    "concepts": [
+      "FMA24507"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-fourth-metatarsal-bone",
+    "name": "Right fourth metatarsal bone",
+    "concepts": [
+      "FMA24513"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-intermediate-cuneiform-bone",
+    "name": "Right intermediate cuneiform bone",
+    "concepts": [
+      "FMA24523"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-lateral-cuneiform-bone",
+    "name": "Right lateral cuneiform bone",
+    "concepts": [
+      "FMA24525"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-medial-cuneiform-bone",
+    "name": "Right medial cuneiform bone",
+    "concepts": [
+      "FMA24521"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-patella",
+    "name": "Right patella",
+    "concepts": [
+      "FMA24486"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Increases the leverage of the quadriceps at the knee.",
+    "description": "This sesamoid bone is embedded within the quadriceps tendon.",
+    "fact": "The patella is the largest sesamoid bone.",
+    "neighbors": [
+      "right-gastrocnemius",
+      "right-rectus-femoris",
+      "right-tibialis-anterior",
+      "right-vastus-lateralis",
+      "right-vastus-medialis"
+    ]
+  },
+  {
+    "id": "right-second-metatarsal-bone",
+    "name": "Right second metatarsal bone",
+    "concepts": [
+      "FMA24509"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-talus",
+    "name": "Right talus",
+    "concepts": [
+      "FMA24482"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transfers weight from the leg to the foot.",
+    "description": "Its trochlea articulates with the tibia and fibula.",
+    "fact": "No muscle attaches directly to the talus.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-third-metatarsal-bone",
+    "name": "Right third metatarsal bone",
+    "concepts": [
+      "FMA24511"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Contributes to load transfer and balance within the foot.",
+    "description": "Identify its position relative to the hindfoot, midfoot or forefoot joints.",
+    "fact": "The great toe helps drive push-off during walking.",
+    "neighbors": [
+      "right-tibialis-anterior"
+    ]
+  },
+  {
+    "id": "right-tibia",
+    "name": "Right tibia",
+    "concepts": [
+      "FMA24477"
+    ],
+    "region": "Lower limb",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transmits most of the load through the leg.",
+    "description": "The proximal plateau meets the femur and the distal medial malleolus forms the medial ankle.",
+    "fact": "The tibial crest is easy to feel through the skin.",
+    "neighbors": [
+      "right-gastrocnemius",
+      "right-rectus-femoris",
+      "right-tibialis-anterior",
+      "right-vastus-lateralis",
+      "right-vastus-medialis"
+    ]
+  },
+  {
+    "id": "left-hip-bone",
+    "name": "Left hip bone",
+    "concepts": [
+      "FMA16587"
+    ],
+    "region": "Pelvis",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transfers weight and forms the socket of the hip.",
+    "description": "The ilium, ischium and pubis meet at the acetabulum.",
+    "fact": "The ischial tuberosity bears weight when sitting upright.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-rectus-femoris",
+      "left-vastus-lateralis",
+      "left-vastus-medialis",
+      "left-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "right-hip-bone",
+    "name": "Right hip bone",
+    "concepts": [
+      "FMA16586"
+    ],
+    "region": "Pelvis",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transfers weight and forms the socket of the hip.",
+    "description": "The ilium, ischium and pubis meet at the acetabulum.",
+    "fact": "The ischial tuberosity bears weight when sitting upright.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-rectus-femoris",
+      "right-vastus-lateralis",
+      "right-vastus-medialis",
+      "right-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "sacrum",
+    "name": "Sacrum",
+    "concepts": [
+      "FMA16202"
+    ],
+    "region": "Pelvis",
+    "layer": "Bone",
+    "lesson": "hip",
+    "function": "Transfers trunk loads to the pelvic girdle.",
+    "description": "Five fused sacral vertebrae form a wedge between the hip bones.",
+    "fact": "Paired sacral foramina transmit sacral nerve branches.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique",
+      "left-rectus-femoris",
+      "right-rectus-femoris",
+      "left-gluteus-maximus",
+      "right-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "atlas",
+    "name": "Atlas",
+    "concepts": [
+      "FMA12519"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the skull and participates in nodding.",
+    "description": "C1 has anterior and posterior arches and no typical vertebral body.",
+    "fact": "The atlas and axis together permit much of the rotation of the head.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "axis",
+    "name": "Axis",
+    "concepts": [
+      "FMA12520"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Provides a pivot for rotation of the atlas.",
+    "description": "The dens projects superiorly from C2.",
+    "fact": "The transverse ligament helps hold the dens against the anterior arch of C1.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "eighth-thoracic-vertebra",
+    "name": "Eighth thoracic vertebra",
+    "concepts": [
+      "FMA9991"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "right-external-oblique",
+      "right-pectoralis-major"
+    ]
+  },
+  {
+    "id": "eleventh-thoracic-vertebra",
+    "name": "Eleventh thoracic vertebra",
+    "concepts": [
+      "FMA10059"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "right-external-oblique",
+      "right-pectoralis-major"
+    ]
+  },
+  {
+    "id": "fifth-cervical-vertebra",
+    "name": "Fifth cervical vertebra",
+    "concepts": [
+      "FMA12523"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Transverse foramina are characteristic of cervical vertebrae.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "fifth-lumbar-vertebra",
+    "name": "Fifth lumbar vertebra",
+    "concepts": [
+      "FMA13076"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "The broad vertebral body helps bear loads in the lower back.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique",
+      "left-gluteus-maximus",
+      "right-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "fifth-thoracic-vertebra",
+    "name": "Fifth thoracic vertebra",
+    "concepts": [
+      "FMA9922"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "first-lumbar-vertebra",
+    "name": "First lumbar vertebra",
+    "concepts": [
+      "FMA13072"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "The broad vertebral body helps bear loads in the lower back.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique"
+    ]
+  },
+  {
+    "id": "first-thoracic-vertebra",
+    "name": "First thoracic vertebra",
+    "concepts": [
+      "FMA9165"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "right-pectoralis-major",
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "fourth-cervical-vertebra",
+    "name": "Fourth cervical vertebra",
+    "concepts": [
+      "FMA12522"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Transverse foramina are characteristic of cervical vertebrae.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "fourth-lumbar-vertebra",
+    "name": "Fourth lumbar vertebra",
+    "concepts": [
+      "FMA13075"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "The broad vertebral body helps bear loads in the lower back.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique",
+      "left-gluteus-maximus",
+      "right-gluteus-maximus"
+    ]
+  },
+  {
+    "id": "fourth-thoracic-vertebra",
+    "name": "Fourth thoracic vertebra",
+    "concepts": [
+      "FMA9248"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "right-pectoralis-major",
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "ninth-thoracic-vertebra",
+    "name": "Ninth thoracic vertebra",
+    "concepts": [
+      "FMA10014"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "right-external-oblique",
+      "right-pectoralis-major"
+    ]
+  },
+  {
+    "id": "second-lumbar-vertebra",
+    "name": "Second lumbar vertebra",
+    "concepts": [
+      "FMA13073"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "The broad vertebral body helps bear loads in the lower back.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique"
+    ]
+  },
+  {
+    "id": "second-thoracic-vertebra",
+    "name": "Second thoracic vertebra",
+    "concepts": [
+      "FMA9187"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "right-pectoralis-major",
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "seventh-cervical-vertebra",
+    "name": "Seventh cervical vertebra",
+    "concepts": [
+      "FMA12525"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Transverse foramina are characteristic of cervical vertebrae.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "seventh-thoracic-vertebra",
+    "name": "Seventh thoracic vertebra",
+    "concepts": [
+      "FMA9968"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique"
+    ]
+  },
+  {
+    "id": "sixth-cervical-vertebra",
+    "name": "Sixth cervical vertebra",
+    "concepts": [
+      "FMA12524"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Transverse foramina are characteristic of cervical vertebrae.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "sixth-thoracic-vertebra",
+    "name": "Sixth thoracic vertebra",
+    "concepts": [
+      "FMA9945"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique"
+    ]
+  },
+  {
+    "id": "tenth-thoracic-vertebra",
+    "name": "Tenth thoracic vertebra",
+    "concepts": [
+      "FMA10037"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "right-external-oblique",
+      "right-pectoralis-major"
+    ]
+  },
+  {
+    "id": "third-cervical-vertebra",
+    "name": "Third cervical vertebra",
+    "concepts": [
+      "FMA12521"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Transverse foramina are characteristic of cervical vertebrae.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "third-lumbar-vertebra",
+    "name": "Third lumbar vertebra",
+    "concepts": [
+      "FMA13074"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "The broad vertebral body helps bear loads in the lower back.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "right-external-oblique"
+    ]
+  },
+  {
+    "id": "third-thoracic-vertebra",
+    "name": "Third thoracic vertebra",
+    "concepts": [
+      "FMA9209"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "right-pectoralis-major",
+      "left-sternocleidomastoid",
+      "right-sternocleidomastoid"
+    ]
+  },
+  {
+    "id": "twelfth-thoracic-vertebra",
+    "name": "Twelfth thoracic vertebra",
+    "concepts": [
+      "FMA10081"
+    ],
+    "region": "Spine",
+    "layer": "Bone",
+    "lesson": "spine",
+    "function": "Supports the trunk and encloses the vertebral canal.",
+    "description": "Costal facets participate in rib articulation.",
+    "fact": "The spinous process projects posteriorly.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "right-external-oblique",
+      "right-pectoralis-major"
+    ]
+  },
+  {
+    "id": "distal-phalanx-of-left-index-finger",
+    "name": "Distal phalanx of left index finger",
+    "concepts": [
+      "FMA23953"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-little-finger",
+    "name": "Distal phalanx of left little finger",
+    "concepts": [
+      "FMA23959"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-middle-finger",
+    "name": "Distal phalanx of left middle finger",
+    "concepts": [
+      "FMA23955"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-ring-finger",
+    "name": "Distal phalanx of left ring finger",
+    "concepts": [
+      "FMA23957"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-left-thumb",
+    "name": "Distal phalanx of left thumb",
+    "concepts": [
+      "FMA23951"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-index-finger",
+    "name": "Distal phalanx of right index finger",
+    "concepts": [
+      "FMA24460"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-little-finger",
+    "name": "Distal phalanx of right little finger",
+    "concepts": [
+      "FMA24463"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-middle-finger",
+    "name": "Distal phalanx of right middle finger",
+    "concepts": [
+      "FMA24461"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-ring-finger",
+    "name": "Distal phalanx of right ring finger",
+    "concepts": [
+      "FMA24462"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "distal-phalanx-of-right-thumb",
+    "name": "Distal phalanx of right thumb",
+    "concepts": [
+      "FMA24459"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-capitate",
+    "name": "Left capitate",
+    "concepts": [
+      "FMA24447"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-clavicle",
+    "name": "Left clavicle",
+    "concepts": [
+      "FMA13323"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Acts as a strut between the trunk and shoulder.",
+    "description": "The medial end meets the sternum; the lateral end meets the acromion.",
+    "fact": "The sternoclavicular joint is the upper limb\u2019s only bony attachment to the axial skeleton.",
+    "neighbors": [
+      "left-pectoralis-major",
+      "left-sternocleidomastoid",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-fifth-metacarpal-bone",
+    "name": "Left fifth metacarpal bone",
+    "concepts": [
+      "FMA24473"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-first-metacarpal-bone",
+    "name": "Left first metacarpal bone",
+    "concepts": [
+      "FMA24465"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-fourth-metacarpal-bone",
+    "name": "Left fourth metacarpal bone",
+    "concepts": [
+      "FMA24471"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-hamate",
+    "name": "Left hamate",
+    "concepts": [
+      "FMA24449"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-humerus",
+    "name": "Left humerus",
+    "concepts": [
+      "FMA23131"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Forms the arm\u2019s bony lever between shoulder and elbow.",
+    "description": "Find the head, tubercles, deltoid tuberosity and distal condyle.",
+    "fact": "The axillary nerve runs close to the surgical neck.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-lunate",
+    "name": "Left lunate",
+    "concepts": [
+      "FMA24438"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-pisiform",
+    "name": "Left pisiform",
+    "concepts": [
+      "FMA24442"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-radius",
+    "name": "Left radius",
+    "concepts": [
+      "FMA23465"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Transmits hand loads and rotates during pronation and supination.",
+    "description": "Lateral in anatomical position; distal end forms most of the wrist articulation.",
+    "fact": "The radius crosses the ulna in pronation.",
+    "neighbors": [
+      "left-biceps-brachii",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-scaphoid",
+    "name": "Left scaphoid",
+    "concepts": [
+      "FMA24436"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-scapula",
+    "name": "Left scapula",
+    "concepts": [
+      "FMA13396"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Provides a mobile socket and broad muscle attachments.",
+    "description": "The spine leads to the acromion. The lateral glenoid receives the humeral head.",
+    "fact": "Scapular motion contributes substantially to arm elevation.",
+    "neighbors": [
+      "left-external-oblique",
+      "left-pectoralis-major",
+      "left-sternocleidomastoid",
+      "left-biceps-brachii",
+      "left-deltoid",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-second-metacarpal-bone",
+    "name": "Left second metacarpal bone",
+    "concepts": [
+      "FMA24467"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-third-metacarpal-bone",
+    "name": "Left third metacarpal bone",
+    "concepts": [
+      "FMA24469"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-trapezium",
+    "name": "Left trapezium",
+    "concepts": [
+      "FMA24444"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-trapezoid",
+    "name": "Left trapezoid",
+    "concepts": [
+      "FMA24445"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "left-ulna",
+    "name": "Left ulna",
+    "concepts": [
+      "FMA23468"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Forms the main hinge articulation with the humerus.",
+    "description": "The olecranon and coronoid process bound the trochlear notch.",
+    "fact": "The olecranon forms the point of the elbow.",
+    "neighbors": [
+      "left-biceps-brachii",
+      "left-triceps-brachii"
+    ]
+  },
+  {
+    "id": "middle-phalanx-of-left-index-finger",
+    "name": "Middle phalanx of left index finger",
+    "concepts": [
+      "FMA23938"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-left-little-finger",
+    "name": "Middle phalanx of left little finger",
+    "concepts": [
+      "FMA23944"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-left-middle-finger",
+    "name": "Middle phalanx of left middle finger",
+    "concepts": [
+      "FMA23940"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-left-ring-finger",
+    "name": "Middle phalanx of left ring finger",
+    "concepts": [
+      "FMA23942"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-index-finger",
+    "name": "Middle phalanx of right index finger",
+    "concepts": [
+      "FMA24455"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-little-finger",
+    "name": "Middle phalanx of right little finger",
+    "concepts": [
+      "FMA24458"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-middle-finger",
+    "name": "Middle phalanx of right middle finger",
+    "concepts": [
+      "FMA24456"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "middle-phalanx-of-right-ring-finger",
+    "name": "Middle phalanx of right ring finger",
+    "concepts": [
+      "FMA24457"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-index-finger",
+    "name": "Proximal phalanx of left index finger",
+    "concepts": [
+      "FMA71915"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-little-finger",
+    "name": "Proximal phalanx of left little finger",
+    "concepts": [
+      "FMA66791"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-middle-finger",
+    "name": "Proximal phalanx of left middle finger",
+    "concepts": [
+      "FMA71908"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-ring-finger",
+    "name": "Proximal phalanx of left ring finger",
+    "concepts": [
+      "FMA71916"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-left-thumb",
+    "name": "Proximal phalanx of left thumb",
+    "concepts": [
+      "FMA65470"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-index-finger",
+    "name": "Proximal phalanx of right index finger",
+    "concepts": [
+      "FMA24451"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-little-finger",
+    "name": "Proximal phalanx of right little finger",
+    "concepts": [
+      "FMA24454"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-middle-finger",
+    "name": "Proximal phalanx of right middle finger",
+    "concepts": [
+      "FMA24452"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-ring-finger",
+    "name": "Proximal phalanx of right ring finger",
+    "concepts": [
+      "FMA24453"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "proximal-phalanx-of-right-thumb",
+    "name": "Proximal phalanx of right thumb",
+    "concepts": [
+      "FMA24450"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-capitate",
+    "name": "Right capitate",
+    "concepts": [
+      "FMA24446"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-clavicle",
+    "name": "Right clavicle",
+    "concepts": [
+      "FMA13322"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Acts as a strut between the trunk and shoulder.",
+    "description": "The medial end meets the sternum; the lateral end meets the acromion.",
+    "fact": "The sternoclavicular joint is the upper limb\u2019s only bony attachment to the axial skeleton.",
+    "neighbors": [
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-fifth-metacarpal-bone",
+    "name": "Right fifth metacarpal bone",
+    "concepts": [
+      "FMA24472"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-first-metacarpal-bone",
+    "name": "Right first metacarpal bone",
+    "concepts": [
+      "FMA24464"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-fourth-metacarpal-bone",
+    "name": "Right fourth metacarpal bone",
+    "concepts": [
+      "FMA24470"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-hamate",
+    "name": "Right hamate",
+    "concepts": [
+      "FMA24448"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-humerus",
+    "name": "Right humerus",
+    "concepts": [
+      "FMA23130"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Forms the arm\u2019s bony lever between shoulder and elbow.",
+    "description": "Find the head, tubercles, deltoid tuberosity and distal condyle.",
+    "fact": "The axillary nerve runs close to the surgical neck.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-lunate",
+    "name": "Right lunate",
+    "concepts": [
+      "FMA24437"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-pisiform",
+    "name": "Right pisiform",
+    "concepts": [
+      "FMA24441"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-radius",
+    "name": "Right radius",
+    "concepts": [
+      "FMA23464"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Transmits hand loads and rotates during pronation and supination.",
+    "description": "Lateral in anatomical position; distal end forms most of the wrist articulation.",
+    "fact": "The radius crosses the ulna in pronation.",
+    "neighbors": [
+      "right-biceps-brachii",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-scaphoid",
+    "name": "Right scaphoid",
+    "concepts": [
+      "FMA24435"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-scapula",
+    "name": "Right scapula",
+    "concepts": [
+      "FMA13395"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Provides a mobile socket and broad muscle attachments.",
+    "description": "The spine leads to the acromion. The lateral glenoid receives the humeral head.",
+    "fact": "Scapular motion contributes substantially to arm elevation.",
+    "neighbors": [
+      "right-external-oblique",
+      "right-pectoralis-major",
+      "right-sternocleidomastoid",
+      "right-biceps-brachii",
+      "right-deltoid",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "right-second-metacarpal-bone",
+    "name": "Right second metacarpal bone",
+    "concepts": [
+      "FMA24466"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-third-metacarpal-bone",
+    "name": "Right third metacarpal bone",
+    "concepts": [
+      "FMA24468"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-trapezium",
+    "name": "Right trapezium",
+    "concepts": [
+      "FMA24443"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-trapezoid",
+    "name": "Right trapezoid",
+    "concepts": [
+      "FMA23725"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Supports the hand\u2019s fine movements and grasp.",
+    "description": "Use the neighboring joints to identify its position in the wrist, palm or digit.",
+    "fact": "The thumb has two phalanges; most fingers have three.",
+    "neighbors": []
+  },
+  {
+    "id": "right-ulna",
+    "name": "Right ulna",
+    "concepts": [
+      "FMA23467"
+    ],
+    "region": "Upper limb",
+    "layer": "Bone",
+    "lesson": "bones",
+    "function": "Forms the main hinge articulation with the humerus.",
+    "description": "The olecranon and coronoid process bound the trochlear notch.",
+    "fact": "The olecranon forms the point of the elbow.",
+    "neighbors": [
+      "right-biceps-brachii",
+      "right-triceps-brachii"
+    ]
+  },
+  {
+    "id": "left-external-oblique",
+    "name": "Left external oblique",
+    "concepts": [
+      "FMA13337"
+    ],
+    "region": "Chest",
+    "layer": "Muscle",
+    "lesson": "thorax",
+    "function": "Compresses the abdominal wall and helps rotate the trunk.",
+    "description": "Fibers run inferomedially in the lateral abdominal wall.",
+    "fact": "Its aponeurosis helps form the inguinal ligament."
+  },
+  {
+    "id": "left-pectoralis-major",
+    "name": "Left pectoralis major",
+    "concepts": [
+      "FMA34691",
+      "FMA45875",
+      "FMA79980"
+    ],
+    "region": "Chest",
+    "layer": "Muscle",
+    "lesson": "thorax",
+    "function": "Adducts and medially rotates the arm.",
+    "description": "Its broad origin converges on the proximal humerus.",
+    "fact": "Its lower fibers can extend the arm from a flexed position."
+  },
+  {
+    "id": "right-external-oblique",
+    "name": "Right external oblique",
+    "concepts": [
+      "FMA13336"
+    ],
+    "region": "Chest",
+    "layer": "Muscle",
+    "lesson": "thorax",
+    "function": "Compresses the abdominal wall and helps rotate the trunk.",
+    "description": "Fibers run inferomedially in the lateral abdominal wall.",
+    "fact": "Its aponeurosis helps form the inguinal ligament."
+  },
+  {
+    "id": "right-pectoralis-major",
+    "name": "Right pectoralis major",
+    "concepts": [
+      "FMA34690",
+      "FMA45874",
+      "FMA79979"
+    ],
+    "region": "Chest",
+    "layer": "Muscle",
+    "lesson": "thorax",
+    "function": "Adducts and medially rotates the arm.",
+    "description": "Its broad origin converges on the proximal humerus.",
+    "fact": "Its lower fibers can extend the arm from a flexed position."
+  },
+  {
+    "id": "left-sternocleidomastoid",
+    "name": "Left sternocleidomastoid",
+    "concepts": [
+      "FMA13409"
+    ],
+    "region": "Head",
+    "layer": "Muscle",
+    "lesson": "skull",
+    "function": "Flexes the neck bilaterally and rotates the head contralaterally when acting alone.",
+    "description": "Runs from the sternum and clavicle to the mastoid region.",
+    "fact": "Motor supply is predominantly from the spinal accessory nerve."
+  },
+  {
+    "id": "right-sternocleidomastoid",
+    "name": "Right sternocleidomastoid",
+    "concepts": [
+      "FMA13408"
+    ],
+    "region": "Head",
+    "layer": "Muscle",
+    "lesson": "skull",
+    "function": "Flexes the neck bilaterally and rotates the head contralaterally when acting alone.",
+    "description": "Runs from the sternum and clavicle to the mastoid region.",
+    "fact": "Motor supply is predominantly from the spinal accessory nerve."
+  },
+  {
+    "id": "left-gastrocnemius",
+    "name": "Left gastrocnemius",
+    "concepts": [
+      "FMA45958",
+      "FMA45961"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Plantarflexes the ankle and can assist knee flexion.",
+    "description": "Two heads from the distal femur join the calcaneal tendon.",
+    "fact": "It crosses both knee and ankle."
+  },
+  {
+    "id": "left-rectus-femoris",
+    "name": "Left rectus femoris",
+    "concepts": [
+      "FMA38929"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the knee and flexes the hip.",
+    "description": "This anterior thigh muscle crosses both hip and knee.",
+    "fact": "It is the only quadriceps head that crosses the hip."
+  },
+  {
+    "id": "left-tibialis-anterior",
+    "name": "Left tibialis anterior",
+    "concepts": [
+      "FMA22545"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Dorsiflexes and inverts the foot.",
+    "description": "Its tendon crosses the anterior ankle before attaching medially in the foot.",
+    "fact": "It helps prevent the forefoot from dropping during gait."
+  },
+  {
+    "id": "left-vastus-lateralis",
+    "name": "Left vastus lateralis",
+    "concepts": [
+      "FMA38931"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the knee.",
+    "description": "The lateral quadriceps converges on the quadriceps tendon.",
+    "fact": "The patella improves the leverage of the quadriceps."
+  },
+  {
+    "id": "left-vastus-medialis",
+    "name": "Left vastus medialis",
+    "concepts": [
+      "FMA38933"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the knee and contributes to patellar tracking.",
+    "description": "The medial quadriceps runs along the femoral shaft.",
+    "fact": "It is supplied by the femoral nerve."
+  },
+  {
+    "id": "right-gastrocnemius",
+    "name": "Right gastrocnemius",
+    "concepts": [
+      "FMA45957",
+      "FMA45960"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Plantarflexes the ankle and can assist knee flexion.",
+    "description": "Two heads from the distal femur join the calcaneal tendon.",
+    "fact": "It crosses both knee and ankle."
+  },
+  {
+    "id": "right-rectus-femoris",
+    "name": "Right rectus femoris",
+    "concepts": [
+      "FMA38928"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the knee and flexes the hip.",
+    "description": "This anterior thigh muscle crosses both hip and knee.",
+    "fact": "It is the only quadriceps head that crosses the hip."
+  },
+  {
+    "id": "right-tibialis-anterior",
+    "name": "Right tibialis anterior",
+    "concepts": [
+      "FMA22544"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Dorsiflexes and inverts the foot.",
+    "description": "Its tendon crosses the anterior ankle before attaching medially in the foot.",
+    "fact": "It helps prevent the forefoot from dropping during gait."
+  },
+  {
+    "id": "right-vastus-lateralis",
+    "name": "Right vastus lateralis",
+    "concepts": [
+      "FMA38930"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the knee.",
+    "description": "The lateral quadriceps converges on the quadriceps tendon.",
+    "fact": "The patella improves the leverage of the quadriceps."
+  },
+  {
+    "id": "right-vastus-medialis",
+    "name": "Right vastus medialis",
+    "concepts": [
+      "FMA38932"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the knee and contributes to patellar tracking.",
+    "description": "The medial quadriceps runs along the femoral shaft.",
+    "fact": "It is supplied by the femoral nerve."
+  },
+  {
+    "id": "left-gluteus-maximus",
+    "name": "Left gluteus maximus",
+    "concepts": [
+      "FMA22329"
+    ],
+    "region": "Pelvis",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the hip, particularly against resistance.",
+    "description": "The superficial buttock muscle inserts into the iliotibial tract and gluteal tuberosity.",
+    "fact": "Inferior gluteal nerve."
+  },
+  {
+    "id": "right-gluteus-maximus",
+    "name": "Right gluteus maximus",
+    "concepts": [
+      "FMA22328"
+    ],
+    "region": "Pelvis",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Extends the hip, particularly against resistance.",
+    "description": "The superficial buttock muscle inserts into the iliotibial tract and gluteal tuberosity.",
+    "fact": "Inferior gluteal nerve."
+  },
+  {
+    "id": "left-biceps-brachii",
+    "name": "Left biceps brachii",
+    "concepts": [
+      "FMA37685",
+      "FMA37687"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "bones",
+    "function": "Flexes the elbow and supinates the forearm.",
+    "description": "Two proximal heads converge at the radial tuberosity.",
+    "fact": "Supination is particularly effective with the elbow flexed."
+  },
+  {
+    "id": "left-deltoid",
+    "name": "Left deltoid",
+    "concepts": [
+      "FMA34681",
+      "FMA34683",
+      "FMA34685"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "bones",
+    "function": "Abducts the arm and assists flexion or extension depending on the fibers.",
+    "description": "Forms the superficial contour of the shoulder.",
+    "fact": "Axillary nerve."
+  },
+  {
+    "id": "left-triceps-brachii",
+    "name": "Left triceps brachii",
+    "concepts": [
+      "FMA37696",
+      "FMA37698",
+      "FMA37700"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "bones",
+    "function": "Extends the elbow.",
+    "description": "Its three heads converge on the olecranon.",
+    "fact": "The long head also crosses the shoulder."
+  },
+  {
+    "id": "right-biceps-brachii",
+    "name": "Right biceps brachii",
+    "concepts": [
+      "FMA37684",
+      "FMA37686"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "bones",
+    "function": "Flexes the elbow and supinates the forearm.",
+    "description": "Two proximal heads converge at the radial tuberosity.",
+    "fact": "Supination is particularly effective with the elbow flexed."
+  },
+  {
+    "id": "right-deltoid",
+    "name": "Right deltoid",
+    "concepts": [
+      "FMA34680",
+      "FMA34682",
+      "FMA34684"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "bones",
+    "function": "Abducts the arm and assists flexion or extension depending on the fibers.",
+    "description": "Forms the superficial contour of the shoulder.",
+    "fact": "Axillary nerve."
+  },
+  {
+    "id": "right-triceps-brachii",
+    "name": "Right triceps brachii",
+    "concepts": [
+      "FMA37695",
+      "FMA37697",
+      "FMA37699"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "bones",
+    "function": "Extends the elbow.",
+    "description": "Its three heads converge on the olecranon.",
+    "fact": "The long head also crosses the shoulder."
+  },
+  {
+    "id": "left-kidney",
+    "name": "Left kidney",
+    "concepts": [
+      "FMA7205"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "abdomen-anatomy",
+    "function": "Filters plasma and contributes to fluid, acid\u2013base and pressure regulation.",
+    "description": "Observe the location of the left kidney relative to surrounding structures.",
+    "fact": "Position varies with respiration and body posture."
+  },
+  {
+    "id": "liver",
+    "name": "Liver",
+    "concepts": [
+      "FMA13365",
+      "FMA15755",
+      "FMA15756",
+      "FMA15757"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "abdomen-anatomy",
+    "function": "Processes absorbed nutrients, synthesizes plasma proteins and forms bile.",
+    "description": "Observe the location of the liver relative to surrounding structures.",
+    "fact": "Inspect its spatial relation to the diaphragm."
+  },
+  {
+    "id": "right-kidney",
+    "name": "Right kidney",
+    "concepts": [
+      "FMA7204"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "abdomen-anatomy",
+    "function": "Filters plasma and contributes to fluid, acid\u2013base and pressure regulation.",
+    "description": "Observe the location of the right kidney relative to surrounding structures.",
+    "fact": "Position varies with respiration and body posture."
+  },
+  {
+    "id": "stomach",
+    "name": "Stomach",
+    "concepts": [
+      "FMA7148"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "abdomen-anatomy",
+    "function": "Stores and mixes food and begins significant protein digestion.",
+    "description": "Observe the location of the stomach relative to surrounding structures.",
+    "fact": "Position varies with respiration and body posture."
+  },
+  {
+    "id": "heart",
+    "name": "Heart",
+    "concepts": [
+      "FMA86212"
+    ],
+    "region": "Chest",
+    "layer": "Organ",
+    "lesson": "thorax",
+    "function": "Pumps blood through pulmonary and systemic circuits.",
+    "description": "Observe the location of the heart relative to surrounding structures.",
+    "fact": "Inspect its spatial relation to the diaphragm."
+  }
+]

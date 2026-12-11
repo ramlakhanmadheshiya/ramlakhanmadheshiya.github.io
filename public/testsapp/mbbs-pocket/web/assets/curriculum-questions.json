@@ -1,0 +1,482 @@
+[
+  {
+    "id": "c1m",
+    "topic": "spine",
+    "prompt": "Which vertebra carries the dens?",
+    "options": [
+      "Atlas",
+      "Axis",
+      "Seventh cervical vertebra",
+      "First thoracic vertebra"
+    ],
+    "answer": 1,
+    "explanation": "The dens projects upward from the axis and acts as a pivot for the atlas."
+  },
+  {
+    "id": "c1t",
+    "topic": "spine",
+    "prompt": "Thoracic vertebrae have costal facets.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Ribs articulate with costal facets on thoracic vertebrae."
+  },
+  {
+    "id": "c2m",
+    "topic": "hip",
+    "prompt": "What articulates with the femoral head?",
+    "options": [
+      "Acetabulum",
+      "Greater sciatic notch",
+      "Obturator foramen",
+      "Iliac crest"
+    ],
+    "answer": 0,
+    "explanation": "The acetabulum is the pelvic socket of the hip joint."
+  },
+  {
+    "id": "c2t",
+    "topic": "hip",
+    "prompt": "The patella is a sesamoid bone.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "The patella forms within the quadriceps tendon."
+  },
+  {
+    "id": "c3m",
+    "topic": "cardiac-cycle",
+    "prompt": "What remains constant during isovolumetric ventricular contraction?",
+    "options": [
+      "Ventricular pressure",
+      "Ventricular volume",
+      "Aortic pressure",
+      "Ventricular wall tension"
+    ],
+    "answer": 1,
+    "explanation": "Both inlet and outlet valves are closed while pressure rises, so blood volume in the ventricle remains constant."
+  },
+  {
+    "id": "c3t",
+    "topic": "cardiac-cycle",
+    "prompt": "The aortic valve is open throughout isovolumetric contraction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "It opens after ventricular pressure exceeds aortic pressure."
+  },
+  {
+    "id": "c4m",
+    "topic": "enzymes",
+    "prompt": "Which change is expected in simple competitive inhibition?",
+    "options": [
+      "Lower apparent Km",
+      "Higher Vmax",
+      "Higher apparent Km",
+      "Lower Vmax only"
+    ],
+    "answer": 2,
+    "explanation": "More substrate is needed for half-maximal velocity. Sufficient substrate can still approach the same Vmax."
+  },
+  {
+    "id": "c4t",
+    "topic": "enzymes",
+    "prompt": "A competitive inhibitor must reduce Vmax.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "In the ideal simple model Vmax is unchanged."
+  },
+  {
+    "id": "c5m",
+    "topic": "cell-injury",
+    "prompt": "Which mode of cell death typically causes prominent inflammation?",
+    "options": [
+      "Adaptation",
+      "Apoptosis",
+      "Hypertrophy",
+      "Necrosis"
+    ],
+    "answer": 3,
+    "explanation": "Loss of membrane integrity in necrosis releases cell contents that promote inflammation."
+  },
+  {
+    "id": "c5t",
+    "topic": "cell-injury",
+    "prompt": "Apoptosis is usually associated with little inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Cell fragments are typically cleared without leakage of intracellular contents."
+  },
+  {
+    "id": "c6m",
+    "topic": "kinetics",
+    "prompt": "Which term describes processes that determine the drug concentration over time?",
+    "options": [
+      "Pharmacodynamics",
+      "Pharmacokinetics",
+      "Drug efficacy",
+      "Receptor selectivity"
+    ],
+    "answer": 1,
+    "explanation": "Pharmacokinetics describes absorption, distribution, metabolism and excretion."
+  },
+  {
+    "id": "c6t",
+    "topic": "kinetics",
+    "prompt": "Clearance is a pharmacokinetic parameter.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Clearance expresses the volume of plasma effectively cleared of a drug per unit time."
+  },
+  {
+    "id": "c7m",
+    "topic": "bacteriology",
+    "prompt": "Which component is relatively thick in a typical Gram-positive bacterial cell wall?",
+    "options": [
+      "Peptidoglycan",
+      "Phospholipid outer membrane",
+      "Mycolic acid only",
+      "Capsular polysaccharide only"
+    ],
+    "answer": 0,
+    "explanation": "Gram-positive bacteria typically possess a thick peptidoglycan layer that retains crystal violet after decolorization."
+  },
+  {
+    "id": "c7t",
+    "topic": "bacteriology",
+    "prompt": "Gram staining alone identifies every bacterium to species level.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Staining suggests broad groups. Identification may require culture, biochemical or molecular testing."
+  },
+  {
+    "id": "c8m",
+    "topic": "chain-custody",
+    "prompt": "What best documents chain of custody?",
+    "options": [
+      "A verbal statement at handover",
+      "A photo without identification",
+      "A dated record of every specimen transfer",
+      "A result filed after the examination"
+    ],
+    "answer": 2,
+    "explanation": "A documented transfer trail records who controlled the evidence and when."
+  },
+  {
+    "id": "c8t",
+    "topic": "chain-custody",
+    "prompt": "Chain of custody ends as soon as the specimen is collected.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "It should remain traceable through handling, transport and analysis."
+  },
+  {
+    "id": "c9m",
+    "topic": "incidence",
+    "prompt": "What does incidence measure?",
+    "options": [
+      "All existing cases",
+      "New cases over time",
+      "Proportion of positive tests that are true positives",
+      "Deaths among existing cases only"
+    ],
+    "answer": 1,
+    "explanation": "Incidence concerns new events in the population at risk over a specified period."
+  },
+  {
+    "id": "c9t",
+    "topic": "incidence",
+    "prompt": "Prevalence can include both newly diagnosed and previously existing cases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Prevalence counts existing disease at a specified point or over a specified period."
+  },
+  {
+    "id": "c10m",
+    "topic": "hearing-loss",
+    "prompt": "Which location is typical of a conductive hearing deficit?",
+    "options": [
+      "Auditory cortex",
+      "Cochlear nerve",
+      "Middle ear",
+      "Brainstem auditory tract"
+    ],
+    "answer": 2,
+    "explanation": "External and middle ear disorders can impair mechanical conduction of sound."
+  },
+  {
+    "id": "c10t",
+    "topic": "hearing-loss",
+    "prompt": "A middle-ear problem can cause conductive hearing loss.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Sound transmission through the ear canal, tympanic membrane or ossicles can be impaired."
+  },
+  {
+    "id": "c11m",
+    "topic": "cataract",
+    "prompt": "Which structure becomes opaque in a cataract?",
+    "options": [
+      "Cornea",
+      "Crystalline lens",
+      "Retina",
+      "Optic nerve"
+    ],
+    "answer": 1,
+    "explanation": "A cataract is a lens opacity; retinal and optic nerve disorders involve different structures."
+  },
+  {
+    "id": "c11t",
+    "topic": "cataract",
+    "prompt": "Cataract-related visual decline can be gradual.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Progressive lens opacity can cause glare and gradually reduced vision."
+  },
+  {
+    "id": "c12m",
+    "topic": "obstructive-pattern",
+    "prompt": "Which spirometric finding most directly supports airflow obstruction?",
+    "options": [
+      "Reduced FEV1/FVC",
+      "Reduced FVC alone",
+      "Increased total lung capacity alone",
+      "Increased resting respiratory rate alone"
+    ],
+    "answer": 0,
+    "explanation": "A low ratio indicates disproportionately reduced forced expiratory flow in the first second."
+  },
+  {
+    "id": "c12t",
+    "topic": "obstructive-pattern",
+    "prompt": "A low FVC alone proves restrictive lung disease.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Measure total lung capacity to establish restriction."
+  },
+  {
+    "id": "c13m",
+    "topic": "wounds",
+    "prompt": "In which phase does granulation tissue characteristically form?",
+    "options": [
+      "Initial hemostasis only",
+      "Proliferation",
+      "Late remodeling only",
+      "Before inflammation"
+    ],
+    "answer": 1,
+    "explanation": "Angiogenesis, fibroblast activity and matrix deposition contribute to granulation tissue during proliferation."
+  },
+  {
+    "id": "c13t",
+    "topic": "wounds",
+    "prompt": "Wound healing phases can overlap.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "The transition between inflammation, proliferation and remodeling is gradual."
+  },
+  {
+    "id": "c14m",
+    "topic": "pregnancy-phys",
+    "prompt": "What contributes to physiologic hemodilution during pregnancy?",
+    "options": [
+      "A larger proportional rise in red cell mass",
+      "A larger proportional rise in plasma volume",
+      "Loss of all red cell production",
+      "Decreased plasma volume"
+    ],
+    "answer": 1,
+    "explanation": "Plasma volume expands proportionally more than red cell mass."
+  },
+  {
+    "id": "c14t",
+    "topic": "pregnancy-phys",
+    "prompt": "Red cell mass must fall to produce physiologic hemodilution.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Red cell mass usually increases, but plasma volume increases more."
+  },
+  {
+    "id": "c15m",
+    "topic": "growth-charts",
+    "prompt": "What makes a single pediatric growth centile easier to interpret?",
+    "options": [
+      "Assuming all children follow the same trajectory",
+      "Comparing with an adult reference",
+      "Reviewing serial measurements",
+      "Discarding age and sex"
+    ],
+    "answer": 2,
+    "explanation": "A longitudinal trend gives context to a single measurement and can reveal a change in trajectory."
+  },
+  {
+    "id": "c15t",
+    "topic": "growth-charts",
+    "prompt": "Age and sex matter when selecting a growth reference.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Growth standards and reference charts are interpreted with appropriate age and sex information."
+  },
+  {
+    "id": "c16m",
+    "topic": "fracture-description",
+    "prompt": "Which assessment is important below a suspected limb fracture?",
+    "options": [
+      "Distal neurovascular status",
+      "Vision alone",
+      "Oral temperature alone",
+      "Midline abdominal tenderness alone"
+    ],
+    "answer": 0,
+    "explanation": "Distal circulation, sensation and motor function help identify associated injury."
+  },
+  {
+    "id": "c16t",
+    "topic": "fracture-description",
+    "prompt": "Displacement is relevant when describing a fracture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Displacement helps characterize alignment and can inform further evaluation."
+  },
+  {
+    "id": "c17m",
+    "topic": "lesion-morphology",
+    "prompt": "Which lesion is flat with a change in color?",
+    "options": [
+      "Papule",
+      "Vesicle",
+      "Macule",
+      "Pustule"
+    ],
+    "answer": 2,
+    "explanation": "A macule is flat. Papules are solid raised lesions and vesicles contain fluid."
+  },
+  {
+    "id": "c17t",
+    "topic": "lesion-morphology",
+    "prompt": "A vesicle is a solid lesion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "A vesicle is a small fluid-filled lesion."
+  },
+  {
+    "id": "c18m",
+    "topic": "mental-state",
+    "prompt": "What refers to observed emotional expression?",
+    "options": [
+      "Mood",
+      "Affect",
+      "Thought form",
+      "Insight"
+    ],
+    "answer": 1,
+    "explanation": "Affect describes observed emotional expression; mood is the patient’s subjective emotional state."
+  },
+  {
+    "id": "c18t",
+    "topic": "mental-state",
+    "prompt": "Thought form and thought content are distinct domains.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Thought form concerns organization and flow; content concerns the ideas expressed."
+  },
+  {
+    "id": "c19m",
+    "topic": "oxygen-monitoring",
+    "prompt": "Which measurement gives information about exhaled carbon dioxide?",
+    "options": [
+      "Pulse oximetry",
+      "Blood pressure",
+      "Capnography",
+      "Electrocardiography"
+    ],
+    "answer": 2,
+    "explanation": "Capnography measures carbon dioxide in exhaled gas across the respiratory cycle."
+  },
+  {
+    "id": "c19t",
+    "topic": "oxygen-monitoring",
+    "prompt": "Pulse oximetry directly measures ventilation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "It estimates oxygen saturation. Ventilation can be abnormal even when saturation is temporarily preserved."
+  },
+  {
+    "id": "c20m",
+    "topic": "projection",
+    "prompt": "Which projection can magnify the cardiac silhouette?",
+    "options": [
+      "PA",
+      "AP",
+      "A normal lateral view only",
+      "An axial MRI sequence"
+    ],
+    "answer": 1,
+    "explanation": "In an AP chest radiograph the heart is farther from the detector than on a PA view."
+  },
+  {
+    "id": "c20t",
+    "topic": "projection",
+    "prompt": "Projection matters when interpreting heart size on a radiograph.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation": "Apparent enlargement can be influenced by magnification in an AP image."
+  }
+]
