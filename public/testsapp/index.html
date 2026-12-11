@@ -91,6 +91,28 @@
       </ol>
     </details>
   </section>
+
+  <section class="card" id="mbbs-pocket">
+    <div class="head">
+      <img src="mbbs-pocket/icon.png" alt="">
+      <div>
+        <p class="name">MBBS Pocket</p>
+        <p class="meta" id="mbbs-meta">Android 8+ · version 0.1.0 · 24.7 MB</p>
+      </div>
+    </div>
+    <p class="desc">Offline shoulder and upper-arm study pack with anatomy notes, a 3D atlas, practice questions and timed tests.</p>
+    <div class="buttons">
+      <a class="btn primary" id="mbbs-apk" href="mbbs-pocket/MBBS-Pocket-0.1.0.apk" download>⬇ Download APK</a>
+    </div>
+    <details>
+      <summary>How to install on Android</summary>
+      <ol>
+        <li>Tap <b>Download APK</b> and open the downloaded file.</li>
+        <li>If asked, allow your browser to <b>install unknown apps</b>, then tap <b>Install</b>.</li>
+        <li>Open <b>MBBS Pocket</b>. The study pack and 3D atlas work in airplane mode.</li>
+      </ol>
+    </details>
+  </section>
 </main>
 <script>
   fetch("thinktounlock/version.json", {cache: "no-store"}).then(r => r.json()).then(v => {
@@ -103,6 +125,13 @@
     // The file name has the version in it, so the download is always this version.
     document.getElementById("pt-apk").href = "paytrack/" + (v.apk || "PayTrack.apk");
   }).catch(() => { document.getElementById("pt-meta").textContent = "Android"; });
+  fetch("mbbs-pocket/version.json", {cache: "no-store"}).then(r => {
+    if (!r.ok) throw new Error("Version unavailable");
+    return r.json();
+  }).then(v => {
+    document.getElementById("mbbs-meta").textContent = "Android 8+ · version " + v.version + " · " + v.size_mb + " MB · " + v.date;
+    document.getElementById("mbbs-apk").href = "mbbs-pocket/" + v.apk;
+  }).catch(() => {});
 </script>
 </body>
 </html>
