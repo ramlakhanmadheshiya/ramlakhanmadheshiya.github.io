@@ -160,22 +160,21 @@
       </ol>
     </details>
   </section>
-  <section class="card" id="mirrorlock" aria-label="Mirrorlock">
-    <a class="btn primary" id="mirrorlock-apk" href="/BrainnovaStudio/games/mirrorlock/mirrorlock.apk" download="mirrorlock.apk">Download Mirrorlock APK</a>
+  <section class="card" id="mirrorlock" aria-labelledby="mirrorlock-title">
+    <div class="head">
+      <img src="/BrainnovaStudio/media/mirrorlock/icon.svg" alt="" width="72" height="72">
+      <div>
+        <p class="name" id="mirrorlock-title">Mirrorlock</p>
+        <p class="meta" data-apk-meta>Version 1.0.7 · 61.3 MB</p>
+        <p class="meta" data-apk-upload>Uploaded <time datetime="2026-12-12T18:34:28Z">13 Dec 2026, 12:04 AM IST</time></p>
+      </div>
+    </div>
+    <div class="buttons">
+      <a class="btn primary" data-apk-link href="/BrainnovaStudio/games/mirrorlock/mirrorlock.apk?v=1.0.7" download="mirrorlock.apk">⬇ Download APK</a>
+    </div>
   </section>
 </main>
 <script>
-  fetch("/BrainnovaStudio/play/mirrorlock/build.json?t=" + Date.now(), {cache: "no-store"}).then(r => {
-    if (!r.ok) throw new Error("Version unavailable");
-    return r.json();
-  }).then(build => {
-    if (!build.version) return;
-    const link = document.getElementById("mirrorlock-apk");
-    const url = new URL(link.href);
-    url.searchParams.set("v", build.version);
-    link.href = url;
-  }).catch(() => {});
-
   const uploadTime = new Intl.DateTimeFormat("en-IN", {
     timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric",
     hour: "numeric", minute: "2-digit", hour12: true, timeZoneName: "short",
@@ -213,16 +212,19 @@
     }).catch(() => {});
   }
 
-  const fewTurnsRepository = "ramlakhanmadheshiya/few-turns";
-  readMetadata(`https://api.github.com/repos/${fewTurnsRepository}/releases/latest`).then(release => {
-    if (!/^v\d+\.\d+\.\d+$/.test(release.tag_name)) return;
-    const apk = release.assets?.find(asset => asset.name === "few-turns.apk" && asset.state === "uploaded");
-    if (!apk || Number.isNaN(Date.parse(apk.created_at))) return;
-    showApk("few-turns", {
-      version: release.tag_name.replace(/^v/, ""), size_bytes: apk.size,
-      uploaded_at: apk.created_at,
-    }, `https://github.com/${fewTurnsRepository}/releases/download/${encodeURIComponent(release.tag_name)}/few-turns.apk`);
-  }).catch(() => {});
+  for (const id of ["few-turns", "mirrorlock"]) {
+    const repository = `ramlakhanmadheshiya/${id}`;
+    const apkName = `${id}.apk`;
+    readMetadata(`https://api.github.com/repos/${repository}/releases/latest`).then(release => {
+      if (!/^v\d+\.\d+\.\d+$/.test(release.tag_name)) return;
+      const apk = release.assets?.find(asset => asset.name === apkName && asset.state === "uploaded");
+      if (!apk || Number.isNaN(Date.parse(apk.created_at))) return;
+      showApk(id, {
+        version: release.tag_name.replace(/^v/, ""), size_bytes: apk.size,
+        uploaded_at: apk.created_at,
+      }, `https://github.com/${repository}/releases/download/${encodeURIComponent(release.tag_name)}/${apkName}`);
+    }).catch(() => {});
+  }
 </script>
 </body>
 </html>
