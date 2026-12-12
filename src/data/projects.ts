@@ -240,14 +240,6 @@ export const games: Project[] = [
 		links: [gh('single-shot'), hub]
 	},
 	{
-		name: 'Ringburst',
-		year: '2026',
-		blurb: 'One-touch hold-and-release arcade game. Expand rings, burst them on beat, and land perfect timings across 320 levels with world bosses.',
-		tags: ['Godot 4', 'Arcade', 'Mobile'],
-		featured: false,
-		links: [gh('ringburst'), hub]
-	},
-	{
 		name: 'Word Glow',
 		year: '2026',
 		blurb: 'Trace hidden themed words to illuminate grids. Every level is algorithmically checked to guarantee exactly one valid solution.',
