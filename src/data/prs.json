@@ -1,0 +1,114 @@
+[
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4899,
+    "title": "Initialize the DDE history's stiff default-solver sub-caches instead of assigning the solver's",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4899",
+    "merged": "2026-12-12"
+  },
+  {
+    "repo": "SciML/ModelingToolkit.jl",
+    "number": 5392,
+    "title": "Keep template vectors free of Unions that Enzyme cannot compile",
+    "url": "https://github.com/SciML/ModelingToolkit.jl/pull/5392",
+    "merged": "2026-12-11"
+  },
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4872,
+    "title": "Build the discontinuity bracket in the unitless step-fraction type",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4872",
+    "merged": "2026-12-07"
+  },
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4954,
+    "title": "Shrink the DDE history's interpolation data when a composite switches methods",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4954",
+    "merged": "2026-12-04"
+  },
+  {
+    "repo": "SciML/ModelingToolkit.jl",
+    "number": 5375,
+    "title": "Keep @nospecialize on constructor and op in process_SciMLProblem",
+    "url": "https://github.com/SciML/ModelingToolkit.jl/pull/5375",
+    "merged": "2026-11-26"
+  },
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4874,
+    "title": "Build the fixed-point solver for constrained MethodOfSteps",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4874",
+    "merged": "2026-11-26"
+  },
+  {
+    "repo": "SciML/ModelingToolkit.jl",
+    "number": 5376,
+    "title": "Pass code-generation options of a problem to its event code",
+    "url": "https://github.com/SciML/ModelingToolkit.jl/pull/5376",
+    "merged": "2026-11-11"
+  },
+  {
+    "repo": "SciML/ModelingToolkit.jl",
+    "number": 5345,
+    "title": "Bind arrays indexed by a symbolic index in generated code",
+    "url": "https://github.com/SciML/ModelingToolkit.jl/pull/5345",
+    "merged": "2026-11-02"
+  },
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4950,
+    "title": "Drop the TruncatedStacktraces hint from the derivative order error",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4950",
+    "merged": "2026-11-02"
+  },
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4849,
+    "title": "Allow zero constant lags and reject wrong-sign ones in DDE init",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4849",
+    "merged": "2026-10-20"
+  },
+  {
+    "repo": "SciML/OrdinaryDiffEq.jl",
+    "number": 4834,
+    "title": "Define default_linear_interpolation with the problem first",
+    "url": "https://github.com/SciML/OrdinaryDiffEq.jl/pull/4834",
+    "merged": "2026-10-11"
+  },
+  {
+    "repo": "shravanngoswamii/Techolics_",
+    "number": 4,
+    "title": "Improved UI OF MainWindow, button positions moved in PolicyWindowExpl…",
+    "url": "https://github.com/shravanngoswamii/Techolics_/pull/4",
+    "merged": "2024-12-01"
+  },
+  {
+    "repo": "shravanngoswamii/Techolics_",
+    "number": 3,
+    "title": "UI updated",
+    "url": "https://github.com/shravanngoswamii/Techolics_/pull/3",
+    "merged": "2024-11-28"
+  },
+  {
+    "repo": "shravanngoswamii/Techolics_",
+    "number": 2,
+    "title": "! removed",
+    "url": "https://github.com/shravanngoswamii/Techolics_/pull/2",
+    "merged": "2024-11-28"
+  },
+  {
+    "repo": "shravanngoswamii/Techolics_",
+    "number": 1,
+    "title": "SplashScreen Added",
+    "url": "https://github.com/shravanngoswamii/Techolics_/pull/1",
+    "merged": "2024-11-28"
+  },
+  {
+    "repo": "ibis-project/ibis",
+    "number": 10090,
+    "title": "docs(dropdowns): make dropdowns scrollable and easier to see in navigation bar",
+    "url": "https://github.com/ibis-project/ibis/pull/10090",
+    "merged": "2024-09-12"
+  }
+]

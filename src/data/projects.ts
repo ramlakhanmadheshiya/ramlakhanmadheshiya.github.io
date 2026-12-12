@@ -20,7 +20,7 @@ export type PullRequest = {
 };
 
 const gh = (repo: string) => ({ label: 'Source', href: `https://github.com/ramlakhanmadheshiya/${repo}` });
-const hub = { label: 'Games Hub', href: '/BrainnovaStudio/games/' };
+const hub = { label: 'Games Hub', href: 'https://theramlakhan.com/BrainnovaStudio/games/' };
 
 /** Merged upstream pull requests, newest first. */
 export const pullRequests: PullRequest[] = [
@@ -178,7 +178,7 @@ export const webApps: Project[] = [
 		status: 'Live Hub',
 		featured: false,
 		links: [
-			{ label: 'Explore Hub', href: '/BrainnovaStudio/games/' },
+			{ label: 'Explore Hub', href: 'https://theramlakhan.com/BrainnovaStudio/games/' },
 			gh('BrainnovaStudio')
 		]
 	},

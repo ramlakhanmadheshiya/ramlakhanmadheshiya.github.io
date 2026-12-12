@@ -1,4 +1,5 @@
 ---
+import merged from '../data/prs.json';
 import Base from '../layouts/Base.astro';
 import { CV_PDF, EMAIL } from '../consts';
 
@@ -49,53 +50,21 @@ const experience = [
 		</div>
 	</header>
 
-	<!-- Open Source Section (Merged badge in front of PRs only) -->
-	<section class="section" style="margin-top:0;">
+	<section class="section" style="margin-top:0">
 		<h2>Open source</h2>
-		<div class="cv-item">
-			<span class="when">Oct 2026 – now</span>
-			<div>
-				<h3>SciML / OrdinaryDiffEq.jl</h3>
-				<p>
-					Contributions to delay differential equation solvers (DelayDiffEq's MethodOfSteps):
-				</p>
-				<ul>
-					<li><span class="badge-merged">merged</span> PR #4874: Build the fixed-point solver for constrained MethodOfSteps with dependent lags.</li>
-					<li><span class="badge-merged">merged</span> PR #4849: Allow zero constant lags and reject wrong-sign ones in DDE initialization.</li>
-					<li><span class="badge-merged">merged</span> PR #4834: Define default_linear_interpolation with the problem first to preserve solver dispatch.</li>
-					<li><span class="badge-merged">merged</span> PR #4950: Drop the TruncatedStacktraces hint from derivative order error.</li>
-				</ul>
+		{[...new Set(merged.map(pr => pr.repo))].map(repo => (
+			<div class="cv-item">
+				<span class="when">{merged.filter(pr => pr.repo === repo).length} merged</span>
+				<div>
+					<h3>{repo}</h3>
+					<ul>
+						{merged.filter(pr => pr.repo === repo).map(pr => (
+							<li><a href={pr.url}>#{pr.number}</a> {pr.title}</li>
+						))}
+					</ul>
+				</div>
 			</div>
-		</div>
-
-		<div class="cv-item">
-			<span class="when">Nov 2026 – now</span>
-			<div>
-				<h3>SciML / ModelingToolkit.jl</h3>
-				<p>
-					Contributions to symbolic modeling, code generation, and compiler optimizations:
-				</p>
-				<ul>
-					<li><span class="badge-merged">merged</span> PR #5375: Keep @nospecialize on constructor and op in process_SciMLProblem to prevent compiler specialization bloat.</li>
-					<li><span class="badge-merged">merged</span> PR #5376: Pass code-generation options of a problem down to its event code handlers.</li>
-					<li><span class="badge-merged">merged</span> PR #5345: Bind arrays indexed by a symbolic index in generated function wrappers.</li>
-				</ul>
-			</div>
-		</div>
-
-		<div class="cv-item">
-			<span class="when">Sep 2024</span>
-			<div>
-				<h3>ibis-project / ibis</h3>
-				<p>
-					Improved the documentation site's accessibility:
-				</p>
-				<ul>
-					<li><span class="badge-merged">merged</span> PR #10090: Make deep documentation navigation dropdowns scrollable and easier to view.</li>
-				</ul>
-			</div>
-		</div>
-
+		))}
 		<p style="margin-top:1rem;font-size:0.92rem;">
 			<a href="/projects/#open-source">Full list of pull requests &rarr;</a>
 		</p>
@@ -181,7 +150,7 @@ const experience = [
 				<p style="font-size:0.88rem;color:var(--muted);margin-bottom:0.35rem;">GDScript, Godot 4, Android, Web</p>
 				<p>Designed and developed algorithmic puzzle games. Single Shot (360 rooms) in closed testing on Google Play; all levels generated and verified by automated solvers.</p>
 				<div class="cv-project-links">
-					<a class="cv-link-pill" href="/BrainnovaStudio/games/" target="_blank" rel="noopener noreferrer">
+					<a class="cv-link-pill" href="https://theramlakhan.com/BrainnovaStudio/games/" target="_blank" rel="noopener noreferrer">
 						<span>Games Hub</span>
 						<span class="pill-arrow">&rarr;</span>
 					</a>

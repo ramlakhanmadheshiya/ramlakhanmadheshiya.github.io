@@ -1,0 +1,50 @@
+---
+import { security, webApps } from '../data/projects';
+const tracker = webApps.find(app => app.name === 'ghtrack')!;
+const policy = security.find(app => app.name === 'GPO Compliance Manager')!;
+const work = [
+	{
+		title: 'Security tool for NTRO', meta: 'SDE Internship · 2025',
+		description: 'Built an internal tool for compliance and operations during my internship at NTRO.',
+		links: [{label: 'Experience', href: '/cv/'}],
+		icon: 'M12 2 21 6v6q-1 6-9 10-8-4-9-10V6Z M8 12l3 3 5-6',
+	},
+	{
+		title: 'Group Policy Object Manager', meta: 'Hackathon finalist · 2024',
+		description: 'A Windows app for managing group policies aligned with CIS benchmarks.',
+		links: policy.links,
+		icon: 'M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10M7 4v4h4V4ZM13 10v4h4v-4ZM7 16v4h4v-4Z',
+	},
+	{
+		title: tracker.name, meta: 'GitHub analytics · 2026',
+		description: 'Explore pull requests, issues, reviews, and comments across repositories without signing in.',
+		links: tracker.links,
+		icon: 'M3 3v18h18M8 16v-4m5 4V6m5 10V9',
+	},
+];
+---
+<section class="section">
+	<div class="section-head"><h2>Selected work</h2><a href="/projects/">All projects →</a></div>
+	<ul>
+		{work.map(item => (
+			<li>
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d={item.icon}/></svg>
+				<span class="meta">{item.meta}</span>
+				<h3>{item.title}</h3>
+				<p>{item.description}</p>
+				<div>{item.links.map(link => <a href={link.href}>{link.label} {link.href.startsWith('/') ? '→' : '↗'}</a>)}</div>
+			</li>
+		))}
+	</ul>
+</section>
+<style>
+ul { display:grid; list-style:none; padding:0; grid-template-columns:repeat(3,1fr); gap:1rem; }
+li { border:1px solid var(--line); padding:1.45rem; border-radius:1rem; display:flex; flex-direction:column; }
+svg { width:2.65rem; padding:.6rem; border-radius:.75rem; background:var(--accent-soft); color:var(--accent); margin-bottom:1.3rem; }
+h3 { font-size:1.22rem; margin-top:.4rem; }
+p { color:var(--muted); margin:.6rem 0 1rem; font-size:.95rem; line-height:1.6; }
+li div { margin-top:auto; display:flex; gap:1rem; font-size:.9rem; color:var(--accent); }
+a { text-decoration:none; font-weight:500; }
+a:hover { text-decoration:underline; }
+@media(max-width:52rem) { ul { grid-template-columns:1fr; } }
+</style>

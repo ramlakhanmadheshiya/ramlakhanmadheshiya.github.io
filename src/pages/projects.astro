@@ -1,9 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import { openSource, games, webApps, security, research, upcoming, pullRequests } from '../data/projects';
+import { games, webApps, security, research, upcoming } from '../data/projects';
 import type { Project } from '../data/projects';
 
-const mergedPRs = pullRequests.filter((p) => p.state === 'merged');
+import merged from '../data/prs.json';
+import PullRequests from '../components/PullRequests.astro';
 
 const groups: { id: string; title: string; desc: string; items: Project[] }[] = [
 	{
@@ -38,7 +39,6 @@ const groups: { id: string; title: string; desc: string; items: Project[] }[] = 
 	},
 ];
 
-const prs = (repo: string) => mergedPRs.filter((p) => p.repo === repo);
 ---
 <Base title="Projects" description="Open-source contributions, web apps, security tooling and games by Ramlakhan Madheshiya.">
 	<header style="margin-bottom:3rem;">
@@ -53,36 +53,12 @@ const prs = (repo: string) => mergedPRs.filter((p) => p.repo === repo);
 		</nav>
 	</header>
 
-	<!-- Merged Open Source Section (Badge only in front of PR, not repo) -->
-	<section class="section" id="open-source" style="margin-top:0;">
-		<div class="section-head">
-			<h2>Open source</h2>
-		</div>
-		<p style="color:var(--muted);margin:0.25rem 0 1.25rem;font-size:0.95rem;">
-			Upstream contributions merged into projects maintained by others.
-		</p>
-
-		<div class="oss-container">
-			{openSource.map((p) => (
-				<div class="oss-block">
-					<h3>{p.name}</h3>
-					<p style="margin:0.25rem 0 0.6rem;color:var(--ink-secondary);">{p.blurb}</p>
-					<div class="tag-list" style="margin-bottom:0.75rem;">
-						{p.tags.map((t) => <span class="tag">{t}</span>)}
-					</div>
-					<div class="pr-list">
-						{prs(p.name.replace(' / ', '/')).map((pr) => (
-							<div class="pr-item">
-								<span class="badge-merged">merged</span>
-								<a href={pr.url} target="_blank" rel="noopener noreferrer">#{pr.number}: {pr.title}</a>
-							</div>
-						))}
-					</div>
-				</div>
-			))}
-		</div>
-
-
+	<section class="section" id="open-source" style="margin-top:0;scroll-margin-top:5rem">
+		<h2>Open source</h2>
+		<details open>
+			<summary>Merged pull requests ({merged.length})</summary>
+			<PullRequests items={merged} />
+		</details>
 	</section>
 
 	<!-- Category Groups -->

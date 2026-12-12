@@ -5,7 +5,7 @@ pubDate: 2026-10-24
 tags: ['Games', 'Godot', 'Testing']
 ---
 
-I've been building a small family of puzzle games under [Brainnova Studio](/BrainnovaStudio/games/): Single Shot, Mirrorlock, Snug Fit, Word Glow, Corral and Ringburst. Each has hundreds of levels, and I can't play them all before shipping. So the rule is simple: **a level isn't allowed to exist unless a program has proved it fair.**
+I've been building a small family of puzzle games under [Brainnova Studio](https://theramlakhan.com/BrainnovaStudio/games/): Single Shot, Mirrorlock, Snug Fit, Word Glow, Corral and Ringburst. Each has hundreds of levels, and I can't play them all before shipping. So the rule is simple: **a level isn't allowed to exist unless a program has proved it fair.**
 
 ## One answer, checked by a solver
 

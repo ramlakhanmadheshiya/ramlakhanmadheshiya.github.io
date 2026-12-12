@@ -1,0 +1,19 @@
+---
+import type prs from '../data/prs.json';
+
+interface Props {
+	items: typeof prs;
+}
+const { items } = Astro.props;
+---
+<ul class="pr-list">
+	{items.map(pr => (
+		<li>
+			<a href={pr.url}>
+				<span class="meta">{pr.repo} #{pr.number} ↗</span>
+				{pr.title}
+			</a>
+			{pr.merged && <time datetime={pr.merged}>{pr.merged}</time>}
+		</li>
+	))}
+</ul>
