@@ -478,5 +478,382 @@
     ],
     "answer": 0,
     "explanation": "Apparent enlargement can be influenced by magnification in an AP image."
+  },
+  {
+    "id": "anatomy-orientation",
+    "topic": "orientation",
+    "prompt": "Which plane separates anterior and posterior portions?",
+    "options": [
+      "Sagittal",
+      "Coronal",
+      "Transverse",
+      "Oblique"
+    ],
+    "answer": 1,
+    "explanation": "A coronal plane divides the body into front and back portions."
+  },
+  {
+    "id": "anatomy-osteology",
+    "topic": "osteology",
+    "prompt": "Where does longitudinal growth of a long bone occur?",
+    "options": [
+      "Periosteum",
+      "Medullary cavity",
+      "Epiphyseal plate",
+      "Articular surface"
+    ],
+    "answer": 2,
+    "explanation": "Growth plate cartilage is replaced by bone during endochondral growth."
+  },
+  {
+    "id": "anatomy-arthrology",
+    "topic": "arthrology",
+    "prompt": "What is a defining feature of a synovial joint?",
+    "options": [
+      "Synovial cavity",
+      "Fused bone ends",
+      "A fibrous suture",
+      "Absence of cartilage"
+    ],
+    "answer": 0,
+    "explanation": "A fluid-containing cavity separates the articular surfaces in a synovial joint."
+  },
+  {
+    "id": "anatomy-muscular",
+    "topic": "muscular",
+    "prompt": "What most directly predicts a muscle’s movement at a joint?",
+    "options": [
+      "Its color",
+      "Its line of pull relative to the joint axis",
+      "Its thickness alone",
+      "Its skin depth"
+    ],
+    "answer": 1,
+    "explanation": "The relationship between the line of pull and axis determines the rotational effect."
+  },
+  {
+    "id": "anatomy-hand",
+    "topic": "hand",
+    "prompt": "Which nerve travels through the carpal tunnel?",
+    "options": [
+      "Ulnar",
+      "Median",
+      "Radial",
+      "Musculocutaneous"
+    ],
+    "answer": 1,
+    "explanation": "The median nerve accompanies nine flexor tendons. The ulnar nerve uses Guyon’s canal."
+  },
+  {
+    "id": "anatomy-thorax",
+    "topic": "thorax",
+    "prompt": "Which landmark approximates the T4–T5 plane at the anterior chest?",
+    "options": [
+      "Xiphoid process",
+      "Jugular notch",
+      "Sternal angle",
+      "Clavicular midpoint"
+    ],
+    "answer": 2,
+    "explanation": "The sternal angle is at the manubriosternal joint and marks the second costal cartilage."
+  },
+  {
+    "id": "anatomy-heart-anatomy",
+    "topic": "heart-anatomy",
+    "prompt": "Which chamber forms most of the heart’s anterior surface?",
+    "options": [
+      "Left atrium",
+      "Left ventricle",
+      "Right atrium",
+      "Right ventricle"
+    ],
+    "answer": 3,
+    "explanation": "In the normal heart the right ventricle contributes most of the sternocostal surface."
+  },
+  {
+    "id": "anatomy-respiratory-anatomy",
+    "topic": "respiratory-anatomy",
+    "prompt": "Which pleura covers the lung surface?",
+    "options": [
+      "Parietal",
+      "Visceral",
+      "Cervical parietal",
+      "Mediastinal parietal"
+    ],
+    "answer": 1,
+    "explanation": "Visceral pleura follows the lung and enters its fissures."
+  },
+  {
+    "id": "anatomy-abdomen-anatomy",
+    "topic": "abdomen-anatomy",
+    "prompt": "Which structure is primarily retroperitoneal?",
+    "options": [
+      "Kidney",
+      "Spleen",
+      "Stomach",
+      "Jejunum"
+    ],
+    "answer": 0,
+    "explanation": "The kidneys lie posterior to the parietal peritoneum."
+  },
+  {
+    "id": "anatomy-portal",
+    "topic": "portal",
+    "prompt": "Which vessels carry the liver’s venous outflow to the inferior vena cava?",
+    "options": [
+      "Portal veins",
+      "Hepatic arteries",
+      "Hepatic veins",
+      "Cystic arteries"
+    ],
+    "answer": 2,
+    "explanation": "Blood leaves the liver through hepatic veins. Portal veins deliver blood to the liver."
+  },
+  {
+    "id": "anatomy-urinary",
+    "topic": "urinary",
+    "prompt": "Where does urine travel after leaving the renal pelvis?",
+    "options": [
+      "Ureter",
+      "Urethra",
+      "Collecting duct",
+      "Major calyx"
+    ],
+    "answer": 0,
+    "explanation": "The renal pelvis continues as the ureter, which carries urine to the bladder."
+  },
+  {
+    "id": "anatomy-pelvis",
+    "topic": "pelvis",
+    "prompt": "Which nerve wraps near the ischial spine before entering the pudendal canal?",
+    "options": [
+      "Femoral",
+      "Pudendal",
+      "Obturator",
+      "Ilioinguinal"
+    ],
+    "answer": 1,
+    "explanation": "The pudendal nerve enters the perineum close to the ischial spine."
+  },
+  {
+    "id": "anatomy-endocrine",
+    "topic": "endocrine",
+    "prompt": "What bony depression houses the pituitary gland?",
+    "options": [
+      "Glenoid",
+      "Sella turcica",
+      "Olfactory fossa",
+      "Mandibular fossa"
+    ],
+    "answer": 1,
+    "explanation": "The hypophyseal fossa of the sella turcica contains the pituitary."
+  },
+  {
+    "id": "anatomy-lymph",
+    "topic": "lymph",
+    "prompt": "Which duct drains lymph from most of the body?",
+    "options": [
+      "Cystic",
+      "Parotid",
+      "Thoracic",
+      "Pancreatic"
+    ],
+    "answer": 2,
+    "explanation": "The thoracic duct drains the body apart from territories usually drained by the right lymphatic pathway."
+  },
+  {
+    "id": "anatomy-knee",
+    "topic": "knee",
+    "prompt": "Which nerve is vulnerable near the neck of the fibula?",
+    "options": [
+      "Obturator",
+      "Femoral",
+      "Common fibular",
+      "Superior gluteal"
+    ],
+    "answer": 2,
+    "explanation": "The common fibular nerve winds around the fibular neck."
+  },
+  {
+    "id": "anatomy-foot",
+    "topic": "foot",
+    "prompt": "Which bone forms the heel?",
+    "options": [
+      "Talus",
+      "Navicular",
+      "Cuboid",
+      "Calcaneus"
+    ],
+    "answer": 3,
+    "explanation": "The calcaneus forms the heel and gives attachment to the calcaneal tendon."
+  },
+  {
+    "id": "anatomy-skull",
+    "topic": "skull",
+    "prompt": "Which bone articulates with the mandible at the temporomandibular joint?",
+    "options": [
+      "Temporal",
+      "Frontal",
+      "Nasal",
+      "Occipital"
+    ],
+    "answer": 0,
+    "explanation": "The mandibular condyle articulates with the temporal bone."
+  },
+  {
+    "id": "anatomy-sensory",
+    "topic": "sensory",
+    "prompt": "Which muscle abducts the vocal folds?",
+    "options": [
+      "Posterior cricoarytenoid",
+      "Lateral cricoarytenoid",
+      "Thyroarytenoid",
+      "Vocalis"
+    ],
+    "answer": 0,
+    "explanation": "The posterior cricoarytenoid opens the rima glottidis by rotating the arytenoids."
+  },
+  {
+    "id": "anatomy-neck",
+    "topic": "neck",
+    "prompt": "Which structures are normally enclosed by the carotid sheath?",
+    "options": [
+      "Carotid artery, internal jugular vein and vagus",
+      "Trachea, esophagus and phrenic nerve",
+      "Subclavian artery, facial nerve and recurrent laryngeal nerve",
+      "Thyroid, parathyroids and sympathetic trunk"
+    ],
+    "answer": 0,
+    "explanation": "The carotid artery, internal jugular vein and vagus travel within the sheath."
+  },
+  {
+    "id": "anatomy-histology",
+    "topic": "histology",
+    "prompt": "With routine H&E staining, what usually appears blue-purple?",
+    "options": [
+      "Nuclei",
+      "Collagen bundles",
+      "Erythrocytes",
+      "Muscle cytoplasm"
+    ],
+    "answer": 0,
+    "explanation": "Hematoxylin gives nucleic acid-rich structures their blue-purple appearance."
+  },
+  {
+    "id": "anatomy-organ-histology",
+    "topic": "organ-histology",
+    "prompt": "What can help distinguish an artery from a vein in cross section?",
+    "options": [
+      "A thicker smooth muscle layer relative to the lumen",
+      "The presence of erythrocytes",
+      "Staining of cell nuclei",
+      "A layer of endothelial cells"
+    ],
+    "answer": 0,
+    "explanation": "Arteries generally have a thicker tunica media for their caliber."
+  },
+  {
+    "id": "anatomy-development",
+    "topic": "development",
+    "prompt": "What process establishes the three germ layers?",
+    "options": [
+      "Cleavage",
+      "Implantation",
+      "Gastrulation",
+      "Fertilization"
+    ],
+    "answer": 2,
+    "explanation": "Gastrulation converts the bilaminar embryonic disc into a trilaminar disc."
+  },
+  {
+    "id": "anatomy-organ-development",
+    "topic": "organ-development",
+    "prompt": "Which embryonic structure gives rise to the central nervous system?",
+    "options": [
+      "Neural tube",
+      "Yolk sac",
+      "Chorion",
+      "Somatic lateral plate mesoderm"
+    ],
+    "answer": 0,
+    "explanation": "The neural tube gives rise to the brain and spinal cord."
+  },
+  {
+    "id": "anatomy-genetics",
+    "topic": "genetics",
+    "prompt": "Which test gives an overview of chromosome number and large structural changes?",
+    "options": [
+      "Karyotype",
+      "Serum electrophoresis",
+      "Histochemical stain",
+      "Gram stain"
+    ],
+    "answer": 0,
+    "explanation": "Karyotyping examines chromosome number and visible structural abnormalities."
+  },
+  {
+    "id": "anatomy-brain-anatomy",
+    "topic": "brain-anatomy",
+    "prompt": "Which ventricle lies between the two thalami?",
+    "options": [
+      "Fourth",
+      "Third",
+      "Left lateral",
+      "Right lateral"
+    ],
+    "answer": 1,
+    "explanation": "The third ventricle is a midline cavity in the diencephalon."
+  },
+  {
+    "id": "anatomy-tracts",
+    "topic": "tracts",
+    "prompt": "Where do most lateral corticospinal fibers cross?",
+    "options": [
+      "Caudal medulla",
+      "Midbrain tectum",
+      "Cerebellar vermis",
+      "Thalamus"
+    ],
+    "answer": 0,
+    "explanation": "Most corticospinal fibers decussate at the pyramidal crossing in the caudal medulla."
+  },
+  {
+    "id": "anatomy-surface",
+    "topic": "surface",
+    "prompt": "Which surface landmark is a guide to the second rib cartilage?",
+    "options": [
+      "Sternal angle",
+      "Xiphoid tip",
+      "Costal margin",
+      "Acromion"
+    ],
+    "answer": 0,
+    "explanation": "At the sternal angle the second costal cartilage articulates with the sternum."
+  },
+  {
+    "id": "anatomy-sectional",
+    "topic": "sectional",
+    "prompt": "On conventional axial CT display, where is the patient’s right side?",
+    "options": [
+      "Viewer’s left",
+      "Viewer’s right",
+      "Top",
+      "Bottom"
+    ],
+    "answer": 0,
+    "explanation": "Axial CT convention displays the body as viewed from the feet."
+  },
+  {
+    "id": "anatomy-practical",
+    "topic": "practical",
+    "prompt": "What should you establish first when identifying an unlabeled specimen?",
+    "options": [
+      "Regional orientation",
+      "Surgical treatment",
+      "Microscope magnification",
+      "Order of dissection"
+    ],
+    "answer": 0,
+    "explanation": "Orientation and surrounding landmarks help identify a structure reliably."
   }
 ]

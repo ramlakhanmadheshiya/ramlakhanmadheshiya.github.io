@@ -1,0 +1,28 @@
+orientation|Entire body|Surface|body
+osteology|Entire body|Bone|body
+arthrology|Entire body|Bone|body
+muscular|Entire body|Muscle|body
+bones|Upper limb|Bone|shoulder
+cuff|Upper limb|Bone,Muscle|shoulder
+arm|Upper limb|Bone,Muscle,Artery|body
+nerves|Upper limb|Bone,Muscle|shoulder
+hand|Upper limb|Bone|body
+thorax|Chest|Bone|body
+heart-anatomy|Chest|Organ,Artery,Vein|body
+respiratory-anatomy|Chest|Organ,Muscle|body
+abdomen-anatomy|Abdomen|Organ,Artery|body
+portal|Abdomen|Organ|body
+urinary|Abdomen|Organ|body
+pelvis|Pelvis|Bone,Organ,Muscle|body
+endocrine|Head|Organ|body
+hip|Pelvis|Bone,Muscle|body
+knee|Lower limb|Bone,Muscle|body
+foot|Lower limb|Bone|body
+skull|Head|Bone|body
+sensory|Head|Bone,Nervous|body
+neck|Head|Bone,Artery,Vein|body
+brain-anatomy|Head|Nervous|body
+spine|Spine|Bone|body
+tracts|Head|Nervous|body
+surface|Entire body|Surface|body
+practical|Entire body|Bone|body

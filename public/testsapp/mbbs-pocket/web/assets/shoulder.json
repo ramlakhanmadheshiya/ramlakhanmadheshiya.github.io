@@ -591,24 +591,5 @@
         "FMA37668"
       ]
     }
-  ],
-  "refs": [
-    [
-      "OpenStax · The Pectoral Girdle",
-      "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle"
-    ],
-    [
-      "OpenStax · Bones of the Upper Limb",
-      "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb"
-    ],
-    [
-      "OpenStax · Muscles of the Pectoral Girdle and Upper Limbs",
-      "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
-    ],
-    [
-      "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
-      "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
-    ]
-  ],
-  "papers": []
+  ]
 }

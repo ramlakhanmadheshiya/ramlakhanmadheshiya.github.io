@@ -74,3 +74,30 @@ dialog .stack { margin-top: .55rem; }
 .result-score { font-size: 2.6rem; font-weight: 780; letter-spacing: -.055em; }
 .timer { color: var(--green); font-weight: 750; white-space: nowrap; }
 progress { width: 100%; accent-color: var(--green); }
+
+:root {
+  --ink:#19191d; --muted:#555561; --paper:#f2f2f7; --green:#0057be;
+  --forest:#142343; --mint:#e4efff; --cream:#d6e5ff; --line:#dadbe4;
+}
+.hero { background: linear-gradient(135deg,#111d38,#253e6a); }
+.hero > div > p:first-child { letter-spacing:.12em; font-size:.72rem; font-weight:720; }
+.hero img { right:2%; filter:drop-shadow(2px 8px 13px #081123a8); }
+.btn { border-radius:14px; min-height:44px; }
+.btn.primary { box-shadow:0 2px 5px #15457925; }
+.btn:hover,.tile:hover { border-color:#91a5c8; }
+.btn:active,.tile:active { transform:translateY(1px); }
+:focus-visible { outline-color:#0063dc; }
+.card,.tile { border-radius:17px; }
+#tabs { background:#ffffffed; backdrop-filter:blur(18px); }
+#tabs button[aria-current] { color:var(--green); }
+.atlas { background:#17243c; }
+.atlas-header .actions { margin-top:.35rem; }
+.atlas-header .btn { min-height:44px; }
+.atlas-bottom .btn { min-height:44px; }
+.status-correct { color:#166738; }
+@media (max-height: 520px) {
+  .atlas-header .card { padding:7px 11px; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .atlas-header .actions { margin-top:0; }
+  .atlas-header h1 { font-size:1rem; }
+  .atlas-caption { display:none; }
+}

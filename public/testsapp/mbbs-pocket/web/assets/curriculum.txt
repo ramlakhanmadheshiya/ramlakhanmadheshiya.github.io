@@ -1,125 +1,156 @@
-@anatomy|Anatomy|1|Gray’s Anatomy for Students; B. D. Chaurasia’s Human Anatomy|OpenStax Anatomy & Physiology|https://openstax.org/details/books/anatomy-and-physiology-2e
-#upper-limb|Upper limb|OpenStax · Pectoral girdle and upper limbs|https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs
-bones|Bones and landmarks|Compare the clavicle, scapula and humerus before studying shoulder movement.
-cuff|Rotator cuff|The four cuff muscles stabilize the humeral head in the glenoid while the larger shoulder muscles move the arm.
-arm|Deltoid and arm muscles|Classify muscles by compartment, action and nerve supply.
-nerves|Nerves and clinical anatomy|Relate nerve injury to weakness, sensory territory and the nerve’s course.
-#axial|Axial skeleton|OpenStax · The axial skeleton|https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction
-skull|Skull and facial bones|The cranial bones enclose the brain. Facial bones support the orbits, nasal cavity and teeth. Identify landmarks in anterior and inferior views.
-spine|Vertebral column|Cervical, thoracic and lumbar vertebrae have distinct landmarks. Thoracic costal facets articulate with ribs. Discs distribute loads between most adjacent vertebral bodies.
-thorax|Thoracic cage|The sternum, ribs and thoracic vertebrae surround the thoracic cavity. Costal cartilage gives the chest wall flexibility during ventilation.
-#lower-limb|Lower limb|OpenStax · Bones of the lower limb|https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-lower-limb
-hip|Pelvis and femur|Trace load from the sacrum through each hip bone to the acetabulum and femoral head. The greater trochanter is an attachment site for the gluteal abductors.
-knee|Knee and leg|The femur articulates with the tibia and patella at the knee. The fibula provides attachment and ankle stability and carries much less axial load than the tibia.
-foot|Ankle and foot|The talus transfers load from the tibia to the foot. The calcaneus forms the heel. Tarsals, metatarsals and phalanges support standing and gait.
-#general|General anatomy, histology and development|OpenStax · Tissue organization|https://openstax.org/books/anatomy-and-physiology-2e/pages/4-introduction
-histology|Epithelial and connective tissues|Epithelia are classified by cell shape and number of layers. Connective tissues vary in their cells, fibers and extracellular ground substance.
-development|Early development and germ layers|During gastrulation the embryonic disc becomes trilaminar. Use ectoderm, mesoderm and endoderm to organize major tissue derivatives.
-#viscera|Thorax, abdomen and pelvis|OpenStax · Human anatomy and physiology|https://openstax.org/details/books/anatomy-and-physiology-2e
-heart-anatomy|Heart and mediastinum|The heart lies in the middle mediastinum. Follow blood flow through the valves and chambers before tracing coronary circulation.
-abdomen-anatomy|Abdominal viscera and peritoneum|Use peritoneal relationships and vascular territories to orient the stomach, bowel, liver and pancreas.
-brain-anatomy|Head, neck and neuroanatomy|Study the cranial nerves by their brainstem attachment, skull exits and target structures.
-@physiology|Physiology|1|Guyton and Hall Textbook of Medical Physiology; Ganong’s Review of Medical Physiology|OpenStax Anatomy & Physiology|https://openstax.org/details/books/anatomy-and-physiology-2e
-#cv-phys|Cardiovascular physiology|OpenStax · The heart|https://openstax.org/books/anatomy-and-physiology-2e/pages/19-introduction
-cardiac-cycle|Cardiac cycle|Relate pressure gradients to valve opening. During the two isovolumetric phases ventricular volume stays constant while pressure changes.
-cardiac-output|Cardiac output and blood pressure|Cardiac output is heart rate multiplied by stroke volume. Preload, afterload and contractility affect stroke volume through distinct mechanisms.
-#resp-phys|Respiratory physiology|OpenStax · Respiratory system|https://openstax.org/books/anatomy-and-physiology-2e/pages/22-introduction
-ventilation|Ventilation and gas exchange|Minute ventilation includes dead-space ventilation. Alveolar ventilation and perfusion determine how effectively air reaches exchanging surfaces.
-#renal-phys|Renal physiology and acid–base balance|OpenStax · Urinary system|https://openstax.org/books/anatomy-and-physiology-2e/pages/25-introduction
-filtration|Glomerular filtration and clearance|Compare filtered, reabsorbed, secreted and excreted amounts. Clearance expresses excretion relative to plasma concentration.
-#systems-phys|Blood, nerve and endocrine physiology|OpenStax · Endocrine system|https://openstax.org/books/anatomy-and-physiology-2e/pages/17-introduction
-hormones|Feedback and endocrine axes|Negative feedback stabilizes hormone output. Interpret paired pituitary and target-gland values to localize dysfunction.
-@biochem|Biochemistry|1|Harper’s Illustrated Biochemistry; Lippincott Illustrated Reviews: Biochemistry|OpenStax Biology 2e|https://openstax.org/details/books/biology-2e
-#molecules|Biomolecules and enzymes|OpenStax · Biological macromolecules|https://openstax.org/books/biology-2e/pages/3-introduction
-proteins|Amino acids and proteins|Protein structure is described from primary sequence to quaternary assembly. Denaturation disrupts higher-order structure and can alter function.
-enzymes|Enzyme kinetics|Distinguish substrate affinity and maximum reaction velocity. Under the simple Michaelis–Menten model, competitive inhibition raises apparent Km while Vmax is unchanged.
-#metabolism|Intermediary metabolism and energetics|OpenStax · Cellular respiration|https://openstax.org/books/biology-2e/pages/7-introduction
-glycolysis|Glycolysis and oxidative metabolism|Glycolysis generates pyruvate and a net two ATP per glucose. In oxidative cells, pyruvate can feed mitochondrial acetyl-CoA production.
-#genetics|Molecular biology and inheritance|OpenStax · DNA structure and function|https://openstax.org/books/biology-2e/pages/14-introduction
-gene-expression|DNA, RNA and gene expression|Replication preserves the DNA sequence across cell division. Transcription makes RNA and translation uses messenger RNA to direct protein synthesis.
-@pathology|Pathology|2|Robbins & Kumar Basic Pathology; Robbins, Cotran & Kumar Pathologic Basis of Disease|University of Utah · WebPath|https://webpath.med.utah.edu/
-#general-path|General pathology|University of Utah · General pathology|https://webpath.med.utah.edu/GENERAL.html
-cell-injury|Cell injury and adaptation|Distinguish reversible injury from irreversible injury. Necrosis often provokes inflammation, while apoptosis usually removes cells with little inflammation.
-inflammation|Acute and chronic inflammation|Acute inflammation commonly features neutrophils and vascular leakage. Chronic inflammation often includes macrophages, lymphocytes and tissue repair.
-#tumors|Neoplasia and systemic pathology|University of Utah · WebPath|https://webpath.med.utah.edu/
-neoplasia|Neoplasia|Grade describes microscopic differentiation and other histologic features. Stage describes extent of disease and commonly incorporates tumor, nodes and metastases.
-@pharmacology|Pharmacology|2|Katzung’s Basic & Clinical Pharmacology; K. D. Tripathi’s Essentials of Medical Pharmacology|MSD Manual · Clinical pharmacology|https://www.msdmanuals.com/professional/clinical-pharmacology
-#general-pharm|General pharmacology|MSD Manual · Pharmacokinetics|https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics
-kinetics|Pharmacokinetics|Absorption, distribution, metabolism and excretion describe what the body does to a drug. Clearance and volume of distribution help explain half-life.
-dynamics|Pharmacodynamics|Potency describes the dose or concentration required for an effect. Efficacy describes the maximal response a drug can produce in a given system.
-#antimicrobials|Chemotherapy and antimicrobial drugs|OpenStax · Mechanisms of antibacterial drugs|https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs
-antibiotic-targets|Antibacterial targets|Organize antimicrobial mechanisms by target, such as cell wall synthesis, protein synthesis or nucleic acid metabolism. Connect resistance mechanisms to the affected target.
-@microbiology|Microbiology|2|Ananthanarayan and Paniker’s Textbook of Microbiology; Jawetz, Melnick & Adelberg’s Medical Microbiology|OpenStax Microbiology|https://openstax.org/details/books/microbiology
-#organisms|General and systemic microbiology|OpenStax · Introduction to prokaryotic diversity|https://openstax.org/books/microbiology/pages/4-introduction
-bacteriology|Bacterial structure and staining|Gram-positive organisms usually retain the crystal violet–iodine complex because of their thick peptidoglycan. Interpret Gram staining in the context of specimen quality.
-virology|Viral replication|Viruses require host cells to replicate. Compare the genome type, envelope, route of transmission and diagnostic specimen for common human viruses.
-#host|Immunology and infection control|OpenStax · Innate immune response|https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response
-innate-immunity|Innate and adaptive immunity|Innate mechanisms act rapidly and recognize shared patterns. Adaptive responses use antigen-specific lymphocytes and can generate memory.
-@forensic|Forensic Medicine and Toxicology|3A|The Essentials of Forensic Medicine and Toxicology by K. S. Narayan Reddy; Parikh’s Textbook of Medical Jurisprudence|NCBI Bookshelf · Postmortem changes|https://www.ncbi.nlm.nih.gov/books/NBK539741/
-#documentation|Medical jurisprudence and documentation|ICMR · Bioethics guidance|https://ethics.ncdirindia.org/
-chain-custody|Evidence and chain of custody|Record who collected, handled and transferred a specimen. Labels, sealed packaging and a documented transfer trail preserve traceability.
-#forensic-path|Forensic pathology and toxicology|NCBI Bookshelf · Postmortem changes|https://www.ncbi.nlm.nih.gov/books/NBK539741/
-postmortem|Postmortem findings|Interpret rigor, lividity and cooling with the scene and environment. Their timing varies and no single finding determines a precise time of death.
-@community|Community Medicine|3A|Park’s Textbook of Preventive and Social Medicine; WHO Basic Epidemiology|WHO · Basic Epidemiology|https://www.who.int/publications/b/31231
-#epi|Epidemiology and screening|WHO · Basic Epidemiology|https://www.who.int/publications/b/31231
-incidence|Incidence and prevalence|Incidence counts new cases over time among people at risk. Prevalence counts existing cases at a specified time or period.
-screening|Screening test performance|Sensitivity concerns people who have the condition. Specificity concerns people who do not. Predictive values change as disease prevalence changes.
-#prevention|Prevention and primary care|WHO · Primary health care|https://www.who.int/health-topics/primary-health-care
-prevention-levels|Levels of prevention|Primary prevention aims to prevent onset, secondary prevention focuses on detecting and addressing early disease, and tertiary prevention reduces the impact of established disease.
-@ent|Otorhinolaryngology|3A|Dhingra’s Diseases of Ear, Nose and Throat & Head and Neck Surgery|MSD Manual · Ear, nose and throat disorders|https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders
-#otology|Ear and hearing|MSD Manual · Ear, nose and throat disorders|https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders
-hearing-loss|Conductive and sensorineural hearing loss|Conductive losses involve sound transmission through the external or middle ear. Sensorineural losses involve the cochlea or neural pathways.
-#rhinology|Nose, pharynx and larynx|MSD Manual · Ear, nose and throat disorders|https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders
-epistaxis|Epistaxis anatomy|Kiesselbach’s area is a common site of anterior epistaxis. Localize the bleeding by history and examination before assigning an underlying cause.
-@ophthalmology|Ophthalmology|3A|Khurana’s Comprehensive Ophthalmology; Kanski’s Clinical Ophthalmology|MSD Manual · Eye disorders|https://www.msdmanuals.com/professional/eye-disorders
-#anterior-eye|Lens and anterior segment|MSD Manual · Eye disorders|https://www.msdmanuals.com/professional/eye-disorders
-cataract|Lens and cataract|A cataract is opacity of the lens. Contrast gradual glare or visual decline with disorders that produce a painful red eye.
-#optic|Glaucoma, retina and optic nerve|MSD Manual · Eye disorders|https://www.msdmanuals.com/professional/eye-disorders
-glaucoma|Glaucomatous optic neuropathy|Glaucoma is an optic neuropathy with characteristic structural and field changes. An elevated pressure is an important risk factor, not the diagnosis alone.
-@medicine|General Medicine|3B|Davidson’s Principles and Practice of Medicine; Harrison’s Principles of Internal Medicine|MSD Manual Professional|https://www.msdmanuals.com/professional/health-topics
-#medicine-cv|Cardiovascular medicine|MSD Manual · Cardiovascular disorders|https://www.msdmanuals.com/professional/cardiovascular-disorders
-heart-failure|Heart failure mechanisms|Distinguish congestion from impaired tissue perfusion. Ejection fraction is useful for classification but does not by itself establish the clinical syndrome.
-#medicine-pulm|Respiratory medicine|MSD Manual · Pulmonary disorders|https://www.msdmanuals.com/professional/pulmonary-disorders
-obstructive-pattern|Airflow obstruction|A reduced FEV1/FVC ratio supports obstruction. A low FVC alone cannot establish restriction without lung-volume measurements.
-#medicine-endocrine|Endocrinology and metabolism|MSD Manual · Endocrine and metabolic disorders|https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders
-diabetes|Diabetes and glucose homeostasis|Compare insulin deficiency with insulin resistance. Distinguish diagnostic assessment from documenting long-term glycemic control.
-@surgery|General Surgery|3B|Bailey & Love’s Short Practice of Surgery; Schwartz’s Principles of Surgery|WHO · Patient Safety Curriculum Guide|https://www.who.int/publications/i/item/9789241501958
-#principles-surg|Principles of surgery|WHO · Patient Safety Curriculum Guide|https://www.who.int/publications/i/item/9789241501958
-wounds|Wound healing|Inflammatory, proliferative and remodeling phases overlap. Tissue perfusion, infection and metabolic factors may influence healing.
-#abd-surg|Abdominal surgery|MSD Manual · Gastrointestinal disorders|https://www.msdmanuals.com/professional/gastrointestinal-disorders
-appendix|Appendix and acute abdominal assessment|Visceral pain can begin near the umbilicus. Later parietal peritoneal irritation may localize pain to the right lower quadrant.
-@obgyn|Obstetrics and Gynaecology|3B|D. C. Dutta’s Textbook of Obstetrics and Textbook of Gynecology; Williams Obstetrics|MSD Manual · Gynecology and obstetrics|https://www.msdmanuals.com/professional/gynecology-and-obstetrics
-#antenatal|Antenatal care and maternal physiology|MSD Manual · Gynecology and obstetrics|https://www.msdmanuals.com/professional/gynecology-and-obstetrics
-pregnancy-phys|Physiologic changes in pregnancy|Plasma volume and red cell mass both rise, but plasma volume increases proportionally more. This contributes to physiologic hemodilution.
-#gyne|Gynaecology and reproductive endocrinology|OpenStax · Female reproductive system|https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system
-ovarian-cycle|Ovarian and menstrual cycles|The ovarian follicular and luteal phases correlate with endometrial proliferative and secretory changes. The LH surge precedes ovulation.
-@paediatrics|Paediatrics|3B|Ghai Essential Pediatrics; Nelson Textbook of Pediatrics|MSD Manual · Pediatrics|https://www.msdmanuals.com/professional/pediatrics
-#growth|Growth and development|WHO · Child growth standards|https://www.who.int/tools/child-growth-standards
-growth-charts|Growth charts and longitudinal trends|Interpret measurements against the appropriate reference for age and sex. A trend across serial measurements often conveys more than one isolated centile.
-#neonatal|Neonatology and common conditions|MSD Manual · Pediatrics|https://www.msdmanuals.com/professional/pediatrics
-transition|Neonatal circulatory transition|Expansion of the lungs reduces pulmonary vascular resistance. Pressure gradients across fetal shunts change as placental circulation ends.
-@ortho|Orthopaedics|3B|Maheshwari and Mhaskar’s Essential Orthopaedics; Apley & Solomon’s System of Orthopaedics and Trauma|MSD Manual · Musculoskeletal and connective tissue disorders|https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders
-#trauma|Fractures and trauma|MSD Manual · Injuries and poisoning|https://www.msdmanuals.com/professional/injuries-poisoning
-fracture-description|Describing a fracture|Describe the bone, anatomic location, pattern, displacement and whether it communicates with the exterior. Document distal neurovascular findings.
-#joints|Joint disorders|MSD Manual · Musculoskeletal and connective tissue disorders|https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders
-osteoarthritis|Degenerative joint disease|Articular cartilage loss, subchondral change and osteophyte formation characterize osteoarthritis. Symptoms and radiographic severity may differ.
-@derm|Dermatology, Venereology and Leprosy|3B|Fitzpatrick’s Dermatology; Rook’s Textbook of Dermatology|DermNet · Dermatology topics|https://dermnetnz.org/topics
-#lesions|Principles and clinical morphology|DermNet · Terminology|https://dermnetnz.org/topics/terminology
-lesion-morphology|Primary skin lesions|A macule is flat and represents color change. A papule is a small, solid raised lesion. A vesicle contains clear fluid.
-#infection-skin|Cutaneous infection and leprosy|WHO · Leprosy|https://www.who.int/health-topics/leprosy
-leprosy|Leprosy and peripheral nerves|Mycobacterium leprae can affect skin and peripheral nerves. Loss of sensation within a skin lesion is a useful clinical clue.
-@psych|Psychiatry|3B|Kaplan & Sadock’s Synopsis of Psychiatry; Shorter Oxford Textbook of Psychiatry|MSD Manual · Psychiatric disorders|https://www.msdmanuals.com/professional/psychiatric-disorders
-#assessment-psych|Assessment and psychopathology|MSD Manual · Psychiatric disorders|https://www.msdmanuals.com/professional/psychiatric-disorders
-mental-state|Mental state examination|Describe behavior, speech, mood, affect, thought, perception, cognition and insight. Separate what the patient reports from what you observe.
-#mood|Mood and psychotic disorders|MSD Manual · Psychiatric disorders|https://www.msdmanuals.com/professional/psychiatric-disorders
-mood-affect|Mood and affect|Mood is the patient’s sustained subjective emotional state. Affect is observed emotional expression and is described by range, reactivity and congruence.
-@anaes|Anaesthesiology|3B|Morgan & Mikhail’s Clinical Anesthesiology; Miller’s Basics of Anesthesia|WHO · Patient Safety Curriculum Guide|https://www.who.int/publications/i/item/9789241501958
-#periop|Perioperative assessment and safety|WHO · Patient Safety Curriculum Guide|https://www.who.int/publications/i/item/9789241501958
-oxygen-monitoring|Oxygenation and ventilation monitoring|Pulse oximetry estimates hemoglobin oxygen saturation. Capnography measures exhaled carbon dioxide and provides information about ventilation.
-#regional|General and regional anaesthesia|MSD Manual · How to do local infiltration|https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-local-wound-infiltration
-local-anaesthetic|Local anaesthetic mechanism|Local anaesthetics reversibly inhibit voltage-gated sodium channels and interrupt impulse conduction. Compare the intended nerve territory with observed sensory findings.
-@radiology|Radiodiagnosis|3B|Learning Radiology: Recognizing the Basics; Grainger & Allison’s Diagnostic Radiology|University of Virginia · Introduction to Radiology|https://introductiontoradiology.net/
-#imaging|Imaging principles|University of Virginia · Introduction to Radiology|https://introductiontoradiology.net/
-projection|Chest radiograph projection|Compare PA and AP views before interpreting heart size. AP projection can magnify the cardiac silhouette.
-#cross-sectional|CT, MRI and ultrasound|University of Virginia · Introduction to Radiology|https://introductiontoradiology.net/
-ct-mri|CT and MRI fundamentals|CT estimates X-ray attenuation and uses ionizing radiation. MRI uses magnetic fields and radiofrequency signals and provides tissue contrast across pulse sequences.
+@anatomy|Anatomy|Pre-clinical|1
+#foundations|Anatomical foundations
+orientation|Position, planes and movements|Anatomical position fixes left and right to the subject. A sagittal plane separates left from right, a coronal plane separates anterior from posterior, and a transverse plane separates superior from inferior. Describe a movement at its joint.
+osteology|Osteology|Identify compact cortex and trabecular bone before naming the epiphysis, metaphysis and diaphysis. A nutrient artery supplies the shaft. Longitudinal growth occurs at the growth plate before fusion.
+arthrology|Arthrology|Compare fibrous, cartilaginous and synovial joints. In the knee, the menisci improve congruence, the cruciates restrain translation, and the collateral ligaments resist varus and valgus stress.
+muscular|Muscular system|Trace each muscle from its attachments across the joint it moves. Compare its line of pull with the joint axis, then group it with muscles of the same compartment and innervation.
+#upper-limb|Upper limb dissection
+bones|Shoulder girdle and humerus|The clavicle holds the shoulder away from the trunk. The glenoid is much smaller than the humeral head. Find the greater and lesser tubercles and follow the intertubercular groove.
+cuff|Rotator cuff|Supraspinatus, infraspinatus, teres minor and subscapularis center the humeral head. The first three attach to the greater tubercle. Subscapularis attaches to the lesser tubercle.
+arm|Arm and forearm compartments|The anterior arm mainly flexes the elbow and is supplied by the musculocutaneous nerve. The posterior arm mainly extends the elbow and is supplied by the radial nerve. The forearm adds pronation, supination and wrist control.
+nerves|Axilla and brachial plexus|Trace plexus roots and trunks into divisions and cords. The cords are named around the axillary artery. A surgical-neck humeral fracture may affect the axillary nerve.
+hand|Hand and joints|The carpal tunnel contains the median nerve and nine flexor tendons. The ulnar nerve travels separately through Guyon’s canal. Locate these spaces relative to the flexor retinaculum.
+#thoracic|Thorax dissection
+thorax|Chest wall and mediastinum|The ribs, sternum and thoracic vertebrae protect the thoracic cavity. The sternum and the T4–T5 plane help orient the division between superior and inferior mediastinum.
+heart-anatomy|Heart and coronary circulation|Trace blood through the four chambers and named valves. On an anterior view the right ventricle is prominent; the left ventricle forms the apex. Locate the interventricular grooves and relate them to the coronary vessels.
+respiratory-anatomy|Pleura, airways and lungs|Visceral pleura covers the lungs and parietal pleura lines the cavity. The right main bronchus is generally wider, shorter and more vertical. Locate the costodiaphragmatic recess relative to the diaphragm.
+#abdominal|Abdomen and pelvis dissection
+abdomen-anatomy|Abdominal wall, peritoneum and gut|A mesentery carries vessels, nerves and lymphatics to mobile bowel. Contrast intraperitoneal organs with the retroperitoneal kidneys. The inguinal canal runs obliquely through the lower abdominal wall.
+portal|Liver, biliary tract and pancreas|Portal venous blood and arterial blood converge in hepatic sinusoids. Hepatic veins drain to the inferior vena cava. The pancreatic head sits in the duodenal curve.
+urinary|Kidneys, ureters and bladder|Trace urine from the renal collecting system to the bladder and urethra. Ureters narrow at the pelviureteric junction, near the iliac crossing and at the bladder wall.
+pelvis|Pelvic viscera and perineum|The pelvic floor supports the pelvic viscera. Compare the urogenital and anal triangles. Follow the pudendal nerve around the ischial spine and into the pudendal canal.
+endocrine|Endocrine glands|Identify the thyroid in the neck, adrenals near the superior renal poles and the pituitary in the sella turcica. Compare relationships using sectional anatomy.
+lymph|Lymphatics and drainage|The thoracic duct drains most of the body; the right lymphatic pathway drains the right upper quadrant. Map a lymph node group to its drainage territory.
+#lower-limb|Lower limb dissection
+hip|Pelvis and femur|The acetabulum receives the femoral head. The hip abductors steady the pelvis during single-leg stance. Relate the femoral neck, trochanters and gluteal attachments.
+knee|Thigh, knee and leg|The quadriceps extends the knee and uses the patella as a lever. The popliteal fossa contains the major neurovascular structures behind the knee. Follow the common fibular nerve around the fibular neck.
+foot|Ankle and foot|The talus transfers load from the tibia. The calcaneus anchors the calcaneal tendon. The plantar aponeurosis and active muscles help support the arches.
+#head-neck|Head and neck dissection
+skull|Skull and face|Trace the cranial fossae and learn which cranial nerves pass through each opening. The mandible articulates with the temporal bone. Identify the facial nerve distribution separately from trigeminal sensation.
+sensory|Orbit, ear, nose and tongue|Relate each extraocular muscle to its nerve. The middle ear transfers sound through three ossicles. Map tongue sensation and taste by region and distinguish those pathways from its motor supply.
+neck|Neck spaces, pharynx and larynx|Orient the carotid sheath in the neck. Follow the pharynx behind the nasal and oral cavities. Separate muscles that close the vocal folds from the posterior cricoarytenoid, which abducts them.
+#microscopy|Microanatomy and histology
+histology|Microscopy and primary tissues|Use low power to orient a section and high power to confirm cells. Identify epithelium, connective tissue, muscle and nervous tissue. In routine H&E, nuclei appear blue-purple and many cytoplasmic proteins appear pink.
+organ-histology|Organ histology|Compare an alveolar wall, glomerulus, hepatic lobule and intestinal villus by the structures that support exchange. Compare arteries and veins by wall organization rather than lumen shape alone.
+#development-genetics|Embryology and genetics
+development|Early development and placenta|Fertilization is followed by cleavage and blastocyst formation. Gastrulation establishes three germ layers. Chorionic villi provide the exchange surface between maternal and fetal circulations.
+organ-development|Systemic embryology|Follow foregut, midgut and hindgut derivatives. Relate cardiac septation and neural tube closure to the developmental origin of common congenital variations.
+genetics|Human genetics|Use pedigrees to distinguish common inheritance patterns. Compare chromosome number abnormalities with structural rearrangements. A karyotype answers a different question from a targeted sequence test.
+#neuroanatomy|Neuroanatomy
+brain-anatomy|Brain, meninges and CSF|Trace CSF from the lateral ventricles through the third and fourth ventricles into the subarachnoid space. Compare cortical lobes, the cerebellum and deep nuclei by their relationships.
+spine|Spinal cord and vertebral canal|The cord sits within the vertebral canal and ends higher than the adult vertebral column. Follow roots inferiorly within the cauda equina. Distinguish the cord level from the bony vertebral level.
+tracts|Brainstem, pathways and cranial nerves|Trace corticospinal, dorsal column and anterolateral pathways and locate their key crossings. Relate long-tract signs and cranial nerve findings to the affected brainstem level.
+#practical|Surface, sectional and practical anatomy
+surface|Surface anatomy|Locate palpable landmarks first, then orient organ projections and pulse points. Compare the surface position of a structure with its deeper sectional relationships.
+sectional|Cross sections and imaging|On axial CT, convention presents the cross-section as viewed from the feet. Identify anterior, posterior and the patient’s right and left before labeling organs and vessels.
+practical|Dissection and spotter skills|Identify the region, orient the specimen and name the structure. State one relationship and one function. Use sectional anatomy and histology to confirm structures where applicable.
+@biochem|Biochemistry|Pre-clinical|12
+#molecules|Biomolecules and enzymes
+proteins|Amino acids and proteins|
+enzymes|Enzyme kinetics|
+#metabolism|Intermediary metabolism and energetics
+glycolysis|Glycolysis and oxidative metabolism|
+#genetics|Molecular biology and inheritance
+gene-expression|DNA, RNA and gene expression|
+@physiology|Physiology|Pre-clinical|19
+#cv-phys|Cardiovascular physiology
+cardiac-cycle|Cardiac cycle|
+cardiac-output|Cardiac output and blood pressure|
+#resp-phys|Respiratory physiology
+ventilation|Ventilation and gas exchange|
+#renal-phys|Renal physiology and acid–base balance
+filtration|Glomerular filtration and clearance|
+#systems-phys|Blood, nerve and endocrine physiology
+hormones|Feedback and endocrine axes|
+@forensic|Forensic Medicine & Toxicology|Para-clinical|28
+#documentation|Medical jurisprudence and documentation
+chain-custody|Evidence and chain of custody|
+#forensic-path|Forensic pathology and toxicology
+postmortem|Postmortem findings|
+@microbiology|Microbiology|Para-clinical|36
+#organisms|General and systemic microbiology
+bacteriology|Bacterial structure and staining|
+virology|Viral replication|
+#host|Immunology and infection control
+innate-immunity|Innate and adaptive immunity|
+@pathology|Pathology|Para-clinical|49
+#general-path|General pathology
+cell-injury|Cell injury and adaptation|
+inflammation|Acute and chronic inflammation|
+#tumors|Neoplasia and systemic pathology
+neoplasia|Neoplasia|
+@pharmacology|Pharmacology|Para-clinical|57
+#general-pharm|General pharmacology
+kinetics|Pharmacokinetics|
+dynamics|Pharmacodynamics|
+#antimicrobials|Chemotherapy and antimicrobial drugs
+antibiotic-targets|Antibacterial targets|
+@anaes|Anaesthesiology|Clinical|61
+#periop|Perioperative assessment and safety
+oxygen-monitoring|Oxygenation and ventilation monitoring|
+#regional|General and regional anaesthesia
+local-anaesthetic|Local anaesthetic mechanism|
+@community|Community Medicine|Para-clinical and clinical|64
+#epi|Epidemiology and screening
+incidence|Incidence and prevalence|
+screening|Screening test performance|
+#prevention|Prevention and primary care
+prevention-levels|Levels of prevention|
+@derm|Dermatology & Venereology|Clinical|86
+#lesions|Principles and clinical morphology
+lesion-morphology|Primary skin lesions|
+#infection-skin|Cutaneous infection and leprosy
+leprosy|Leprosy and peripheral nerves|
+@medicine|Medicine|Clinical|89
+#medicine-cv|Cardiovascular medicine
+heart-failure|Heart failure mechanisms|
+#medicine-pulm|Respiratory medicine
+obstructive-pattern|Airflow obstruction|
+#medicine-endocrine|Endocrinology and metabolism
+diabetes|Diabetes and glucose homeostasis|
+@obgyn|Obstetrics & Gynaecology|Clinical|105
+#antenatal|Antenatal care and maternal physiology
+pregnancy-phys|Physiologic changes in pregnancy|
+#gyne|Gynaecology and reproductive endocrinology
+ovarian-cycle|Ovarian and menstrual cycles|
+@ophthalmology|Ophthalmology|Clinical|112
+#anterior-eye|Lens and anterior segment
+cataract|Lens and cataract|
+#optic|Glaucoma, retina and optic nerve
+glaucoma|Glaucomatous optic neuropathy|
+@ortho|Orthopaedics|Clinical|119
+#trauma|Fractures and trauma
+fracture-description|Describing a fracture|
+#joints|Joint disorders
+osteoarthritis|Degenerative joint disease|
+@ent|Otorhinolaryngology|Clinical|124
+#otology|Ear and hearing
+hearing-loss|Conductive and sensorineural hearing loss|
+#rhinology|Nose, pharynx and larynx
+epistaxis|Epistaxis anatomy|
+@paediatrics|Paediatrics|Clinical|128
+#growth|Growth and development
+growth-charts|Growth charts and longitudinal trends|
+#neonatal|Neonatology and common conditions
+transition|Neonatal circulatory transition|
+@psych|Psychiatry|Clinical|142
+#assessment-psych|Assessment and psychopathology
+mental-state|Mental state examination|
+#mood|Mood and psychotic disorders
+mood-affect|Mood and affect|
+@surgery|Surgery|Clinical|146
+#principles-surg|Principles of surgery
+wounds|Wound healing|
+#abd-surg|Abdominal surgery
+appendix|Appendix and acute abdominal assessment|
+@internship|Internship|Rotatory internship|157
+#rotations|Compulsory rotatory internship
+intern-community|Rural posting · 3 months|
+intern-medicine|Medicine · 1½ months|
+intern-surgery|Surgery · 1½ months|
+intern-obgyn|Obstetrics and Gynaecology · 1 month|
+intern-paediatrics|Paediatrics · 1 month|
+intern-casualty|Casualty · 1 month|
+intern-anaes|Anaesthesiology · 15 days|
+intern-eye|Ophthalmology · 15 days|
+intern-elective|Elective · 2 months|

@@ -1,5 +1,187 @@
 [
   {
+    "id": "abdominal-aorta",
+    "name": "Abdominal aorta",
+    "concepts": [
+      "FMA3789"
+    ],
+    "region": "Abdomen",
+    "layer": "Artery",
+    "lesson": "abdomen-anatomy",
+    "function": "Supplies the abdominal organs and lower body.",
+    "description": "It runs anterior to the lumbar vertebrae and ends at the common iliac bifurcation.",
+    "fact": ""
+  },
+  {
+    "id": "arch-of-aorta",
+    "name": "Arch of aorta",
+    "concepts": [
+      "FMA3768"
+    ],
+    "region": "Chest",
+    "layer": "Artery",
+    "lesson": "heart-anatomy",
+    "function": "Distributes systemic blood to the head, neck and upper limbs.",
+    "description": "Trace the arch into the descending thoracic aorta.",
+    "fact": ""
+  },
+  {
+    "id": "ascending-aorta",
+    "name": "Ascending aorta",
+    "concepts": [
+      "FMA3736"
+    ],
+    "region": "Chest",
+    "layer": "Artery",
+    "lesson": "heart-anatomy",
+    "function": "Carries oxygenated blood from the left ventricle.",
+    "description": "The coronary arteries originate near the aortic root.",
+    "fact": ""
+  },
+  {
+    "id": "descending-thoracic-aorta",
+    "name": "Descending thoracic aorta",
+    "concepts": [
+      "FMA87217"
+    ],
+    "region": "Chest",
+    "layer": "Artery",
+    "lesson": "heart-anatomy",
+    "function": "Supplies branches to the thorax and continues toward the abdomen.",
+    "description": "It lies in the posterior mediastinum and passes through the aortic hiatus.",
+    "fact": ""
+  },
+  {
+    "id": "left-common-carotid-artery",
+    "name": "Left common carotid artery",
+    "concepts": [
+      "FMA4058"
+    ],
+    "region": "Head",
+    "layer": "Artery",
+    "lesson": "neck",
+    "function": "Supplies the head and neck through its terminal branches.",
+    "description": "It divides into internal and external carotid arteries.",
+    "fact": ""
+  },
+  {
+    "id": "right-common-carotid-artery",
+    "name": "Right common carotid artery",
+    "concepts": [
+      "FMA3941"
+    ],
+    "region": "Head",
+    "layer": "Artery",
+    "lesson": "neck",
+    "function": "Supplies the head and neck through its terminal branches.",
+    "description": "It divides into internal and external carotid arteries.",
+    "fact": ""
+  },
+  {
+    "id": "left-femoral-artery",
+    "name": "Left femoral artery",
+    "concepts": [
+      "FMA70250"
+    ],
+    "region": "Lower limb",
+    "layer": "Artery",
+    "lesson": "knee",
+    "function": "Carries arterial blood to the thigh and distal lower limb.",
+    "description": "It passes beneath the inguinal ligament and becomes popliteal after the adductor hiatus.",
+    "fact": ""
+  },
+  {
+    "id": "right-femoral-artery",
+    "name": "Right femoral artery",
+    "concepts": [
+      "FMA70249"
+    ],
+    "region": "Lower limb",
+    "layer": "Artery",
+    "lesson": "knee",
+    "function": "Carries arterial blood to the thigh and distal lower limb.",
+    "description": "It passes beneath the inguinal ligament and becomes popliteal after the adductor hiatus.",
+    "fact": ""
+  },
+  {
+    "id": "left-brachial-artery",
+    "name": "Left brachial artery",
+    "concepts": [
+      "FMA22692"
+    ],
+    "region": "Upper limb",
+    "layer": "Artery",
+    "lesson": "arm",
+    "function": "Supplies the arm and continues to the forearm arteries.",
+    "description": "Palpate its course near the medial edge of the biceps tendon in the cubital fossa.",
+    "fact": ""
+  },
+  {
+    "id": "left-radial-artery",
+    "name": "Left radial artery",
+    "concepts": [
+      "FMA22734"
+    ],
+    "region": "Upper limb",
+    "layer": "Artery",
+    "lesson": "hand",
+    "function": "Supplies the lateral forearm and contributes to the deep palmar arch.",
+    "description": "Its pulse is often palpable just proximal to the wrist.",
+    "fact": ""
+  },
+  {
+    "id": "left-ulnar-artery",
+    "name": "Left ulnar artery",
+    "concepts": [
+      "FMA22798"
+    ],
+    "region": "Upper limb",
+    "layer": "Artery",
+    "lesson": "hand",
+    "function": "Supplies the medial forearm and contributes to the superficial palmar arch.",
+    "description": "Trace it into the hand alongside the ulnar nerve at the wrist.",
+    "fact": ""
+  },
+  {
+    "id": "right-brachial-artery",
+    "name": "Right brachial artery",
+    "concepts": [
+      "FMA22691"
+    ],
+    "region": "Upper limb",
+    "layer": "Artery",
+    "lesson": "arm",
+    "function": "Supplies the arm and continues to the forearm arteries.",
+    "description": "Palpate its course near the medial edge of the biceps tendon in the cubital fossa.",
+    "fact": ""
+  },
+  {
+    "id": "right-radial-artery",
+    "name": "Right radial artery",
+    "concepts": [
+      "FMA22733"
+    ],
+    "region": "Upper limb",
+    "layer": "Artery",
+    "lesson": "hand",
+    "function": "Supplies the lateral forearm and contributes to the deep palmar arch.",
+    "description": "Its pulse is often palpable just proximal to the wrist.",
+    "fact": ""
+  },
+  {
+    "id": "right-ulnar-artery",
+    "name": "Right ulnar artery",
+    "concepts": [
+      "FMA22797"
+    ],
+    "region": "Upper limb",
+    "layer": "Artery",
+    "lesson": "hand",
+    "function": "Supplies the medial forearm and contributes to the superficial palmar arch.",
+    "description": "Trace it into the hand alongside the ulnar nerve at the wrist.",
+    "fact": ""
+  },
+  {
     "id": "left-eighth-rib",
     "name": "Left eighth rib",
     "concepts": [
@@ -12,9 +194,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -32,6 +216,7 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The eleventh and twelfth rib pairs are floating ribs.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major"
     ]
@@ -49,10 +234,12 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-sternocleidomastoid",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -87,10 +274,12 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-sternocleidomastoid",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -108,9 +297,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -146,9 +337,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -166,9 +359,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -186,9 +381,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-triceps-brachii"
     ]
   },
@@ -223,6 +420,7 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The eleventh and twelfth rib pairs are floating ribs.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique"
     ]
   },
@@ -239,9 +437,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -259,6 +459,7 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The eleventh and twelfth rib pairs are floating ribs.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major"
     ]
@@ -276,10 +477,12 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-sternocleidomastoid",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -315,10 +518,12 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-sternocleidomastoid",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -336,9 +541,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -374,9 +581,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -394,9 +603,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -414,9 +625,11 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The thoracic cage changes volume during breathing.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-triceps-brachii"
     ]
   },
@@ -451,6 +664,7 @@
     "description": "Trace the rib from its vertebral articulation towards its anterior end.",
     "fact": "The eleventh and twelfth rib pairs are floating ribs.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique"
     ]
   },
@@ -469,6 +683,7 @@
     "description": "The manubrium, body and xiphoid process form the sternum.",
     "fact": "The sternal angle is a landmark for the second costal cartilage.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "right-external-oblique",
@@ -1037,10 +1252,12 @@
       "left-external-oblique",
       "left-gastrocnemius",
       "left-rectus-femoris",
+      "left-soleus",
       "left-tibialis-anterior",
       "left-vastus-lateralis",
       "left-vastus-medialis",
-      "left-gluteus-maximus"
+      "left-gluteus-maximus",
+      "left-gluteus-medius"
     ]
   },
   {
@@ -1058,6 +1275,7 @@
     "neighbors": [
       "left-gastrocnemius",
       "left-rectus-femoris",
+      "left-soleus",
       "left-tibialis-anterior",
       "left-vastus-lateralis",
       "left-vastus-medialis"
@@ -1174,6 +1392,7 @@
     "neighbors": [
       "left-gastrocnemius",
       "left-rectus-femoris",
+      "left-soleus",
       "left-tibialis-anterior",
       "left-vastus-lateralis",
       "left-vastus-medialis"
@@ -1242,6 +1461,7 @@
     "neighbors": [
       "left-gastrocnemius",
       "left-rectus-femoris",
+      "left-soleus",
       "left-tibialis-anterior",
       "left-vastus-lateralis",
       "left-vastus-medialis"
@@ -1579,10 +1799,12 @@
       "right-external-oblique",
       "right-gastrocnemius",
       "right-rectus-femoris",
+      "right-soleus",
       "right-tibialis-anterior",
       "right-vastus-lateralis",
       "right-vastus-medialis",
-      "right-gluteus-maximus"
+      "right-gluteus-maximus",
+      "right-gluteus-medius"
     ]
   },
   {
@@ -1600,6 +1822,7 @@
     "neighbors": [
       "right-gastrocnemius",
       "right-rectus-femoris",
+      "right-soleus",
       "right-tibialis-anterior",
       "right-vastus-lateralis",
       "right-vastus-medialis"
@@ -1716,6 +1939,7 @@
     "neighbors": [
       "right-gastrocnemius",
       "right-rectus-femoris",
+      "right-soleus",
       "right-tibialis-anterior",
       "right-vastus-lateralis",
       "right-vastus-medialis"
@@ -1784,6 +2008,7 @@
     "neighbors": [
       "right-gastrocnemius",
       "right-rectus-femoris",
+      "right-soleus",
       "right-tibialis-anterior",
       "right-vastus-lateralis",
       "right-vastus-medialis"
@@ -1806,7 +2031,8 @@
       "left-rectus-femoris",
       "left-vastus-lateralis",
       "left-vastus-medialis",
-      "left-gluteus-maximus"
+      "left-gluteus-maximus",
+      "left-gluteus-medius"
     ]
   },
   {
@@ -1826,7 +2052,8 @@
       "right-rectus-femoris",
       "right-vastus-lateralis",
       "right-vastus-medialis",
-      "right-gluteus-maximus"
+      "right-gluteus-maximus",
+      "right-gluteus-medius"
     ]
   },
   {
@@ -1847,7 +2074,9 @@
       "left-rectus-femoris",
       "right-rectus-femoris",
       "left-gluteus-maximus",
-      "right-gluteus-maximus"
+      "left-gluteus-medius",
+      "right-gluteus-maximus",
+      "right-gluteus-medius"
     ]
   },
   {
@@ -1897,6 +2126,7 @@
     "description": "Costal facets participate in rib articulation.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "right-external-oblique",
@@ -1916,6 +2146,7 @@
     "description": "Costal facets participate in rib articulation.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "right-external-oblique",
@@ -1955,7 +2186,9 @@
       "left-external-oblique",
       "right-external-oblique",
       "left-gluteus-maximus",
-      "right-gluteus-maximus"
+      "left-gluteus-medius",
+      "right-gluteus-maximus",
+      "right-gluteus-medius"
     ]
   },
   {
@@ -1988,6 +2221,7 @@
     "description": "The broad vertebral body helps bear loads in the lower back.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "right-external-oblique"
     ]
@@ -2041,6 +2275,7 @@
     "description": "The broad vertebral body helps bear loads in the lower back.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "right-external-oblique",
       "left-gluteus-maximus",
@@ -2079,6 +2314,7 @@
     "description": "Costal facets participate in rib articulation.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "right-external-oblique",
@@ -2098,6 +2334,7 @@
     "description": "The broad vertebral body helps bear loads in the lower back.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "right-external-oblique"
     ]
@@ -2151,6 +2388,7 @@
     "description": "Costal facets participate in rib articulation.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "right-external-oblique"
     ]
@@ -2202,6 +2440,7 @@
     "description": "Costal facets participate in rib articulation.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "right-external-oblique",
@@ -2238,6 +2477,7 @@
     "description": "The broad vertebral body helps bear loads in the lower back.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "right-external-oblique"
     ]
@@ -2274,6 +2514,7 @@
     "description": "Costal facets participate in rib articulation.",
     "fact": "The spinous process projects posteriorly.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "right-external-oblique",
@@ -2450,6 +2691,7 @@
       "left-pectoralis-major",
       "left-sternocleidomastoid",
       "left-biceps-brachii",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -2523,9 +2765,12 @@
     "description": "Find the head, tubercles, deltoid tuberosity and distal condyle.",
     "fact": "The axillary nerve runs close to the surgical neck.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-biceps-brachii",
+      "left-brachialis",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -2572,6 +2817,7 @@
     "fact": "The radius crosses the ulna in pronation.",
     "neighbors": [
       "left-biceps-brachii",
+      "left-brachialis",
       "left-triceps-brachii"
     ]
   },
@@ -2602,10 +2848,13 @@
     "description": "The spine leads to the acromion. The lateral glenoid receives the humeral head.",
     "fact": "Scapular motion contributes substantially to arm elevation.",
     "neighbors": [
+      "diaphragm",
       "left-external-oblique",
       "left-pectoralis-major",
       "left-sternocleidomastoid",
       "left-biceps-brachii",
+      "left-brachialis",
+      "left-coracobrachialis",
       "left-deltoid",
       "left-triceps-brachii"
     ]
@@ -2680,6 +2929,7 @@
     "fact": "The olecranon forms the point of the elbow.",
     "neighbors": [
       "left-biceps-brachii",
+      "left-brachialis",
       "left-triceps-brachii"
     ]
   },
@@ -2965,6 +3215,7 @@
       "right-pectoralis-major",
       "right-sternocleidomastoid",
       "right-biceps-brachii",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -3038,9 +3289,12 @@
     "description": "Find the head, tubercles, deltoid tuberosity and distal condyle.",
     "fact": "The axillary nerve runs close to the surgical neck.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-biceps-brachii",
+      "right-brachialis",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -3087,6 +3341,7 @@
     "fact": "The radius crosses the ulna in pronation.",
     "neighbors": [
       "right-biceps-brachii",
+      "right-brachialis",
       "right-triceps-brachii"
     ]
   },
@@ -3117,10 +3372,13 @@
     "description": "The spine leads to the acromion. The lateral glenoid receives the humeral head.",
     "fact": "Scapular motion contributes substantially to arm elevation.",
     "neighbors": [
+      "diaphragm",
       "right-external-oblique",
       "right-pectoralis-major",
       "right-sternocleidomastoid",
       "right-biceps-brachii",
+      "right-brachialis",
+      "right-coracobrachialis",
       "right-deltoid",
       "right-triceps-brachii"
     ]
@@ -3195,8 +3453,22 @@
     "fact": "The olecranon forms the point of the elbow.",
     "neighbors": [
       "right-biceps-brachii",
+      "right-brachialis",
       "right-triceps-brachii"
     ]
+  },
+  {
+    "id": "diaphragm",
+    "name": "Diaphragm",
+    "concepts": [
+      "FMA13295"
+    ],
+    "region": "Chest",
+    "layer": "Muscle",
+    "lesson": "respiratory-anatomy",
+    "function": "Contracts to increase thoracic volume during inspiration.",
+    "description": "The muscular dome separates thorax and abdomen and converges on a central tendon.",
+    "fact": ""
   },
   {
     "id": "left-external-oblique",
@@ -3308,6 +3580,19 @@
     "fact": "It is the only quadriceps head that crosses the hip."
   },
   {
+    "id": "left-soleus",
+    "name": "Left soleus",
+    "concepts": [
+      "FMA22559"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "foot",
+    "function": "Plantarflexes the ankle.",
+    "description": "It lies deep to gastrocnemius and contributes to the calcaneal tendon.",
+    "fact": ""
+  },
+  {
     "id": "left-tibialis-anterior",
     "name": "Left tibialis anterior",
     "concepts": [
@@ -3374,6 +3659,19 @@
     "fact": "It is the only quadriceps head that crosses the hip."
   },
   {
+    "id": "right-soleus",
+    "name": "Right soleus",
+    "concepts": [
+      "FMA22558"
+    ],
+    "region": "Lower limb",
+    "layer": "Muscle",
+    "lesson": "foot",
+    "function": "Plantarflexes the ankle.",
+    "description": "It lies deep to gastrocnemius and contributes to the calcaneal tendon.",
+    "fact": ""
+  },
+  {
     "id": "right-tibialis-anterior",
     "name": "Right tibialis anterior",
     "concepts": [
@@ -3426,6 +3724,19 @@
     "fact": "Inferior gluteal nerve."
   },
   {
+    "id": "left-gluteus-medius",
+    "name": "Left gluteus medius",
+    "concepts": [
+      "FMA22331"
+    ],
+    "region": "Pelvis",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Abducts the hip and stabilizes the pelvis during gait.",
+    "description": "It runs from the outer ilium to the greater trochanter.",
+    "fact": ""
+  },
+  {
     "id": "right-gluteus-maximus",
     "name": "Right gluteus maximus",
     "concepts": [
@@ -3437,6 +3748,19 @@
     "function": "Extends the hip, particularly against resistance.",
     "description": "The superficial buttock muscle inserts into the iliotibial tract and gluteal tuberosity.",
     "fact": "Inferior gluteal nerve."
+  },
+  {
+    "id": "right-gluteus-medius",
+    "name": "Right gluteus medius",
+    "concepts": [
+      "FMA22330"
+    ],
+    "region": "Pelvis",
+    "layer": "Muscle",
+    "lesson": "hip",
+    "function": "Abducts the hip and stabilizes the pelvis during gait.",
+    "description": "It runs from the outer ilium to the greater trochanter.",
+    "fact": ""
   },
   {
     "id": "left-biceps-brachii",
@@ -3451,6 +3775,32 @@
     "function": "Flexes the elbow and supinates the forearm.",
     "description": "Two proximal heads converge at the radial tuberosity.",
     "fact": "Supination is particularly effective with the elbow flexed."
+  },
+  {
+    "id": "left-brachialis",
+    "name": "Left brachialis",
+    "concepts": [
+      "FMA37669"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "arm",
+    "function": "Flexes the elbow regardless of forearm rotation.",
+    "description": "It runs from the anterior humerus to the proximal ulna.",
+    "fact": ""
+  },
+  {
+    "id": "left-coracobrachialis",
+    "name": "Left coracobrachialis",
+    "concepts": [
+      "FMA37666"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "arm",
+    "function": "Assists flexion and adduction of the arm.",
+    "description": "It runs from the coracoid process to the medial humeral shaft.",
+    "fact": ""
   },
   {
     "id": "left-deltoid",
@@ -3497,6 +3847,32 @@
     "fact": "Supination is particularly effective with the elbow flexed."
   },
   {
+    "id": "right-brachialis",
+    "name": "Right brachialis",
+    "concepts": [
+      "FMA37668"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "arm",
+    "function": "Flexes the elbow regardless of forearm rotation.",
+    "description": "It runs from the anterior humerus to the proximal ulna.",
+    "fact": ""
+  },
+  {
+    "id": "right-coracobrachialis",
+    "name": "Right coracobrachialis",
+    "concepts": [
+      "FMA37665"
+    ],
+    "region": "Upper limb",
+    "layer": "Muscle",
+    "lesson": "arm",
+    "function": "Assists flexion and adduction of the arm.",
+    "description": "It runs from the coracoid process to the medial humeral shaft.",
+    "fact": ""
+  },
+  {
     "id": "right-deltoid",
     "name": "Right deltoid",
     "concepts": [
@@ -3525,6 +3901,123 @@
     "function": "Extends the elbow.",
     "description": "Its three heads converge on the olecranon.",
     "fact": "The long head also crosses the shoulder."
+  },
+  {
+    "id": "cerebellum",
+    "name": "Cerebellum",
+    "concepts": [
+      "FMA67944"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "brain-anatomy",
+    "function": "Coordinates movement and contributes to balance.",
+    "description": "In the posterior cranial fossa, the vermis joins the hemispheres.",
+    "fact": ""
+  },
+  {
+    "id": "left-optic-nerve",
+    "name": "Left optic nerve",
+    "concepts": [
+      "FMA50878"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "sensory",
+    "function": "Carries signals from the retina.",
+    "description": "Trace it from the orbit to the optic chiasm.",
+    "fact": ""
+  },
+  {
+    "id": "medulla-oblongata",
+    "name": "Medulla oblongata",
+    "concepts": [
+      "FMA62004"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "tracts",
+    "function": "Contains autonomic centers and major motor and sensory tracts.",
+    "description": "It continues into the spinal cord at the foramen magnum.",
+    "fact": ""
+  },
+  {
+    "id": "midbrain",
+    "name": "Midbrain",
+    "concepts": [
+      "FMA61993"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "tracts",
+    "function": "Contains ascending and descending pathways and cranial nerve nuclei.",
+    "description": "It lies between the pons and diencephalon and surrounds the cerebral aqueduct.",
+    "fact": ""
+  },
+  {
+    "id": "optic-chiasm",
+    "name": "Optic chiasm",
+    "concepts": [
+      "FMA62045"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "sensory",
+    "function": "Allows fibers from each nasal retina to cross.",
+    "description": "The chiasm lies above the pituitary and continues into the optic tracts.",
+    "fact": ""
+  },
+  {
+    "id": "pons",
+    "name": "Pons",
+    "concepts": [
+      "FMA67943"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "tracts",
+    "function": "Connects major motor and sensory pathways and communicates with the cerebellum.",
+    "description": "Recognize the bulging anterior surface between midbrain and medulla.",
+    "fact": ""
+  },
+  {
+    "id": "right-optic-nerve",
+    "name": "Right optic nerve",
+    "concepts": [
+      "FMA50875"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "sensory",
+    "function": "Carries signals from the retina.",
+    "description": "Trace it from the orbit to the optic chiasm.",
+    "fact": ""
+  },
+  {
+    "id": "thalamus",
+    "name": "Thalamus",
+    "concepts": [
+      "FMA62007"
+    ],
+    "region": "Head",
+    "layer": "Nervous",
+    "lesson": "brain-anatomy",
+    "function": "Relays and integrates information traveling to the cerebral cortex.",
+    "description": "The paired thalami lie beside the third ventricle.",
+    "fact": ""
+  },
+  {
+    "id": "gallbladder",
+    "name": "Gallbladder",
+    "concepts": [
+      "FMA7202"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "portal",
+    "function": "Stores and concentrates bile.",
+    "description": "It lies on the visceral surface of the liver. Its neck continues as the cystic duct.",
+    "fact": ""
   },
   {
     "id": "left-kidney",
@@ -3556,6 +4049,19 @@
     "fact": "Inspect its spatial relation to the diaphragm."
   },
   {
+    "id": "pancreas",
+    "name": "Pancreas",
+    "concepts": [
+      "FMA7198"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "portal",
+    "function": "Produces digestive secretions and hormones including insulin.",
+    "description": "The head sits within the duodenal loop. The tail approaches the splenic hilum.",
+    "fact": ""
+  },
+  {
     "id": "right-kidney",
     "name": "Right kidney",
     "concepts": [
@@ -3567,6 +4073,19 @@
     "function": "Filters plasma and contributes to fluid, acid\u2013base and pressure regulation.",
     "description": "Observe the location of the right kidney relative to surrounding structures.",
     "fact": "Position varies with respiration and body posture."
+  },
+  {
+    "id": "spleen",
+    "name": "Spleen",
+    "concepts": [
+      "FMA7196"
+    ],
+    "region": "Abdomen",
+    "layer": "Organ",
+    "lesson": "lymph",
+    "function": "Filters blood and participates in immune surveillance.",
+    "description": "Locate it in the left upper abdomen, posterolateral to the stomach.",
+    "fact": ""
   },
   {
     "id": "stomach",
@@ -3593,5 +4112,148 @@
     "function": "Pumps blood through pulmonary and systemic circuits.",
     "description": "Observe the location of the heart relative to surrounding structures.",
     "fact": "Inspect its spatial relation to the diaphragm."
+  },
+  {
+    "id": "left-main-bronchus",
+    "name": "Left main bronchus",
+    "concepts": [
+      "FMA7396"
+    ],
+    "region": "Chest",
+    "layer": "Organ",
+    "lesson": "respiratory-anatomy",
+    "function": "Conducts air from the trachea to the left lung.",
+    "description": "The left main bronchus passes below the arch of the aorta.",
+    "fact": ""
+  },
+  {
+    "id": "trachea",
+    "name": "Trachea",
+    "concepts": [
+      "FMA7394"
+    ],
+    "region": "Chest",
+    "layer": "Organ",
+    "lesson": "respiratory-anatomy",
+    "function": "Conducts air from the larynx to the main bronchi.",
+    "description": "Find the bifurcation and compare the direction of the main bronchi.",
+    "fact": ""
+  },
+  {
+    "id": "pituitary-gland",
+    "name": "Pituitary gland",
+    "concepts": [
+      "FMA13889"
+    ],
+    "region": "Head",
+    "layer": "Organ",
+    "lesson": "endocrine",
+    "function": "Coordinates several endocrine axes.",
+    "description": "The gland sits within the sella turcica beneath the optic chiasm.",
+    "fact": ""
+  },
+  {
+    "id": "urinary-bladder",
+    "name": "Urinary bladder",
+    "concepts": [
+      "FMA15900"
+    ],
+    "region": "Pelvis",
+    "layer": "Organ",
+    "lesson": "urinary",
+    "function": "Stores urine before voiding.",
+    "description": "The empty bladder lies behind the pubic symphysis. The ureteric orifices bound the trigone superiorly.",
+    "fact": ""
+  },
+  {
+    "id": "skin",
+    "name": "Skin",
+    "concepts": [
+      "FMA7163"
+    ],
+    "region": "Entire body",
+    "layer": "Surface",
+    "lesson": "orientation",
+    "function": "Forms an external protective barrier.",
+    "description": "Use the contour to locate superficial landmarks, then hide this layer to inspect deeper structures.",
+    "fact": ""
+  },
+  {
+    "id": "inferior-vena-cava",
+    "name": "Inferior vena cava",
+    "concepts": [
+      "FMA10951"
+    ],
+    "region": "Abdomen",
+    "layer": "Vein",
+    "lesson": "abdomen-anatomy",
+    "function": "Returns systemic venous blood from below the diaphragm.",
+    "description": "It lies to the right of the abdominal aorta and passes through the diaphragm.",
+    "fact": ""
+  },
+  {
+    "id": "superior-vena-cava",
+    "name": "Superior vena cava",
+    "concepts": [
+      "FMA4720"
+    ],
+    "region": "Chest",
+    "layer": "Vein",
+    "lesson": "heart-anatomy",
+    "function": "Returns venous blood from the upper body to the right atrium.",
+    "description": "The right and left brachiocephalic veins unite to form it.",
+    "fact": ""
+  },
+  {
+    "id": "left-internal-jugular-vein",
+    "name": "Left internal jugular vein",
+    "concepts": [
+      "FMA4762"
+    ],
+    "region": "Head",
+    "layer": "Vein",
+    "lesson": "neck",
+    "function": "Returns venous blood from the brain and deep head and neck.",
+    "description": "It travels in the carotid sheath and joins the subclavian vein.",
+    "fact": ""
+  },
+  {
+    "id": "right-internal-jugular-vein",
+    "name": "Right internal jugular vein",
+    "concepts": [
+      "FMA4754"
+    ],
+    "region": "Head",
+    "layer": "Vein",
+    "lesson": "neck",
+    "function": "Returns venous blood from the brain and deep head and neck.",
+    "description": "It travels in the carotid sheath and joins the subclavian vein.",
+    "fact": ""
+  },
+  {
+    "id": "left-femoral-vein",
+    "name": "Left femoral vein",
+    "concepts": [
+      "FMA21189"
+    ],
+    "region": "Lower limb",
+    "layer": "Vein",
+    "lesson": "knee",
+    "function": "Returns venous blood from the lower limb.",
+    "description": "In the femoral triangle it lies medial to the femoral artery.",
+    "fact": ""
+  },
+  {
+    "id": "right-femoral-vein",
+    "name": "Right femoral vein",
+    "concepts": [
+      "FMA21188"
+    ],
+    "region": "Lower limb",
+    "layer": "Vein",
+    "lesson": "knee",
+    "function": "Returns venous blood from the lower limb.",
+    "description": "In the femoral triangle it lies medial to the femoral artery.",
+    "fact": ""
   }
 ]
