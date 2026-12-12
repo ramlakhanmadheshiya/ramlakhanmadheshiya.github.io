@@ -54,10 +54,14 @@
   <section class="card" id="few-turns" aria-label="Few Turns">
     <div class="head">
       <img src="/BrainnovaStudio/media/few-turns/icon.svg?v=77c58d652d" alt="" width="72" height="72">
-      <div><p class="name">Few Turns</p></div>
+      <div>
+        <p class="name">Few Turns</p>
+        <p class="meta" id="few-turns-meta">Android · v1.0.4 · 65.0 MB</p>
+        <p class="meta">Uploaded <time id="few-turns-uploaded" datetime="2026-12-12T18:22:07Z">12 Dec 2026, 11:52 PM IST</time></p>
+      </div>
     </div>
     <div class="buttons">
-      <a class="btn primary" href="https://github.com/ramlakhanmadheshiya/few-turns/releases/latest/download/few-turns.apk" aria-label="Download Few Turns APK">Download APK</a>
+      <a class="btn primary" id="few-turns-apk" href="https://github.com/ramlakhanmadheshiya/few-turns/releases/download/v1.0.4/few-turns.apk" aria-label="Download Few Turns APK">Download APK</a>
     </div>
   </section>
 
@@ -144,6 +148,28 @@
   </section>
 </main>
 <script>
+  fetch("https://api.github.com/repos/ramlakhanmadheshiya/few-turns/releases/latest", {cache: "no-cache"}).then(r => {
+    if (!r.ok) return null;
+    return r.json();
+  }).then(release => {
+    if (!release || !/^v[0-9]+\.[0-9]+\.[0-9]+$/.test(release.tag_name)) return;
+    const apk = release.assets.find(asset => asset.name === "few-turns.apk" && asset.state === "uploaded");
+    if (!apk || !Number.isFinite(apk.size)) return;
+    const uploadedAt = new Date(apk.created_at);
+    if (Number.isNaN(uploadedAt.getTime())) return;
+    const uploaded = document.getElementById("few-turns-uploaded");
+    document.getElementById("few-turns-meta").textContent =
+      "Android · " + release.tag_name + " · " + (apk.size / 1_000_000).toFixed(1) + " MB";
+    uploaded.dateTime = apk.created_at;
+    uploaded.textContent = new Intl.DateTimeFormat("en-IN", {
+      dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata"
+    }).format(uploadedAt) + " IST";
+    document.getElementById("few-turns-apk").href =
+      "https://github.com/ramlakhanmadheshiya/few-turns/releases/download/" + release.tag_name + "/few-turns.apk";
+  }).catch(() => {
+    // The static details and link point to the same verified release.
+  });
+
   fetch("thinktounlock/version.json", {cache: "no-store"}).then(r => r.json()).then(v => {
     document.getElementById("ttu-meta").textContent = "Android · version " + v.version + " · " + v.size_mb + " MB · " + v.date;
     document.getElementById("ttu-apk").href = "thinktounlock/" + (v.apk || "ThinkToUnlock-1.0.0.apk");
