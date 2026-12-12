@@ -160,8 +160,22 @@
       </ol>
     </details>
   </section>
+  <section class="card" id="mirrorlock" aria-label="Mirrorlock">
+    <a class="btn primary" id="mirrorlock-apk" href="/BrainnovaStudio/games/mirrorlock/mirrorlock.apk" download="mirrorlock.apk">Download Mirrorlock APK</a>
+  </section>
 </main>
 <script>
+  fetch("/BrainnovaStudio/play/mirrorlock/build.json?t=" + Date.now(), {cache: "no-store"}).then(r => {
+    if (!r.ok) throw new Error("Version unavailable");
+    return r.json();
+  }).then(build => {
+    if (!build.version) return;
+    const link = document.getElementById("mirrorlock-apk");
+    const url = new URL(link.href);
+    url.searchParams.set("v", build.version);
+    link.href = url;
+  }).catch(() => {});
+
   const uploadTime = new Intl.DateTimeFormat("en-IN", {
     timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric",
     hour: "numeric", minute: "2-digit", hour12: true, timeZoneName: "short",
