@@ -1,98 +1,1138 @@
 {
   "lessons": [
     {
-      "id": "bones",
-      "title": "Bones & landmarks",
-      "category": "Osteology",
-      "summary": "The clavicle holds the shoulder away from the chest. The scapula provides a mobile socket, and the humerus forms the arm side of the joint.",
+      "id": "orientation",
+      "title": "Position, planes & movements",
+      "category": "Anatomical foundations",
+      "summary": "Anatomical position, orthogonal reference planes, directional terminology, axes of motion, and clinical imaging conventions.",
       "sections": [
         {
-          "title": "Clavicle",
-          "body": "Trace it from the sternoclavicular joint medially to the acromioclavicular joint laterally. It transmits forces from the upper limb to the axial skeleton."
+          "title": "1. Standard anatomical & supine positions",
+          "body": "• Standard anatomical position: standing erect, eyes looking straight ahead (orbitomeatal/Frankfort plane horizontal), upper limbs hanging at sides, palms facing anteriorly (supinated), thumbs pointing laterally, feet together facing forward.\n• All descriptions—including left and right—always refer to the subject's body, never the observer.\n• Clinical variants: Supine (lying face up), Prone (face down), Lateral decubitus (lying on side), Lithotomy (supine with hips/knees flexed & abducted for perineal exams), Trendelenburg (supine with head tilted lower than feet)."
         },
         {
-          "title": "Scapula",
-          "body": "The scapular spine separates the supraspinous and infraspinous fossae. Follow the spine laterally to the acromion. The coracoid projects anteriorly. The shallow glenoid cavity faces laterally."
+          "title": "2. Planes & sections",
+          "body": "• Median (midsagittal) plane: vertical midline plane dividing the body into equal right and left halves.\n• Sagittal (parasagittal) planes: vertical planes parallel to the median plane.\n• Coronal (frontal) plane: vertical plane at right angles to the median plane separating anterior (ventral) from posterior (dorsal).\n• Transverse (axial/horizontal) plane: perpendicular to the long axis, dividing superior (cranial) from inferior (caudal).\n• Oblique planes cut across standard axes; longitudinal vs transverse sections describe tubular organs."
         },
         {
-          "title": "Humerus",
-          "body": "The head articulates with the glenoid. The greater tubercle accepts three rotator cuff insertions and the lesser tubercle accepts subscapularis. The intertubercular groove carries the tendon of the long head of biceps."
+          "title": "3. Directional & laterality terms",
+          "body": "• Anterior (ventral) vs Posterior (dorsal); Superior (cranial/rostral) vs Inferior (caudal).\n• Medial (closer to median plane) vs Lateral (farther from median plane); Intermediate (between two structures).\n• Proximal (nearer limb root/origin) vs Distal (farther from root).\n• Superficial vs Intermediate vs Deep (relative to skin surface).\n• Ipsilateral (same side) vs Contralateral (opposite side); Unilateral vs Bilateral.\n• Special terms: Palmar (volar) vs Dorsal in hand; Plantar vs Dorsal in foot."
         },
         {
-          "title": "Clinical link",
-          "body": "The axillary nerve passes near the surgical neck. A fracture here may weaken deltoid and reduce sensation over the upper lateral arm."
+          "title": "4. Axes & joint movements",
+          "body": "• Flexion (decreases angle, usually anterior in sagittal plane) vs Extension (increases angle; hyperextension goes beyond anatomical position). Exception: at knee, flexion moves leg posteriorly; at ankle, dorsiflexion lifts toes up and plantarflexion points toes down.\n• Abduction (away from midline in coronal plane; digits away from 3rd finger or 2nd toe) vs Adduction (toward midline).\n• Circumduction: sequential flexion–abduction–extension–adduction tracing a cone.\n• Rotation: medial (internal) vs lateral (external) around a longitudinal axis; Pronation vs Supination of forearm at radioulnar joints.\n• Inversion (sole inward) vs Eversion (sole outward) at subtalar/transverse tarsal joints.\n• Protraction/Retraction (scapula/mandible), Elevation/Depression, Opposition/Reposition (thumb)."
+        },
+        {
+          "title": "5. Clinical & imaging correlation",
+          "body": "• Axial CT and MRI slices are viewed from the patient's feet looking upward toward the head: Anterior is at the top of the screen, Posterior at the bottom, Patient's RIGHT is on the viewer's LEFT, and Patient's LEFT is on the viewer's RIGHT.\n• Knowing standard axes prevents dangerous laterality errors during surgery, nerve blocks, and chest tube placement."
+        },
+        {
+          "title": "6. Body cavities & serous membranes",
+          "body": "• Dorsal cavity: Cranial cavity (brain) + Vertebral canal (spinal cord), lined by three meninges.\n• Ventral cavity: Thoracic cavity (two pleural cavities + pericardial cavity + mediastinum) separated by the diaphragm from the Abdominopelvic cavity (peritoneal cavity + retroperitoneum + pelvic cavity).\n• Serous membranes have a parietal layer (somatic pain-sensitive, lines wall) and visceral layer (autonomic, stretch-sensitive only, invests organ) with thin lubricating serous fluid between them."
+        },
+        {
+          "title": "7. Anatomical variations & symmetry",
+          "body": "• Normal variation is common (~10–15% in vessels, e.g., aberrant obturator artery, retrocecal vs pelvic appendix, palmaris longus agenesis).\n• Bilateral asymmetry: liver & appendix on right; spleen & cardiac apex on left; right kidney slightly lower; right main bronchus wider/shorter/vertical; left testicular vein drains to left renal vein while right drains to IVC."
+        },
+        {
+          "title": "8. High-yield viva & exam checklist",
+          "body": "• Distinguish anatomical vs clinical laterality on axial CT/MRI vs PA/AP radiographs.\n• Explain why supine vs upright posture shifts pleural effusion (costodiaphragmatic recess) and intraperitoneal free fluid (hepatorenal Morison's pouch supine; rectouterine Douglas pouch upright)."
+        }
+      ]
+    },
+    {
+      "id": "osteology",
+      "title": "Osteology",
+      "category": "Anatomical foundations",
+      "summary": "Bone classification, macroscopic & microscopic structure, ossification, blood supply (nutrient artery law), and fracture healing.",
+      "sections": [
+        {
+          "title": "1. Classification of bones",
+          "body": "• By shape: Long bones (femur, humerus, phalanges — act as levers), Short bones (carpals, tarsals — weight transfer & shock absorption), Flat bones (skull vault, sternum, ribs, scapula — protection & hematopoiesis), Irregular bones (vertebrae, hip bone, sphenoid), Sesamoid bones (patella, pisiform, fabella — embedded in tendons to alter pull angle & reduce friction), Pneumatic bones (maxilla, frontal, ethmoid, sphenoid — air-filled sinuses lightening skull).\n• By development: Dermal/membranous (skull vault, clavicle) vs Cartilaginous/endochondral (most limb bones, skull base) vs Membranocartilaginous (clavicle, mandible, occipital/temporal parts)."
+        },
+        {
+          "title": "2. Parts of a young growing long bone",
+          "body": "• Diaphysis: tubular shaft of compact bone enclosing a marrow cavity; ossifies from a primary ossification center (week 8 fetal).\n• Epiphyses: expanded articular ends covered by hyaline cartilage; ossify from secondary centers (mostly postnatal, except distal femur & proximal tibia present at birth — medicolegal sign of term maturity).\n• Epiphyseal plate (physis): hyaline cartilage disc responsible for longitudinal bone growth; zones from epiphysis to diaphysis are Resting -> Proliferating -> Hypertrophic -> Calcifying -> Ossification.\n• Metaphysis: flared, highly vascular trabecular zone adjacent to the growth plate."
+        },
+        {
+          "title": "3. Periosteum, endosteum & bone marrow",
+          "body": "• Periosteum: outer fibrous layer + inner cellular osteogenic cambium layer; richly innervated (responsible for severe bone pain) and anchors tendons/ligaments via Sharpey's (perforating) fibers. Absent over articular surfaces and sesamoids.\n• Endosteum: single-cell osteogenic lining of the medullary cavity and trabeculae.\n• Red marrow (hematopoietic) fills all bones in infancy; gradually converts to fatty yellow marrow in adult long-bone shafts, remaining red in axial skeleton (sternum, ribs, vertebrae, ilium, skull) and proximal femur/humerus."
+        },
+        {
+          "title": "4. Blood supply & Law of Ossification",
+          "body": "• Nutrient artery: enters shaft via nutrient foramen obliquely, supplying marrow and inner 2/3 of cortex. 'Direction of nutrient canal' rule: 'Toward the elbow I flee, from the knee I go free' (points away from the growing end, which is the end whose epiphysis fuses last).\n• Periosteal arteries: supply outer 1/3 of compact cortex.\n• Metaphyseal & Epiphyseal arteries: form rich periarticular anastomoses; before epiphyseal fusion, the growth plate acts as a relative barrier between metaphyseal and epiphyseal circulations."
+        },
+        {
+          "title": "5. Clinical anatomy & viva pearls",
+          "body": "• Acute hematogenous osteomyelitis in children targets the metaphysis because slow hairpin capillary loops allow bacteria to settle.\n• Salter-Harris fractures involve the epiphyseal growth plate (Type I–V); Types III–V carry higher risk of premature growth arrest.\n• Medicolegal age estimation uses appearance & fusion of ossification centers (e.g., distal femur appears at 36 weeks gestation; iliac crest fuses ~20–22 years)."
+        },
+        {
+          "title": "6. Microscopic bone structure & remodeling",
+          "body": "• Woven (immature/fracture callus) bone has random collagen vs Lamellar (mature) bone arranged in parallel sheets.\n• Cortical osteon (Haversian system): central Haversian canal (vessels/nerves) -> concentric lamellae -> osteocytes in lacunae linked by canaliculi -> transverse Volkmann's canals.\n• Bone cells: Osteoprogenitor -> Osteoblasts (lay down osteoid, alkaline phosphatase) -> Osteocytes (mechanosensors) vs Osteoclasts (multinucleated macrophage-lineage cells in Howship's lacunae, acid + cathepsin K resorption under RANKL/PTH)."
+        },
+        {
+          "title": "7. Ossification patterns & fracture healing",
+          "body": "• Intramembranous ossification (direct mesenchyme -> bone): flat skull vault bones, facial bones, clavicle (medial/lateral shaft).\n• Endochondral ossification (hyaline cartilage model -> bone): all limb long bones, vertebrae, skull base.\n• Fracture repair stages: (1) Hematoma & inflammation -> (2) Soft fibrocartilaginous callus -> (3) Hard woven-bone callus -> (4) Remodeling along mechanical stress lines (Wolff's law)."
+        },
+        {
+          "title": "8. High-yield viva & exam checklist",
+          "body": "• Law of ossification: primary center appears before birth (usually week 8), secondary centers appear after birth (except distal femur & proximal tibia); the epiphysis that appears first fuses last (except fibula!).\n• Remember nutrient canal rule: humerus (distal), radius/ulna (proximal), femur (proximal), tibia/fibula (distal)."
+        }
+      ]
+    },
+    {
+      "id": "arthrology",
+      "title": "Arthrology",
+      "category": "Anatomical foundations",
+      "summary": "Structural and functional classification of joints, synovial mechanics, lubrication, Hilton's law, and joint stability.",
+      "sections": [
+        {
+          "title": "1. Fibrous joints (Synarthroses — immovable/minimal)",
+          "body": "• Sutures: skull bones united by sutural ligament (plane, serrate, squamous, denticulate); obliterate with age (synostosis).\n• Syndesmosis: bones joined by an interosseous membrane or ligament allowing slight give (e.g., inferior tibiofibular joint, middle radioulnar interosseous membrane).\n• Gomphosis: peg-and-socket articulation holding tooth roots inside alveolar sockets via the periodontal ligament."
+        },
+        {
+          "title": "2. Cartilaginous joints",
+          "body": "• Primary cartilaginous (Synchondrosis): united by hyaline cartilage; immovable and mostly temporary, ossifying after growth (e.g., epiphyseal growth plates, spheno-occipital synchondrosis, 1st sternocostal joint).\n• Secondary cartilaginous (Symphysis): midline joints where articular surfaces are coated with hyaline cartilage and united by a compressible fibrocartilage disc; slightly movable (amphiarthrosis). Examples: pubic symphysis, intervertebral discs, manubriosternal joint."
+        },
+        {
+          "title": "3. Synovial joints (Diarthroses — freely movable)",
+          "body": "• Key features: (1) Hyaline articular cartilage (avascular, aneural, nourished by synovial fluid; fibrocartilage instead in TMJ & sternoclavicular), (2) Joint cavity with viscous hyaluronic-acid-rich synovial fluid, (3) Synovial membrane (lines capsule, secretes & absorbs fluid, stops at cartilage margins), (4) Fibrous capsule reinforced by intrinsic/extrinsic ligaments.\n• Intra-articular discs/menisci improve congruence, distribute load, and direct synovial fluid."
+        },
+        {
+          "title": "4. Classification of synovial joints",
+          "body": "• Plane (gliding): intercarpal, intertarsal, acromioclavicular, facet joints.\n• Hinge (ginglymus — uniaxial): elbow (humeroulnar), ankle (talocrural), interphalangeal.\n• Pivot (trochoid — uniaxial rotation): proximal & distal radioulnar, median atlantoaxial.\n• Condyloid / Bicondylar: knee (modified hinge), TMJ.\n• Ellipsoid (biaxial): radiocarpal (wrist), MCP, atlanto-occipital.\n• Saddle (sellar — biaxial + rotation): 1st carpometacarpal (thumb opposition), sternoclavicular, calcaneocuboid.\n• Ball-and-socket (spheroidal — multiaxial): glenohumeral (shoulder), hip."
+        },
+        {
+          "title": "5. Stability, Hilton's law & clinical pearls",
+          "body": "• Three pillars of joint stability: Bony congruence (strongest in hip, weak in shoulder), Ligaments (resist extreme range), Muscle tone (most important dynamic stabilizer).\n• Hilton's Law: the nerve supplying a joint also supplies the muscles moving that joint and the skin overlying the joint/insertions — explaining referred pain (e.g., hip disease presenting as knee pain via obturator/femoral nerves).\n• Close-packed position: maximal congruence and taut ligaments (e.g., knee full extension); Loose-packed position: maximal joint volume where effusions settle (e.g., slight knee flexion)."
+        },
+        {
+          "title": "6. Lubrication, blood supply & nerve supply",
+          "body": "• Synovial fluid (dialysate of plasma + hyaluronate & lubricin from Type B synoviocytes) nourishes avascular hyaline cartilage via compression-decompression pumping ('weeping lubrication').\n• Articular arteries form dense periarticular anastomoses (circulus vasculosus) around the capsule margin; veins accompany arteries.\n• Hilton's law explains referred pain: obturator/femoral nerve hip pain felt at medial knee; phrenic nerve irritation felt at C4 shoulder tip."
+        },
+        {
+          "title": "7. Biomechanics & clinical disorders",
+          "body": "• Osteoarthritis: wear-and-tear degeneration of hyaline articular cartilage -> joint space narrowing, subchondral sclerosis, osteophytes, subchondral cysts.\n• Rheumatoid arthritis: autoimmune pannus proliferation of synovial membrane eroding cartilage and subchondral bone.\n• Aspiration/arthrocentesis approaches the joint along its extensor/accessible aspect avoiding major neurovascular bundles."
+        }
+      ]
+    },
+    {
+      "id": "muscular",
+      "title": "Muscular system",
+      "category": "Anatomical foundations",
+      "summary": "Classification of muscle tissue, fiber architecture, functional groups, neuromuscular junctions, and compartment syndromes.",
+      "sections": [
+        {
+          "title": "1. Types of muscle tissue",
+          "body": "• Skeletal muscle: voluntary, striated, long cylindrical unbranched fibers with multiple peripheral nuclei; innervated by somatic alpha motor neurons; triad T-tubule system at A–I junction.\n• Cardiac muscle: involuntary, striated, branching short cells with 1–2 central nuclei, joined by intercalated discs (desmosomes + gap junctions); dyad T-tubules at Z-line; myogenic rhythmicity modulated by ANS.\n• Smooth muscle: involuntary, non-striated, spindle-shaped cells with single central cigar-shaped nucleus; caveolae replace T-tubules; calmodulin-driven contraction."
+        },
+        {
+          "title": "2. Architecture & force vs range",
+          "body": "• Parallel/strap muscles (sartorius, rectus abdominis) and fusiform muscles (biceps brachii) have long fibers giving maximal excursion/speed.\n• Pennate muscles insert obliquely onto tendons: unipennate (flexor pollicis longus), bipennate (rectus femoris, dorsal interossei), multipennate (deltoid acromial fibers), circumpennate (tibialis anterior). Oblique packing increases physiological cross-sectional area (force) at the expense of excursion.\n• Circular/sphincteric muscles (orbicularis oculi/oris) close orifices."
+        },
+        {
+          "title": "3. Functional roles & actions",
+          "body": "• Prime mover (Agonist): initiates/executes the target movement.\n• Antagonist: opposes and smoothly brakes the agonist via reciprocal inhibition.\n• Synergist: assists agonist or prevents unwanted secondary motion at multi-joint muscles (e.g., wrist extensors stabilizing wrist during finger flexion).\n• Fixator: stabilizes proximal bone/origin (e.g., trapezius/serratus fixing scapula during arm abduction)."
+        },
+        {
+          "title": "4. Connective tissue, motor units & nerve entry",
+          "body": "• Epimysium wraps whole muscle -> Perimysium wraps fascicles -> Endomysium wraps individual muscle fibers.\n• Motor unit = 1 alpha motor neuron + all muscle fibers it innervates (small ratio 1:5 in extraocular/hand muscles for precision; large ratio 1:1000+ in gluteus/quadriceps for power).\n• Neurovascular hilum usually enters the deep, protected aspect of a muscle belly."
+        },
+        {
+          "title": "5. Clinical anatomy",
+          "body": "• Compartment syndrome: hemorrhage or edema within tight osteofascial septa (e.g., anterior leg, flexor forearm) raises pressure above capillary perfusion -> ischemic necrosis (Volkmann ischemic contracture). Treat with urgent fasciotomy.\n• Disuse/LMN denervation causes flaccid atrophy; tendon reflex testing (e.g., biceps C5–C6, triceps C7, patellar L3–L4, Achilles S1) assesses spinal segment integrity."
+        },
+        {
+          "title": "6. Sliding filament & neuromuscular physiology link",
+          "body": "• Sarcomere (Z-disc to Z-disc): thin actin filaments + thick myosin filaments; A-band stays constant during contraction while I-band and H-zone shorten.\n• Motor end-plate: somatic alpha motor axon releases ACh onto nicotinic receptors; autoimmune antibodies here cause Myasthenia Gravis (fatigable ptosis/diplopia).\n• Skeletal muscle fibers: Type I (slow oxidative, red, postural, high mitochondria) vs Type IIb/x (fast glycolytic, white, rapid sprint bursts)."
+        },
+        {
+          "title": "7. Tendons, aponeuroses & bursae",
+          "body": "• Tendons (dense regular collagen type I) transmit tension across joints with minimal bulk; synovial tendon sheaths surround tendons crossing osseofibrous tunnels (carpal tunnel, tarsal tunnel).\n• Aponeuroses are broad flat sheets (external oblique, palmar aponeurosis, galea aponeurotica).\n• Bursae are fluid-filled synovial sacs reducing friction over bony prominences (subacromial, olecranon, prepatellar 'housemaid's knee', infrapatellar 'clergyman's knee')."
+        }
+      ]
+    },
+    {
+      "id": "bones",
+      "title": "Shoulder girdle & humerus",
+      "category": "Upper limb dissection",
+      "summary": "Clavicle, scapula, and proximal/shaft/distal humerus osteology, muscle attachments, neurovascular relations, and classic fractures.",
+      "sections": [
+        {
+          "title": "1. Clavicle — osteology & clinical links",
+          "body": "• Horizontal S-shaped long bone lacking a medullary cavity; first bone to ossify (intramembranous mainly, 2 primary centers at week 5–6; sternal epiphysis fuses last ~22–25 yrs).\n• Medial 2/3 is rounded/convex anteriorly (sternoclavicular joint); lateral 1/3 is flat/concave anteriorly (acromioclavicular joint); inferior surface has subclavian groove (subclavius) + conoid tubercle & trapezoid line (coracoclavicular ligament).\n• Fractures classically occur at the junction of medial 2/3 and lateral 1/3: medial fragment pulled up by sternocleidomastoid, lateral fragment drops with arm weight; threatens subclavian vessels and brachial plexus."
+        },
+        {
+          "title": "2. Scapula — surfaces, borders & processes",
+          "body": "• Spans ribs 2 to 7 posteriorly. Costal surface forms subscapular fossa (subscapularis). Dorsal surface divided by scapular spine into supraspinous and infraspinous fossae, continuing laterally as the acromion.\n• Lateral angle bears shallow pear-shaped glenoid cavity (deepened by fibrocartilaginous glenoid labrum) with supraglenoid tubercle (biceps long head) and infraglenoid tubercle (triceps long head).\n• Coracoid process projects anteriorly: origin of biceps short head + coracobrachialis; insertion of pectoralis minor; attachment of coracoclavicular and coracoacromial ligaments.\n• Suprascapular notch: transverse scapular ligament bridges it; suprascapular nerve passes UNDER, suprascapular artery passes OVER ('Army over Navy')."
+        },
+        {
+          "title": "3. Humerus — proximal & shaft landmarks",
+          "body": "• Head faces medially, superiorly, posteriorly (~130° neck-shaft angle, ~30° retroversion). Anatomical neck marks capsule attachment; Surgical neck is narrowest and contacted by axillary nerve + posterior circumflex humeral vessels.\n• Greater tubercle (lateral): supraspinatus, infraspinatus, teres minor ('SIT'). Lesser tubercle (anterior): subscapularis.\n• Intertubercular (bicipital) groove carries long head of biceps tendon + ascending branch of anterior circumflex humeral artery. Attachments: 'A Lady Between Two Majors' — Pectoralis major (lateral lip), Teres major (medial lip), Latissimus dorsi (floor).\n• Midshaft: lateral deltoid tuberosity; posterior radial (spiral) groove carrying radial nerve + profunda brachii artery."
+        },
+        {
+          "title": "4. Distal humerus & nerve injuries by fracture level",
+          "body": "• Capitulum (lateral, articulates with radial head); Trochlea (medial pulley, articulates with ulnar trochlear notch). Coronoid & radial fossae anteriorly; deep olecranon fossa posteriorly.\n• Three classic humeral nerve-fracture pairings:\n  1. Surgical neck -> Axillary nerve (deltoid paralysis, regimental badge numbness).\n  2. Midshaft / spiral groove -> Radial nerve (wrist drop, triceps usually spared).\n  3. Supracondylar (children) -> Brachial artery (Volkmann contracture) + Median/AIN nerve.\n  4. Medial epicondyle -> Ulnar nerve (clawing, hypothenar/interosseous weakness)."
+        },
+        {
+          "title": "5. Scapular winging & side determination",
+          "body": "• Serratus anterior (long thoracic nerve, C5–C7) holds medial scapular border against chest wall; injury (e.g., axillary clearance) causes winging of scapula when pushing against a wall.\n• Side determination of humerus: head medial/up, bicipital groove anterior, olecranon fossa posterior."
+        },
+        {
+          "title": "6. Complete muscle attachment map",
+          "body": "• Clavicle: Sternocleidomastoid (medial superior), Pectoralis major (medial anterior), Deltoid (lateral anterior), Trapezius (lateral posterior), Subclavius (inferior subclavian groove).\n• Scapula: Supraspinatus/Infraspinatus/Teres minor/Subscapularis; Trapezius & Deltoid on spine/acromion; Levator scapulae + Rhomboids (medial border); Serratus anterior (costal medial border); Pectoralis minor + Coracobrachialis + Biceps short head (coracoid).\n• Humerus: SITS on tubercles; Pectoralis major, Latissimus dorsi, Teres major in bicipital groove; Deltoid (deltoid tuberosity); Coracobrachialis (mid-medial); Brachialis (anterior distal); Triceps lateral/medial heads (above/below radial groove)."
+        },
+        {
+          "title": "7. Arterial anastomoses around scapula & elbow",
+          "body": "• Scapular anastomosis (collateral bypass if 1st/3rd part axillary or subclavian artery is ligated between thyrocervical trunk and subscapular artery): Suprascapular artery + Dorsal scapular artery anastomose with Circumflex scapular artery.\n• Elbow anastomosis: Profunda brachii + Superior/Inferior ulnar collateral arteries anastomose around epicondyles with radial/ulnar recurrent branches."
         }
       ]
     },
     {
       "id": "cuff",
-      "title": "Rotator cuff",
-      "category": "Muscles",
-      "summary": "The cuff keeps the head of the humerus centered in the glenoid as larger muscles move the arm.",
+      "title": "Rotator cuff & shoulder joint",
+      "category": "Upper limb dissection",
+      "summary": "SITS muscle attachments, actions, innervation, glenohumeral ligaments, bursae, and impingement/dislocation mechanics.",
       "sections": [
         {
-          "title": "Supraspinatus",
-          "body": "From the supraspinous fossa to the superior facet of the greater tubercle. It contributes to initiating abduction. Suprascapular nerve."
+          "title": "1. Rotator cuff muscles (SITS)",
+          "body": "• Supraspinatus: supraspinous fossa -> superior facet of greater tubercle; initiates 0–15° abduction; Suprascapular nerve (C5–C6).\n• Infraspinatus: infraspinous fossa -> middle facet of greater tubercle; external rotation; Suprascapular nerve (C5–C6).\n• Teres minor: upper lateral scapular border -> inferior facet of greater tubercle; external rotation & weak adduction; Axillary nerve (C5–C6).\n• Subscapularis: subscapular fossa -> lesser tubercle; internal rotation & adduction; Upper and Lower subscapular nerves (C5–C6)."
         },
         {
-          "title": "Infraspinatus and teres minor",
-          "body": "Both externally rotate the arm. Infraspinatus inserts on the middle facet of the greater tubercle and uses the suprascapular nerve. Teres minor inserts on the inferior facet and uses the axillary nerve."
+          "title": "2. Glenohumeral joint architecture",
+          "body": "• Multiaxial ball-and-socket synovial joint sacrificing bony stability for extreme mobility (humeral head surface ~3x glenoid area).\n• Fibrous capsule attaches to glenoid margin and anatomical neck, lax inferiorly (axillary pouch) and reinforced anteriorly by superior, middle, and inferior glenohumeral ligaments plus coracohumeral ligament.\n• Rotator cuff tendons blend with the capsule everywhere EXCEPT inferiorly — making anterior-inferior dislocation (~95%) the commonest pattern."
         },
         {
-          "title": "Subscapularis",
-          "body": "From the anterior scapula to the lesser tubercle. It internally rotates the arm and is supplied by the upper and lower subscapular nerves."
+          "title": "3. Bursae & subacromial impingement",
+          "body": "• Subacromial (subdeltoid) bursa lies beneath the coracoacromial arch (acromion + coracoacromial ligament + coracoid) and separates it from the supraspinatus tendon.\n• Painful arc syndrome: tenderness/impingement between 60° and 120° of abduction as the supraspinatus tendon and inflamed bursa compress under the acromion.\n• Subscapular bursa communicates directly with the joint cavity."
         },
         {
-          "title": "Study in 3D",
-          "body": "Hide the deltoid and rotate the model. Locate the supraspinous and infraspinous fossae posteriorly, then look anteriorly for subscapularis."
+          "title": "4. Scapulohumeral rhythm & clinical tests",
+          "body": "• Full 180° arm elevation uses 2:1 ratio (120° glenohumeral + 60° scapular upward rotation via trapezius and serratus anterior).\n• Empty can (Jobe) test isolates supraspinatus; Lift-off / Belly-press tests subscapularis; Hornblower's/external rotation lag tests infraspinatus & teres minor.\n• Calcific tendinitis and degenerative tears affect the supraspinatus most often near its relatively hypovascular 'critical zone' 1 cm proximal to insertion."
+        },
+        {
+          "title": "5. Dislocations, Bankart & Hill-Sachs lesions",
+          "body": "• Anterior-inferior shoulder dislocation accounts for >95% of cases (abducted + externally rotated arm forced backward): humeral head slips beneath glenoid.\n• Bankart lesion: avulsion of anteroinferior glenoid labrum.\n• Hill-Sachs lesion: compression fracture of posterolateral humeral head against anterior glenoid rim.\n• Always check Axillary nerve (deltoid contraction + regimental badge sensation) and radial pulse BEFORE and AFTER reduction!"
+        },
+        {
+          "title": "6. Adhesive capsulitis & calcific tendinitis",
+          "body": "• Frozen shoulder (adhesive capsulitis): fibrotic thickening of inferior axillary pouch limits passive AND active external rotation first, then abduction.\n• Subacromial bursitis / rotator cuff impingement: painful arc between 60° and 120° of abduction; full-thickness tear prevents initiating abduction (positive drop-arm test)."
         }
       ]
     },
     {
       "id": "arm",
-      "title": "Deltoid & arm muscles",
-      "category": "Muscles",
-      "summary": "Compare the main movers at the shoulder with flexors and extensors at the elbow.",
+      "title": "Arm and forearm compartments",
+      "category": "Upper limb dissection",
+      "summary": "Deltoid, anterior/posterior arm muscles, cubital fossa, flexor/extensor forearm layers, and arterial anastomoses.",
       "sections": [
         {
-          "title": "Deltoid",
-          "body": "Attaches proximally to the lateral clavicle, acromion and scapular spine. All three parts converge on the deltoid tuberosity. Middle fibers abduct the arm. Anterior fibers assist flexion and posterior fibers assist extension. Axillary nerve."
+          "title": "1. Deltoid & shoulder abductors",
+          "body": "• Deltoid originates from lateral clavicle, acromion, and scapular spine and inserts on the deltoid tuberosity; supplied by Axillary nerve (C5–C6).\n• Middle multipennate fibers abduct 15°–90°; anterior fibers flex & medially rotate; posterior fibers extend & laterally rotate.\n• Above 90°, trapezius and serratus anterior upwardly rotate the glenoid."
         },
         {
-          "title": "Biceps brachii",
-          "body": "The long head begins at the supraglenoid region and the short head begins at the coracoid. The tendon inserts at the radial tuberosity. Biceps flexes the elbow and supinates the forearm. Musculocutaneous nerve."
+          "title": "2. Anterior & posterior arm compartments",
+          "body": "• Anterior (flexor) compartment — all supplied by Musculocutaneous nerve (C5–C7):\n  - Coracobrachialis (coracoid -> mid-medial humerus; pierced by musculocutaneous nerve).\n  - Biceps brachii (short head: coracoid; long head: supraglenoid tubercle through joint & bicipital groove -> radial tuberosity + bicipital aponeurosis; powerful supinator of flexed forearm & elbow flexor).\n  - Brachialis (anterior distal humerus -> coronoid process/ulnar tuberosity; pure elbow flexor in any position; lateral strip gets minor radial proprioception).\n• Posterior (extensor) compartment — supplied by Radial nerve (C6–C8): Triceps brachii (long head: infraglenoid tubercle; lateral head: above radial groove; medial head: below radial groove -> olecranon)."
         },
         {
-          "title": "Brachialis",
-          "body": "The brachialis runs from the anterior humerus to the ulna and flexes the elbow in any forearm position. It receives its main supply from the musculocutaneous nerve."
+          "title": "3. Cubital fossa (anterior elbow)",
+          "body": "• Boundaries: superiorly imaginary line between humeral epicondyles; laterally brachioradialis; medially pronator teres; floor = brachialis & supinator; roof = fascia + bicipital aponeurosis + median cubital vein (prime venipuncture site).\n• Contents from lateral to medial ('MBBR' / 'TAN' -> Tendon, Artery, Nerve): Radial nerve (just lateral under brachioradialis), Biceps tendon, Brachial artery (bifurcating into radial & ulnar arteries), Median nerve (most medial)."
         },
         {
-          "title": "Triceps brachii",
-          "body": "Its long head begins at the infraglenoid tubercle. All three heads converge on the olecranon and extend the elbow. Radial nerve."
+          "title": "4. Forearm compartments & innervation rules",
+          "body": "• Anterior (flexor-pronator) compartment (8 muscles): Superficial (PT, FCR, PL, FCU), Intermediate (FDS), Deep (FDP, FPL, PQ). ALL supplied by Median nerve (or its AIN branch to FPL, lateral half FDP, PQ) EXCEPT FCU and medial half of FDP (Ulnar nerve).\n• Posterior (extensor-supinator) compartment (12 muscles): Superficial (brachioradialis, ECRL, ECRB, ED, EDM, ECU, anconeus) & Deep (supinator, APL, EPB, EPL, EI). ALL supplied by Radial nerve / Posterior interosseous nerve (PIN)."
+        },
+        {
+          "title": "5. Clinical correlations",
+          "body": "• Lateral epicondylitis ('tennis elbow') affects the common extensor origin (especially ECRB); medial epicondylitis ('golfer's elbow') affects the common flexor origin.\n• Posterior interosseous nerve entrapment at the arcade of Frohse (supinator) causes finger drop without wrist drop (ECRL spared) and no sensory loss."
+        },
+        {
+          "title": "6. Forearm flexor & extensor muscle table",
+          "body": "• Anterior superficial (4, common flexor origin on medial epicondyle): Pronator teres (median), Flexor carpi radialis (median), Palmaris longus (median), Flexor carpi ulnaris (ulnar).\n• Anterior intermediate (1): Flexor digitorum superficialis (median, splits at middle phalanx — Camper's chiasm).\n• Anterior deep (3): Flexor digitorum profundus (lateral half AIN/median; medial half ulnar), Flexor pollicis longus (AIN), Pronator quadratus (AIN).\n• Posterior superficial (7): Brachioradialis, ECRL (radial nerve directly); ECRB, ED, EDM, ECU, Anconeus (PIN / deep radial).\n• Posterior deep (5): Supinator, APL, EPB, EPL, EI (all PIN)."
+        },
+        {
+          "title": "7. High-yield clinical lesions",
+          "body": "• Brachial artery at cubital fossa: standard site for BP auscultation (medial to biceps tendon).\n• Anterior interosseous nerve (AIN) palsy (Kiloh-Nevin): inability to make an 'OK' sign (weak FPL + index FDP) with NO sensory loss.\n• Radial nerve at spiral groove vs PIN: radial nerve causes wrist + finger drop + radial sensory loss; PIN spares ECRL so wrist extends weakly with radial deviation."
         }
       ]
     },
     {
       "id": "nerves",
-      "title": "Nerves & clinical anatomy",
-      "category": "Clinical anatomy",
-      "summary": "Pair each nerve with its muscles and a landmark you can find on the model.",
+      "title": "Axilla and brachial plexus",
+      "category": "Upper limb dissection",
+      "summary": "Axillary boundaries and spaces, brachial plexus roots-to-branches, terminal nerve lesions, and Erb's/Klumpke's palsies.",
       "sections": [
         {
-          "title": "Axillary nerve",
-          "body": "Supplies deltoid and teres minor. It travels with the posterior circumflex humeral artery through the quadrangular space and around the surgical neck."
+          "title": "1. Axilla walls, spaces & axillary artery",
+          "body": "• Pyramidal space: apex (cervicoaxillary canal: clavicle, 1st rib, superior scapula); anterior wall (pectoralis major/minor); posterior wall (subscapularis, teres major, latissimus dorsi); medial wall (upper ribs + serratus anterior); lateral wall (intertubercular groove).\n• Pectoralis minor divides axillary artery into 3 parts (1, 2, 3 branches respectively): Part 1 (superior thoracic), Part 2 (thoracoacromial + lateral thoracic), Part 3 (subscapular, anterior & posterior circumflex humeral).\n• Intermuscular spaces posteriorly: Quadrangular space (axillary nerve + PCHA), Upper triangular space (circumflex scapular artery), Lower triangular interval (radial nerve + profunda brachii artery)."
         },
         {
-          "title": "Suprascapular nerve",
-          "body": "Passes through the suprascapular notch beneath the superior transverse scapular ligament and supplies supraspinatus and infraspinatus."
+          "title": "2. Brachial plexus blueprint (C5–T1)",
+          "body": "• 'Real Teenagers Drink Cold Beer': Roots (C5–T1 anterior rami between scalenus anterior & medius) -> Trunks (Upper C5–C6, Middle C7, Lower C8–T1) -> Divisions (3 anterior, 3 posterior behind clavicle) -> Cords (named around 2nd part of axillary artery) -> Branches.\n• Root branches: Dorsal scapular (C5 — rhomboids), Long thoracic (C5–C7 — serratus anterior). Trunk branch: Suprascapular (Upper trunk) + nerve to subclavius.\n• Cords: Lateral cord (anterior upper + middle) -> Musculocutaneous + lateral root of median + lateral pectoral. Medial cord (anterior lower) -> Ulnar + medial root of median + medial pectoral + medial cutaneous nerves of arm/forearm. Posterior cord (all 3 posterior divisions) -> Axillary, Radial, Thoracodorsal, Upper & Lower subscapular ('STAR')."
         },
         {
-          "title": "Musculocutaneous nerve",
-          "body": "Typically pierces coracobrachialis, supplies the anterior arm compartment and continues as the lateral cutaneous nerve of the forearm."
+          "title": "3. Upper vs Lower plexus palsies",
+          "body": "• Erb-Duchenne palsy (Upper trunk C5–C6, Erb's point — 6 nerves meet): traction during birth/shoulder fall. Arm hangs in 'waiter's tip' (adducted, medially rotated, elbow extended, forearm pronated); biceps & brachioradialis reflexes lost; sensory loss over lateral arm/forearm.\n• Klumpke's palsy (Lower trunk C8–T1): forced hyperabduction (grabbing branch/breech delivery). Paralysis of intrinsic hand muscles ('claw hand') + medial forearm/hand sensory loss + Horner's syndrome (ptosis, miosis, anhidrosis) if T1 sympathetic ramus is avulsed."
         },
         {
-          "title": "Radial nerve",
-          "body": "Supplies triceps and passes along the posterior humerus in the radial groove. A lesion there can affect wrist and finger extension."
+          "title": "4. Terminal nerve lesion syndromes",
+          "body": "• Radial nerve (axilla -> wrist drop + triceps loss + sensory loss posterior arm/1st dorsal web; midshaft -> wrist drop, triceps spared).\n• Median nerve (elbow -> 'ape hand' thumb flattening, 'hand of benediction' on attempted fist, loss of pronation & lateral 3.5 palmar sensation; wrist/carpal tunnel -> thenar wasting + lateral 3.5 sensory loss, palm center spared).\n• Ulnar nerve (wrist -> severe clawing of 4th & 5th digits; elbow -> 'ulnar paradox' less clawing because FDP to 4th/5th is also paralyzed; Froment's sign positive due to adductor pollicis weakness)."
+        },
+        {
+          "title": "5. Cutaneous dermatomes & peripheral nerve maps",
+          "body": "• Dermatomes: C4 (shoulder cape), C5 (lateral arm — regimental badge = axillary nerve), C6 (lateral forearm & thumb), C7 (middle finger), C8 (ring/little finger & medial forearm), T1 (medial arm — intercostobrachial T2 supplies axilla floor).\n• Reflexes: Biceps jerk (C5–C6, musculocutaneous), Brachioradialis jerk (C5–C6, radial), Triceps jerk (C7, radial)."
+        },
+        {
+          "title": "6. Winged scapula, Saturday night palsy & claw hand",
+          "body": "• Long thoracic nerve (C5–C7) injury during axillary dissection/chest tube -> medial scapular winging.\n• 'Saturday night palsy' (compression of radial nerve in spiral groove) -> wrist drop, MCP extension loss, intact triceps.\n• 'Ulnar paradox': ulnar injury at WRIST produces worse clawing of digits 4–5 than at ELBOW because intact FDP at the wrist pulls IP joints into deeper flexion."
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "title": "Hand and joints",
+      "category": "Upper limb dissection",
+      "summary": "Carpals, wrist/CMC joints, palmar aponeurosis, carpal tunnel, Guyon's canal, intrinsic muscles, and arterial arches.",
+      "sections": [
+        {
+          "title": "1. Carpals, wrist & thumb joints",
+          "body": "• Proximal row (lateral to medial): Scaphoid, Lunate, Triquetrum, Pisiform ('She Looks Too Pretty'). Distal row: Trapezium, Trapezoid, Capitate, Hamate ('Try To Catch Her').\n• Radiocarpal joint: ellipsoid synovial joint between distal radius + triangular fibrocartilage disc and scaphoid/lunate/triquetrum (ulna does NOT articulate directly with carpals).\n• 1st Carpometacarpal joint (trapezium + 1st metacarpal): saddle joint permitting thumb opposition; common site of OA.\n• Scaphoid receives retrograde blood supply distally -> waist fractures risk proximal pole avascular necrosis (tenderness in anatomical snuffbox)."
+        },
+        {
+          "title": "2. Carpal tunnel & Guyon's canal",
+          "body": "• Carpal tunnel floor = carpal arch; roof = flexor retinaculum (attaches laterally to scaphoid tubercle & trapezium ridge, medially to pisiform & hook of hamate). Contents (10 structures): 4 FDS tendons, 4 FDP tendons, 1 FPL tendon (radial bursa), and Median nerve.\n• Carpal tunnel syndrome: nocturnal paresthesia & numbness over lateral 3.5 digits (sparing central palm supplied by palmar cutaneous branch), thenar wasting, positive Phalen's & Tinel's signs.\n• Guyon's canal (superficial to flexor retinaculum between pisiform & hook of hamate, roofed by palmar carpal ligament): transmits Ulnar nerve and Ulnar artery (handlebar neuropathy)."
+        },
+        {
+          "title": "3. Intrinsic hand muscles (20 muscles)",
+          "body": "• Thenar eminence (3: Abductor pollicis brevis, Flexor pollicis brevis, Opponens pollicis — 'OAF'): recurrent branch of Median nerve (deep head of FPB often ulnar).\n• Hypothenar eminence (3: Abductor, Flexor, Opponens digiti minimi): Deep ulnar nerve.\n• Adductor pollicis (oblique + transverse heads): Deep ulnar nerve (tested by Froment's sign).\n• Lumbricals (4, from FDP tendons -> dorsal extensor expansions): flex MCP and extend IP joints ('lumbrical-plus' / Z-position). Lateral 2 = Median; Medial 2 = Deep ulnar.\n• Interossei: 4 Dorsal (bipennate — DAB: Abduct away from 3rd digit) & 3–4 Palmar (unipennate — PAD: Adduct toward 3rd digit). ALL supplied by Deep ulnar nerve."
+        },
+        {
+          "title": "4. Arterial arches, snuffbox & bursae",
+          "body": "• Anatomical snuffbox boundaries: laterally APL & EPB; medially EPL; floor scaphoid & trapezium; contents radial artery, cephalic vein origin, superficial radial nerve.\n• Superficial palmar arch: mainly ulnar artery + superficial palmar branch of radial (lies deep to palmar aponeurosis). Deep palmar arch: mainly radial artery + deep branch of ulnar (on metacarpal bases).\n• Synovial flexor sheaths: little finger sheath is continuous with ulnar bursa; thumb sheath forms radial bursa; digits 2–4 stop blindly (can spread via midpalmar/thenar spaces)."
+        },
+        {
+          "title": "5. Dorsal extensor zones, hood & deformities",
+          "body": "• Extensor retinaculum divides dorsal wrist into 6 compartments: (1) APL+EPB (de Quervain's tenosynovitis — positive Finkelstein test), (2) ECRL+ECRB, (3) EPL (around Lister's tubercle), (4) ED+EI, (5) EDM, (6) ECU.\n• Extensor expansion (dorsal hood): central slip inserts on middle phalanx; lateral bands + lumbrical/interosseous slips insert on distal phalanx.\n• Mallet finger: avulsion of extensor insertion on distal phalanx -> DIP flexion drop. Boutonnière deformity: central slip rupture -> PIP flexion + DIP hyperextension."
+        },
+        {
+          "title": "6. Deep palmar spaces & infections",
+          "body": "• Midpalmar space (under medial flexor tendons 3–5) vs Thenar space (under lateral flexor tendons/index); separated by oblique septum to 3rd metacarpal.\n• Kanavel's 4 cardinal signs of infectious flexor tenosynovitis: (1) fusiform digit swelling, (2) flexed resting posture, (3) tenderness along flexor sheath, (4) severe pain on passive extension.\n• Allen test verifies collateral radial & ulnar patency via palmar arches before radial arterial cannulation."
+        }
+      ]
+    },
+    {
+      "id": "thorax",
+      "title": "Chest wall and mediastinum",
+      "category": "Thorax dissection",
+      "summary": "Thoracic inlet/outlet, ribs, intercostal VAN neurovascular bundle, sternal angle landmarks, mediastinal divisions, and diaphragm.",
+      "sections": [
+        {
+          "title": "1. Thoracic cage & sternal angle (T4–T5)",
+          "body": "• Ribs 1–7 true (articulate directly with sternum); 8–10 false (via 7th costal cartilage); 11–12 floating. Typical ribs articulate posteriorly with two vertebral bodies (demifacets) and one transverse process.\n• Sternal angle (Angle of Louis) at T4–T5 disc marks: (1) 2nd costal cartilage, (2) boundary between superior & inferior mediastinum, (3) aortic arch beginning & ending, (4) tracheal bifurcation (carina), (5) azygos vein arching over right lung root into SVC, (6) thoracic duct crossing left."
+        },
+        {
+          "title": "2. Intercostal muscles & neurovascular bundle",
+          "body": "• External intercostal (fibers inferomedially, 'hands in pockets', becomes anterior intercostal membrane), Internal intercostal (inferolaterally, posterior membrane), Innermost intercostal / transversus thoracis.\n• Neurovascular bundle lies in the costal groove between internal and innermost intercostals in order Vein (top), Artery (middle), Nerve (bottom) — VAN.\n• Clinical rule: perform thoracentesis or chest-tube insertion just ABOVE the superior border of a rib to avoid lacerating the bundle.\n• Anterior intercostal arteries (upper 6 spaces) come from internal thoracic artery; posterior intercostals (3–11) come from descending thoracic aorta."
+        },
+        {
+          "title": "3. Mediastinal subdivisions & contents",
+          "body": "• Superior mediastinum (above T4–T5): thymus, brachiocephalic veins, upper SVC, aortic arch + 3 branches, trachea, esophagus, thoracic duct, vagus, phrenic, and left recurrent laryngeal nerve (hooks under aortic arch).\n• Anterior inferior mediastinum: fat, lymph nodes, internal thoracic vessels, thymic remnants.\n• Middle mediastinum: heart & pericardium, ascending aorta, pulmonary trunk, lower SVC, phrenic nerves (anterior to lung roots).\n• Posterior mediastinum (T5–T12): descending thoracic aorta, esophagus & vagal plexus, azygos/hemiazygos veins, thoracic duct, sympathetic chains & splanchnic nerves."
+        },
+        {
+          "title": "4. Diaphragm attachments, openings & nerve supply",
+          "body": "• Dome-shaped musculotendinous partition with central trefoil tendon; supplied motor/sensory centrally by Phrenic nerves (C3–C5), peripheral sensory by lower 6 intercostal nerves (referred pain to C4 shoulder tip via supraclavicular nerves).\n• Three major hiatuses ('I Ate 10 Eggs At 12'):\n  - Caval opening (T8, central tendon): IVC + right phrenic nerve.\n  - Esophageal hiatus (T10, muscular right crus sling): esophagus + anterior/posterior vagal trunks + left gastric esophageal branches.\n  - Aortic hiatus (T12, behind median arcuate ligament): aorta + thoracic duct + azygos vein."
+        },
+        {
+          "title": "5. Azygos venous system & thoracic sympathetic chain",
+          "body": "• Azygos vein begins at L1–L2 (right ascending lumbar + subcostal), passes through aortic hiatus (T12), ascends on right of thoracic vertebrae in posterior mediastinum, arches over right lung root at T4, and drains into SVC.\n• Hemiazygos (lower left, crosses right at T8) & Accessory hemiazygos (upper left, crosses at T7) drain left intercostal spaces into azygos — important collateral pathway in IVC obstruction.\n• Thoracic sympathetic trunks lie on rib heads: greater splanchnic (T5–T9), lesser (T10–T11), least (T12) pierce diaphragmatic crura to celiac/aorticorenal ganglia."
+        },
+        {
+          "title": "6. Mechanics of respiration & clinical chest anatomy",
+          "body": "• Quiet inspiration: diaphragm contraction (vertical) + external intercostals elevating ribs ('pump-handle' upper ribs increase AP diameter; 'bucket-handle' lower ribs increase transverse diameter).\n• Thoracic outlet syndrome: compression of subclavian artery / lower brachial plexus (C8–T1) between scalenus anterior & medius or over a cervical rib -> medial hand paresthesia + weak radial pulse (Adson's test)."
+        }
+      ]
+    },
+    {
+      "id": "heart-anatomy",
+      "title": "Heart and coronary circulation",
+      "category": "Thorax dissection",
+      "summary": "Pericardium and sinuses, heart chambers and valves, coronary arterial anatomy/dominance, cardiac veins, and conduction.",
+      "sections": [
+        {
+          "title": "1. Pericardium & surfaces/borders",
+          "body": "• Outer fibrous pericardium blends with central tendon of diaphragm; inner serous pericardium has parietal and visceral (epicardial) layers enclosing the pericardial cavity.\n• Transverse pericardial sinus lies posterior to ascending aorta/pulmonary trunk and anterior to SVC (used for surgical cross-clamping). Oblique pericardial sinus is a cul-de-sac behind the left atrium.\n• Surfaces: Anterior = RV (mostly) + RA + strip of LV; Inferior (diaphragmatic) = LV (2/3) + RV (1/3); Base (posterior, T6–T9) = LA (faces esophagus); Apex = LV at left 5th ICS, midclavicular line."
+        },
+        {
+          "title": "2. Internal features of all 4 chambers",
+          "body": "• Right Atrium: smooth posterior sinus venarum (receives SVC, IVC with Eustachian valve, coronary sinus with Thebesian valve) separated from rough anterior pectinate wall by crista terminalis; interatrial septum bears fossa ovalis.\n• Right Ventricle: rough trabeculae carneae, 3 papillary muscles + chordae tendineae to tricuspid valve, moderator band (septomarginal trabecula carrying right bundle branch), smooth infundibulum leading to pulmonary valve.\n• Left Atrium: smooth wall receiving 4 pulmonary veins; left auricle has pectinate muscles.\n• Left Ventricle: wall 2–3x thicker than RV; 2 large papillary muscles (anterior/posterior) tethering bicuspid mitral valve; smooth aortic vestibule leading to aortic valve."
+        },
+        {
+          "title": "3. Coronary arteries & dominance",
+          "body": "• Arise from aortic sinuses just above aortic cusps; maximal myocardial perfusion occurs in DIASTOLE.\n• Right Coronary Artery (anterior aortic sinus): runs in right AV groove -> SA nodal branch (~60%), right marginal branch (RV margin), AV nodal branch (~80%), and in ~70% (right-dominant) gives Posterior Descending Artery (PDA) supplying posterior 1/3 of septum & inferior wall.\n• Left Coronary Artery (left posterior aortic sinus): short main stem dividing into (1) LAD (anterior IV sulcus -> anterior LV, apex, anterior 2/3 septum, bundle branches) and (2) Circumflex artery (left AV sulcus -> left marginal + lateral/posterior LV)."
+        },
+        {
+          "title": "4. Venous drainage & conduction system",
+          "body": "• Great cardiac vein (with LAD), middle cardiac vein (with PDA), and small cardiac vein (with right marginal/RCA) drain into the Coronary Sinus -> Right Atrium. Anterior cardiac veins drain directly into RA.\n• Conduction: SA node (upper crista terminalis) -> internodal tracts -> AV node (Koch's triangle: tendon of Todaro, septal tricuspid leaflet, coronary sinus ostium) -> Bundle of His (only electrical bridge across fibrous skeleton) -> R/L bundle branches -> Purkinje fibers."
+        },
+        {
+          "title": "5. Surface projection & valve auscultation",
+          "body": "• Valves lie behind the sternum along an oblique line (P-A-M-T anatomically), but auscultation listens downstream in blood flow:\n  - Aortic area: Right 2nd ICS, sternal border.\n  - Pulmonary area: Left 2nd ICS, sternal border.\n  - Tricuspid area: Left 4th–5th ICS, lower sternal border.\n  - Mitral (bicuspid) area: Cardiac apex (Left 5th ICS, midclavicular line)."
+        },
+        {
+          "title": "6. Cardiac fibrous skeleton & clinical correlations",
+          "body": "• Four dense collagenous valve rings + right/left fibrous trigones + membranous septum anchor valve cusps and electrically insulate atria from ventricles (except AV bundle of His).\n• Myocardial infarction localization: LAD occlusion -> anterior/septal LV + bundle branch block; LCx -> lateral LV; RCA -> inferior LV + SA/AV nodal bradycardia.\n• Left atrial enlargement (e.g., mitral stenosis) compresses the esophagus posteriorly (dysphagia) or left recurrent laryngeal nerve (Ortner's hoarseness)."
+        }
+      ]
+    },
+    {
+      "id": "respiratory-anatomy",
+      "title": "Pleura, airways and lungs",
+      "category": "Thorax dissection",
+      "summary": "Pleural reflections and recesses, trachea and bronchial tree, lung lobes/hila, and 10 bronchopulmonary segments.",
+      "sections": [
+        {
+          "title": "1. Pleura, innervation & surface markings",
+          "body": "• Visceral pleura invests lung & fissures (autonomic, pain-insensitive). Parietal pleura lines chest wall/diaphragm/mediastinum (costal & peripheral diaphragmatic = intercostal nerves; mediastinal & central diaphragmatic = phrenic nerve -> sharp localized pain or C4 shoulder referral).\n• Costodiaphragmatic recess is the lowest gutter where effusions collect upright. Inferior margins (Lung vs Pleura): Midclavicular = Rib 6 vs 8; Midaxillary = Rib 8 vs 10; Paravertebral = Rib 10 vs 12.\n• Cervical pleura (cupula) rises 2.5 cm above medial 1/3 of clavicle (protected by Sibson's fascia)."
+        },
+        {
+          "title": "2. Trachea & main bronchi",
+          "body": "• Trachea spans C6 (cricoid lower border) to T4–T5 (sternal angle), bifurcating at the carina; supported by 16–20 C-shaped hyaline cartilage rings completed posteriorly by trachealis muscle.\n• Right main bronchus is WIDER, SHORTER (2.5 cm), and MORE VERTICAL — hence aspirated foreign bodies (and misplaced ET tubes) enter the right lung far more often.\n• Left main bronchus is narrower, longer (5 cm), and more horizontal, passing beneath the aortic arch and anterior to esophagus."
+        },
+        {
+          "title": "3. Lungs, lobes & hilar anatomy",
+          "body": "• Right lung: 3 lobes (superior, middle, inferior) separated by oblique and horizontal fissures; larger/heavier.\n• Left lung: 2 lobes (superior, inferior) separated by oblique fissure; bears cardiac notch and lingula anteriorly.\n• Hilum (root of lung): Anterior-to-Posterior on BOTH sides is Vein, Artery, Bronchus ('VAB'). Superior-to-Inferior on Right = Eparterial bronchus, Pulmonary artery, Hyparterial bronchus, Inferior pulmonary vein; on Left = Pulmonary artery highest, Main bronchus, Inferior pulmonary vein."
+        },
+        {
+          "title": "4. Bronchopulmonary segments & clinical pearls",
+          "body": "• 10 pyramidal bronchopulmonary segments per lung: each aerated by a tertiary (segmental) bronchus and supplied by a dedicated segmental pulmonary artery branch, while pulmonary veins run INTERSEGMENTALLY in fibrous septa — enabling surgical resection of a single diseased segment.\n• Superior segment of lower lobe and posterior segment of upper lobe are classic aspiration pneumonia sites when supine.\n• Safe thoracentesis/pleural tap: 7th–9th ICS midscapular/posterior axillary line, hugging the upper border of the lower rib."
+        },
+        {
+          "title": "5. Pulmonary vs bronchial circulation & lymphatics",
+          "body": "• Pulmonary arteries carry deoxygenated blood from RV to alveoli for gas exchange; pulmonary veins return oxygenated blood (4 veins -> LA).\n• Bronchial arteries (1 right from 3rd posterior intercostal; 2 left from descending thoracic aorta) supply oxygenated nutrition to bronchi and visceral pleura.\n• Lymphatic drainage: intrapulmonary -> bronchopulmonary (hilar) -> tracheobronchial (carinal) -> paratracheal -> bronchomediastinal trunks (mostly right lymphatic duct; left upper lobe often drains to thoracic duct)."
+        },
+        {
+          "title": "6. Clinical correlations: pneumothorax, aspiration & Pancoast",
+          "body": "• Tension pneumothorax: one-way pleural air valve collapses ipsilateral lung and pushes mediastinum contralaterally (tracheal deviation + obstructive shock -> immediate needle decompression at 2nd ICS MCL or 4th–5th ICS anterior/midaxillary).\n• Pancoast (apical lung) tumor invades cervical pleura -> brachial plexus C8–T1 pain + cervical sympathetic chain Horner's syndrome + subclavian compression."
+        }
+      ]
+    },
+    {
+      "id": "abdomen-anatomy",
+      "title": "Abdominal wall, peritoneum and gut",
+      "category": "Abdomen and pelvis dissection",
+      "summary": "Abdominal layers, rectus sheath, inguinal canal & hernias, peritoneal sacs, epiploic foramen, and celiac/SMA/IMA territories.",
+      "sections": [
+        {
+          "title": "1. Anterior abdominal wall & rectus sheath",
+          "body": "• Layers: Skin -> Camper's (fatty) & Scarpa's (membranous) superficial fascia -> External oblique (inferomedial) -> Internal oblique (superomedial) -> Transversus abdominis (transverse) -> Transversalis fascia -> Extraperitoneal fat -> Parietal peritoneum.\n• Neurovascular plane runs between internal oblique and transversus abdominis (T7–T11 intercostals, T12 subcostal, L1 iliohypogastric/ilioinguinal; T10 = umbilicus).\n• Rectus sheath: above arcuate line (midway umbilicus-pubis), internal oblique splits to enclose rectus; BELOW arcuate line, all three aponeuroses pass ANTERIOR, leaving only transversalis fascia posteriorly (inferior epigastric vessels enter rectus sheath here)."
+        },
+        {
+          "title": "2. Inguinal canal & inguinal hernias",
+          "body": "• 4-cm oblique tunnel above medial half of inguinal ligament: Deep ring (in transversalis fascia, lateral to inferior epigastric vessels) to Superficial ring (triangular defect in external oblique aponeurosis, superolateral to pubic tubercle).\n• Walls: Anterior = EO aponeurosis (+ IO laterally); Posterior = transversalis fascia (+ conjoint tendon medially); Roof = arching IO & TA fibers; Floor = inguinal & lacunar ligaments. Contents: spermatic cord / round ligament + ilioinguinal nerve.\n• Indirect hernia: traverses deep ring LATERAL to inferior epigastric vessels (congenital patent processus vaginalis, can enter scrotum). Direct hernia: protrudes through Hesselbach's triangle (medial to inferior epigastric, lateral to rectus, above inguinal ligament)."
+        },
+        {
+          "title": "3. Peritoneum, lesser sac & retroperitoneum",
+          "body": "• Greater sac communicates with lesser sac (omental bursa behind stomach/lesser omentum) through the Epiploic foramen of Winslow: Anterior = free edge of lesser omentum (portal triad); Posterior = IVC; Superior = caudate lobe; Inferior = 1st part of duodenum.\n• Retroperitoneal organs ('SAD PUCKER'): Suprarenal glands, Aorta/IVC, Duodenum (D2–D4), Pancreas (except tail), Ureters, Colon (ascending/descending), Kidneys, Esophagus, Rectum (lower 2/3)."
+        },
+        {
+          "title": "4. Primitive gut arterial territories",
+          "body": "• Foregut (esophagus -> D2 major papilla; celiac trunk at T12): Left gastric, Splenic, Common hepatic arteries.\n• Midgut (distal D2 -> proximal 2/3 transverse colon; SMA at L1): jejunal/ileal arcades, ileocolic, right colic, middle colic.\n• Hindgut (distal 1/3 transverse colon -> upper anal canal; IMA at L3): left colic, sigmoid, superior rectal. Marginal artery of Drummond connects SMA and IMA; splenic flexure (Griffith's point) & rectosigmoid (Sudeck's point) are watershed ischemia zones."
+        },
+        {
+          "title": "5. Abdominal quadrants, regions & mesenteries",
+          "body": "• Nine-region grid defined by midclavicular lines + subcostal (L3) and intertubercular (L5) planes: Right/Left hypochondriac & Epigastric; Right/Left lumbar & Umbilical; Right/Left iliac & Hypogastric.\n• Peritoneal ligaments/mesenteries: Greater omentum ('policeman of abdomen', 4 layers from greater curvature), Lesser omentum (hepatogastric + hepatoduodenal), Mesentery proper (small bowel root runs obliquely from DJ flexure L2 left to right sacroiliac joint), Transverse mesocolon, Sigmoid mesocolon."
+        },
+        {
+          "title": "6. Stomach, spleen & GI vascular arcades",
+          "body": "• Stomach arterial supply (all celiac): left & right gastric (lesser curvature), left & right gastroepiploic (greater curvature), short gastrics (fundus). Posterior stomach bed: lesser sac, pancreas, left kidney/adrenal, splenic artery, transverse mesocolon.\n• Posterior duodenal ulcer (D1) erodes the Gastroduodenal artery -> life-threatening upper GI bleed.\n• Jejunum vs Ileum: Jejunum has thicker wall, taller plicae circulares, fewer arcades, longer vasa recta; Ileum has more fat in mesentery, numerous arcades, shorter vasa recta, and Peyer's patches."
+        }
+      ]
+    },
+    {
+      "id": "portal",
+      "title": "Liver, biliary tract and pancreas",
+      "category": "Abdomen and pelvis dissection",
+      "summary": "Liver ligaments and 8 Couinaud segments, portal vein & portosystemic shunts, biliary tree/Calot's triangle, and pancreas.",
+      "sections": [
+        {
+          "title": "1. Liver surfaces, ligaments & Couinaud segments",
+          "body": "• Held by falciform, coronary, right/left triangular ligaments; bare area on posterior aspect touches diaphragm without peritoneum.\n• Functional division follows Cantlie's line (gallbladder fossa to IVC): middle hepatic vein separates true right and left hemilivers. Eight Couinaud segments each receive an independent portal triad branch and drain via right/middle/left hepatic veins directly into IVC.\n• Porta hepatis transmits Portal vein (posterior), Hepatic artery proper (anterior-left), Common hepatic/bile duct (anterior-right)."
+        },
+        {
+          "title": "2. Portal vein & portosystemic anastomoses",
+          "body": "• Portal vein forms behind pancreatic neck (L1) by union of SMV and Splenic vein (which receives IMV); provides ~75% of liver blood flow.\n• Five major portosystemic shunts open in portal hypertension:\n  1. Lower esophagus: left gastric (portal) <-> esophageal/azygos (systemic) -> esophageal varices.\n  2. Anal canal: superior rectal <-> middle/inferior rectal -> anorectal varices.\n  3. Umbilicus: paraumbilical <-> superficial/inferior epigastric -> caput medusae.\n  4. Retroperitoneum (veins of Retzius): colic <-> lumbar/renal.\n  5. Bare area of liver: hepatic venules <-> phrenic veins."
+        },
+        {
+          "title": "3. Gallbladder & extrahepatic biliary tree",
+          "body": "• Gallbladder sits in cystic fossa (fundus at right 9th costal cartilage, MCL — Murphy's sign tenderness).\n• Right + left hepatic ducts -> common hepatic duct + cystic duct (spiral valves of Heister) -> Common bile duct (CBD) -> descends behind D1 & inside pancreatic head to join main pancreatic duct at Ampulla of Vater (major papilla, D2), regulated by Sphincter of Oddi.\n• Calot's (cystohepatic) triangle: bounded by common hepatic duct (medial), cystic duct (lateral/inferior), and inferior liver margin (superior). Houses the Cystic artery (usually from right hepatic artery) — Pringle maneuver clamps the hepatoduodenal ligament to halt hepatic bleeding."
+        },
+        {
+          "title": "4. Pancreas — parts, relations & ducts",
+          "body": "• Retroperitoneal (except tail in splenorenal ligament) across L1–L2. Head sits in duodenal C-loop with uncinate process hooking posterior to SMV/SMA; Neck overlies portal vein formation; Body lies anterior to aorta, left kidney/adrenal, splenic vein; Tail touches splenic hilum.\n• Main pancreatic duct (Wirsung) drains entire pancreas into major papilla; Accessory duct (Santorini) drains upper head into minor papilla.\n• Pancreatic head carcinoma compresses the adjacent CBD, causing painless progressive obstructive jaundice (Courvoisier's law)."
+        },
+        {
+          "title": "5. Liver histology & biliary clinical signs",
+          "body": "• Microscopic hepatic acinus (Rappaport): Zone 1 (periportal — richest oxygen, first hit by toxins); Zone 2 (midzonal); Zone 3 (pericentral around central vein — lowest oxygen, first to suffer ischemic necrosis & centrilobular acetaminophen toxicity).\n• Charcot's triad (ascending cholangitis): fever, RUQ pain, jaundice; Reynolds' pentad adds hypotension + altered mental status.\n• Murphy's sign: inspiratory arrest during RUQ palpation as inflamed gallbladder hits examiner's fingers; Boas' sign = referred hyperesthesia at right infrascapular angle (phrenic C3–C5 + splanchnic)."
+        },
+        {
+          "title": "6. Spleen relations & trauma pearls",
+          "body": "• Lies under left 9th–11th ribs along long axis of 10th rib (not palpable below costal margin unless ~2–3x enlarged, notched anterior border).\n• Suspensory ligaments: Gastrosplenic (short gastric & left gastroepiploic vessels) and Splenorenal (splenic artery/vein + pancreatic tail — risk of tail injury during splenectomy).\n• Kehr's sign: splenic rupture blood irritates left hemidiaphragm -> left shoulder-tip pain via phrenic nerve."
+        }
+      ]
+    },
+    {
+      "id": "urinary",
+      "title": "Kidneys, ureters and bladder",
+      "category": "Abdomen and pelvis dissection",
+      "summary": "Retroperitoneal kidney coverings, hilar VAP order, ureteric constrictions, bladder trigone, and micturition innervation.",
+      "sections": [
+        {
+          "title": "1. Kidneys — position & coverings",
+          "body": "• Retroperitoneal along T12–L3 (right kidney ~1–2 cm lower due to liver). Move 2–3 cm vertically with respiration.\n• Four coverings (deep to superficial): (1) Fibrous true capsule, (2) Perirenal fat, (3) Renal (Gerota's) fascia (open inferiorly, closed superiorly/laterally), (4) Pararenal fat.\n• Internal structure: outer cortex (glomeruli, PCT, DCT) projecting as renal columns of Bertin between 8–18 medullary renal pyramids -> renal papillae -> minor calyces -> major calyces -> renal pelvis."
+        },
+        {
+          "title": "2. Renal hilum & vasculature",
+          "body": "• Hilum order anterior-to-posterior: Renal Vein, Renal Artery, Renal Pelvis ('VAP').\n• Left renal vein is 3x longer than right, crossing anterior to abdominal aorta just below SMA (nutcracker entrapment risk), and receives left gonadal vein, left suprarenal vein, and lumbar vein.\n• Five end-arterial renal vascular segments (apical, upper, middle, lower, posterior) separated by avascular Brodel's line laterally — ideal surgical nephrotomy plane."
+        },
+        {
+          "title": "3. Ureters — course, blood supply & narrowings",
+          "body": "• 25-cm muscular tubes descending on psoas major (posterior to gonadal vessels, anterior to genitofemoral nerve), crossing pelvic brim over common/external iliac bifurcation, entering bladder obliquely (valvular flap prevents vesicoureteric reflux).\n• Segmental blood supply: upper from renal artery, middle from gonadal/aorta/iliac, lower from vesical/uterine arteries (note ureter passes inferior to uterine artery — 'water under the bridge').\n• Three stone-impaction sites: (1) Pelviureteric junction (PUJ), (2) Pelvic brim over iliac vessels, (3) Vesicoureteric junction (VUJ)."
+        },
+        {
+          "title": "4. Urinary bladder, trigone & innervation",
+          "body": "• Empty adult bladder lies retropubically behind pubic symphysis; distended dome rises extraperitoneally (allowing safe suprapubic catheterization).\n• Smooth internal Trigone (mesodermal origin) spans the two ureteric orifices and internal urethral orifice (interureteric crest); mucosa elsewhere forms folds (rugae).\n• Innervation: Parasympathetic (S2–S4 pelvic splanchnics) contracts detrusor + relaxes internal sphincter (emptying); Sympathetic (T11–L2) relaxes detrusor + contracts internal sphincter (storage); Somatic Pudendal nerve (S2–S4) controls external urethral sphincter."
+        },
+        {
+          "title": "5. Anterior relations of right vs left kidney",
+          "body": "• Right kidney anteriorly: right suprarenal gland, liver (hepatorenal recess of Morison), 2nd part of duodenum (D2), right colic (hepatic) flexure.\n• Left kidney anteriorly: left suprarenal gland, stomach, spleen, pancreatic body/tail, jejunum, left colic (splenic) flexure.\n• Posterior relations (both): diaphragm (pleural costodiaphragmatic recess behind upper pole!), psoas major, quadratus lumborum, transversus abdominis, subcostal (T12) + iliohypogastric + ilioinguinal (L1) nerves."
+        },
+        {
+          "title": "6. Male vs female urethra & clinical pearls",
+          "body": "• Male urethra (~20 cm): Preprostatic -> Prostatic (verumontanum/seminal colliculus, ejaculatory ducts, prostatic utricle) -> Membranous (narrowest except meatus, surrounded by external sphincter in deep perineal pouch) -> Spongy/bulbar & penile.\n• Female urethra (~4 cm): short, opens anterior to vaginal orifice; high UTI susceptibility.\n• Left varicocele (bag of worms) occurs more often because left testicular vein drains at 90° into left renal vein (whereas right drains obliquely into IVC); sudden new varicocele warrants ruling out renal cell carcinoma."
+        }
+      ]
+    },
+    {
+      "id": "pelvis",
+      "title": "Pelvic viscera and perineum",
+      "category": "Abdomen and pelvis dissection",
+      "summary": "Pelvic brim & diaphragm, ischioanal fossa, pectinate line, superficial/deep perineal pouches, pudendal canal, and uterine support.",
+      "sections": [
+        {
+          "title": "1. Bony pelvis & pelvic diaphragm",
+          "body": "• Pelvic brim (sacral promontory, ala, arcuate/pectineal lines, pubic crest/symphysis) divides false (greater) pelvis from true (lesser) pelvis. Obstetric conjugate (promontory to inner pubic symphysis) is the narrowest anteroposterior inlet diameter.\n• Pelvic diaphragm: Levator ani (puborectalis — forms anorectal sling maintaining continence; pubococcygeus; iliococcygeus) + Coccygeus. Innervated by nerve to levator ani (S4) & pudendal branches."
+        },
+        {
+          "title": "2. Anal triangle, ischioanal fossa & pectinate line",
+          "body": "• Anal triangle lies posterior to the line joining ischial tuberosities; houses anal canal, sphincters, and bilateral fat-filled ischioanal (ischiorectal) fossae (lined laterally by obturator internus & Alcock's pudendal canal).\n• Pectinate (dentate) line divides anal canal:\n  - Above (endoderm): columnar epithelium, visceral autonomic nerves (painless), superior rectal vein (portal), internal iliac lymph nodes.\n  - Below (ectoderm): stratified squamous, somatic inferior rectal nerve (acutely painful), inferior rectal vein (systemic), superficial inguinal lymph nodes."
+        },
+        {
+          "title": "3. Urogenital triangle & perineal pouches",
+          "body": "• Anterior triangle divided by the perineal membrane into Superficial perineal pouch (crura/bulb of penis or clitoris, ischiocavernosus, bulbospongiosus, superficial transverse perineal, Bartholin glands; bounded inferiorly by Colles fascia) and Deep perineal pouch (external urethral sphincter, deep transverse perineal, membranous urethra, bulbourethral Cowper glands).\n• Straddle injury rupturing bulbous urethra extravasates urine into superficial pouch -> scrotum, penis, and anterior abdominal wall deep to Scarpa's fascia (spares thighs due to fascia lata attachment)."
+        },
+        {
+          "title": "4. Pudendal nerve & reproductive viscera",
+          "body": "• Pudendal nerve (S2–S4) exits greater sciatic foramen below piriformis, winds posterior to ischial spine/sacrospinous ligament (palpated for pudendal nerve block), and enters lesser sciatic foramen into Alcock's canal.\n• Uterus is normally anteverted and anteflexed; supported actively by pelvic diaphragm/perineal body and passively by transverse cervical (cardinal), uterosacral, and pubocervical ligaments."
+        },
+        {
+          "title": "5. Pelvic blood supply, lymphatics & autonomic plexuses",
+          "body": "• Internal iliac artery divides into Posterior trunk ('I Love Going Places In My Very Own Underwear': Iliolumbar, Lateral sacral, Superior gluteal) and Anterior trunk (umbilical -> superior vesical, obturator, inferior vesical/vaginal, middle rectal, internal pudendal, inferior gluteal, uterine).\n• Superior hypogastric plexus (sympathetic, over L5 bifurcation) -> hypogastric nerves + pelvic splanchnics (S2–S4 parasympathetic) = Inferior hypogastric (pelvic) plexus. Injury during rectal/prostate surgery causes erectile/ejaculatory dysfunction."
+        },
+        {
+          "title": "6. Prostate, rectum & female genital tract relations",
+          "body": "• Prostate zones: Peripheral zone (70%, posterior — palpable on DRE, commonest site of adenocarcinoma); Transition zone (periurethral — BPH); Central zone.\n• Rectum has 3 lateral curves/Houston valves; upper 1/3 covered front & sides by peritoneum, middle 1/3 front only, lower 1/3 subperitoneal. Pouch of Douglas (rectouterine) is the lowest peritoneal cul-de-sac in females."
+        },
+        {
+          "title": "7. High-yield obstetric & surgical pearls",
+          "body": "• Episiotomy / perineal tear threatens the perineal body (central fibromuscular hub where bulbospongiosus, superficial/deep transverse perineal, external anal sphincter, and levator ani converge).\n• Diagonal conjugate (promontory to inferior pubic symphysis) minus 1.5–2 cm estimates true obstetric conjugate."
+        }
+      ]
+    },
+    {
+      "id": "endocrine",
+      "title": "Endocrine glands",
+      "category": "Abdomen and pelvis dissection",
+      "summary": "Thyroid & parathyroid relations/nerve hazards, suprarenal asymmetry & veins, pituitary sella relations, and endocrine development.",
+      "sections": [
+        {
+          "title": "1. Thyroid gland — capsules & surgical anatomy",
+          "body": "• Lateral lobes span thyroid cartilage oblique line down to 5th–6th tracheal ring (C5–T1); isthmus crosses 2nd–4th tracheal rings; pyramidal lobe (~40%) marks thyroglossal duct path.\n• True fibrous capsule vs False capsule (pretracheal fascia, anchored posteriorly to cricoid by Berry's suspensory ligament — explains upward movement on swallowing).\n• Arterial supply & nerve danger zones: Superior thyroid artery (from ECA) runs with External laryngeal nerve (ligate CLOSE to upper pole); Inferior thyroid artery (from thyrocervical trunk) crosses Recurrent laryngeal nerve (ligate AWAY/after identifying RLN). Venous drainage: superior/middle thyroid veins -> IJV; inferior thyroid veins -> left brachiocephalic vein."
+        },
+        {
+          "title": "2. Parathyroid glands",
+          "body": "• Usually 4 tiny yellowish-brown glands along the posterior border of thyroid lobes inside the false capsule.\n• Superior parathyroids arise from 4th pharyngeal pouch (constant position behind upper/mid thyroid); Inferior parathyroids arise from 3rd pharyngeal pouch alongside thymus (variable descent, can lie ectopic in superior mediastinum). Both supplied primarily by inferior thyroid arteries."
+        },
+        {
+          "title": "3. Suprarenal (adrenal) glands",
+          "body": "• Retroperitoneal atop kidneys inside Gerota's fascia, separated from kidney by perirenal fat (so adrenals stay in place in nephroptosis). Outer mesodermal cortex (steroids) + inner neural crest medulla (catecholamines).\n• Right gland: pyramidal/triangular, contacts IVC anteriorly & liver. Left gland: semilunar/crescentic, relates anteriorly to stomach, pancreas, splenic artery.\n• Three arterial sources: superior (inferior phrenic), middle (aorta), inferior (renal). Venous drainage: short right vein -> directly into IVC; longer left vein -> left renal vein."
+        },
+        {
+          "title": "4. Pituitary (hypophysis) & pineal glands",
+          "body": "• Sits in sella turcica of sphenoid, roofed by diaphragma sellae. Superior relation: optic chiasm (adenoma causes bitemporal hemianopsia); Lateral: cavernous sinus (CN III, IV, V1, V2, VI, ICA); Inferior: sphenoid air sinus (trans-sphenoidal surgical route).\n• Dual embryology: Adenohypophysis from Rathke's pouch (oral ectoderm); Neurohypophysis from diencephalon floor (neuroectoderm)."
+        },
+        {
+          "title": "5. Microscopic & functional histology of endocrine organs",
+          "body": "• Thyroid: cuboidal follicular cells surrounding thyroglobulin colloid (T3/T4) + parafollicular C-cells (calcitonin, neural crest/ultimobranchial origin).\n• Parathyroid: chief cells (PTH) + acidophilic oxyphil cells (increase with age).\n• Adrenal cortex ('GFR' outside-in): Zona Glomerulosa (aldosterone), Zona Fasciculata (cortisol — spongy lipid droplets), Zona Reticularis (androgens); Medulla = chromaffin cells (epinephrine/norepinephrine)."
+        },
+        {
+          "title": "6. Clinical syndromes & surgical pitfalls",
+          "body": "• Thyroglossal duct cyst: midline neck swelling that moves upward BOTH on swallowing AND on tongue protrusion (attached to foramen cecum of tongue).\n• Accidental parathyroid removal during total thyroidectomy causes acute hypocalcemia (Chvostek's & Trousseau's signs, tetany).\n• Pheochromocytoma (adrenal medulla tumor) causes episodic hypertension, headache, sweating, and palpitations."
+        }
+      ]
+    },
+    {
+      "id": "lymph",
+      "title": "Lymphatics and drainage",
+      "category": "Abdomen and pelvis dissection",
+      "summary": "Thoracic duct & right lymphatic duct territories, regional lymph node groups, breast/pelvic drainage, and Virchow's node.",
+      "sections": [
+        {
+          "title": "1. Thoracic duct — origin, course & territory",
+          "body": "• Largest lymphatic trunk (38–45 cm): begins at cisterna chyli anterior to L1–L2 -> enters thorax via aortic hiatus (T12) between aorta & azygos vein -> crosses obliquely from right to left behind esophagus at T5 -> ascends left of esophagus into neck -> arches over left subclavian artery/apex of lung to empty into LEFT jugulo-subclavian venous angle.\n• Drains BOTH lower limbs, abdomen, pelvis, left thorax, left upper limb, and left head/neck (~75% of body). Injury produces milky chylothorax."
+        },
+        {
+          "title": "2. Right lymphatic duct",
+          "body": "• Short (~1.2 cm) trunk formed by right jugular, subclavian, and bronchomediastinal trunks, emptying into the RIGHT jugulo-subclavian venous angle.\n• Drains right head/neck, right upper limb, right thoracic wall/lung, and convex upper liver surface (~25% of body)."
+        },
+        {
+          "title": "3. Head, neck & breast lymphatics",
+          "body": "• Cervical nodes: horizontal outer ring (submental, submandibular, parotid, mastoid, occipital) drains into deep cervical chain along IJV — notably Jugulodigastric node (palatine tonsil/posterior tongue) and Jugulo-omohyoid node (tongue).\n• Breast lymphatics: ~75% drain to Axillary nodes (anterior/pectoral -> central -> apical -> supraclavicular); medial quadrants drain to Parasternal (internal thoracic) nodes; subdiaphragmatic spread can reach liver."
+        },
+        {
+          "title": "4. Abdomen, pelvis & clinical correlations",
+          "body": "• Visceral abdominal lymph follows celiac, SMA, and IMA para-aortic nodes -> cisterna chyli.\n• Crucial embryological contrast: Testes & Ovaries drain to PARA-AORTIC (lumbar) nodes, whereas Scrotum, Vulva, Lower vagina, and Anal canal below pectinate line drain to SUPERFICIAL INGUINAL nodes!\n• Virchow's node (Troisier's sign): enlarged hard left supraclavicular node signaling gastric, esophageal, or testicular metastasis via thoracic duct."
+        },
+        {
+          "title": "5. Spleen, tonsils (Waldeyer's ring) & mucosal immunity",
+          "body": "• Waldeyer's lymphoid ring guards the aerodigestive entry: Pharyngeal tonsil (adenoids in nasopharynx roof), Tubal tonsils, Palatine tonsils (oropharynx), Lingual tonsils (posterior 1/3 tongue).\n• Palatine tonsil bed: superior constrictor + tonsillar artery (branch of facial artery — main source of post-tonsillectomy bleed!) + paratonsillar vein + glossopharyngeal nerve.\n• MALT / Peyer's patches sample gut antigens via M cells to generate secretory IgA."
+        },
+        {
+          "title": "6. Lymph node clinical exam & sentinel node biopsy",
+          "body": "• Sentinel lymph node mapping (dye/radiotracer) identifies the first draining axillary node in breast cancer or melanoma.\n• Peau d'orange skin in breast cancer results from dermal lymphatic blockage by tumor emboli; dimpling results from traction on Cooper's suspensory ligaments."
+        }
+      ]
+    },
+    {
+      "id": "hip",
+      "title": "Pelvis and femur",
+      "category": "Lower limb dissection",
+      "summary": "Hip bone & proximal femur, hip joint ligaments & AVN, gluteal nerves/Trendelenburg, femoral triangle, and adductor canal.",
+      "sections": [
+        {
+          "title": "1. Osteology of hip bone & proximal femur",
+          "body": "• Ilium, ischium, and pubis meet at the triradiate cartilage inside the acetabulum (fuses ~15–17 yrs). Landmarks: ASIS, iliac crest (highest point L4), ischial tuberosity (hamstrings + weight in sitting), greater/lesser sciatic foramina.\n• Femur: head (fovea for ligamentum teres), neck (~125° neck-shaft angle, ~15° anteversion), greater & lesser trochanters joined by intertrochanteric line anteriorly and crest posteriorly, spiral line, gluteal tuberosity, and posterior linea aspera."
+        },
+        {
+          "title": "2. Hip joint & femoral head vascularity",
+          "body": "• Multiaxial ball-and-socket deepened by acetabular labrum & transverse acetabular ligament.\n• Ligaments: Iliofemoral (Y-ligament of Bigelow — strongest in body, limits hyperextension), Pubofemoral (limits abduction/extension), Ischiofemoral (limits internal rotation).\n• Blood supply: medial & lateral circumflex femoral arteries (profunda femoris) form an extracapsular ring; retinacular branches ascend along the femoral neck. Intracapsular neck fractures shear these retinacular vessels, risking avascular necrosis (AVN) of the femoral head."
+        },
+        {
+          "title": "3. Gluteal region & Trendelenburg test",
+          "body": "• Superficial: Gluteus maximus (extends & laterally rotates hip; Inferior gluteal nerve L5–S2); Gluteus medius, minimus & TFL (abduct & medially rotate thigh; Superior gluteal nerve L4–S1).\n• Trendelenburg test: stance-side gluteus medius/minimus prevent pelvic drop on the raised-leg side; superior gluteal nerve injury drops the pelvis toward the unsupported side.\n• Deep lateral rotators: Piriformis (key landmark dividing greater sciatic foramen — sciatic nerve emerges inferiorly), obturator internus, gemelli, quadratus femoris.\n• Safe gluteal IM injection: upper-outer quadrant (avoids sciatic nerve)."
+        },
+        {
+          "title": "4. Femoral triangle & adductor canal",
+          "body": "• Femoral triangle: Superior = inguinal ligament; Lateral = sartorius; Medial = adductor longus; Floor = iliopsoas & pectineus.\n• Contents lateral to medial ('NAVEL'): Femoral Nerve (outside femoral sheath), Femoral Artery (at mid-inguinal point), Femoral Vein, Empty space (femoral canal — contains Cloquet's node, site of femoral hernia below & lateral to pubic tubercle), Lymphatics.\n• Adductor (Hunter's) canal passes deep to sartorius transmitting femoral artery/vein, saphenous nerve, and nerve to vastus medialis before exiting the adductor hiatus."
+        },
+        {
+          "title": "5. Gluteal vessels, sciatic nerve & piriformis syndrome",
+          "body": "• Structures exiting greater sciatic foramen ABOVE piriformis: Superior gluteal nerve & vessels.\n• Structures exiting BELOW piriformis: Sciatic nerve, Inferior gluteal nerve & vessels, Pudendal nerve, Internal pudendal vessels, Nerve to obturator internus, Posterior femoral cutaneous nerve, Nerve to quadratus femoris.\n• Pudendal nerve + internal pudendal vessels immediately re-enter pelvis via LESSER sciatic foramen."
+        },
+        {
+          "title": "6. Lower limb blood supply & cruciate anastomosis",
+          "body": "• Trochanteric anastomosis (around femoral neck): superior/inferior gluteal + medial/lateral circumflex femoral arteries.\n• Cruciate anastomosis (back of upper thigh): inferior gluteal + medial/lateral circumflex femoral + 1st perforating branch of profunda femoris — vital collateral bypass if external iliac/femoral artery is occluded proximal to profunda."
+        }
+      ]
+    },
+    {
+      "id": "knee",
+      "title": "Thigh, knee and leg",
+      "category": "Lower limb dissection",
+      "summary": "Thigh & leg fascial compartments, knee cruciates & menisci, popliteal fossa, and common fibular nerve palsy.",
+      "sections": [
+        {
+          "title": "1. Three compartments of the thigh",
+          "body": "• Anterior (Femoral nerve L2–L4): Quadriceps femoris (rectus femoris, vastus lateralis/medialis/intermedius — extend knee; rectus also flexes hip), Sartorius ('tailor's muscle'), Iliopsoas (chief hip flexor).\n• Medial (Obturator nerve L2–L4): Adductor longus, brevis, magnus (adductor part = obturator; hamstring part = tibial), Gracilis, Obturator externus.\n• Posterior hamstrings (Sciatic nerve: Tibial division except short head of biceps = Common fibular): Semitendinosus, Semimembranosus, Biceps femoris (extend hip & flex knee)."
+        },
+        {
+          "title": "2. Knee joint ligaments & menisci",
+          "body": "• Modified hinge synovial joint. Extracapsular: patellar ligament, tibial/MCL (broad, attached to medial meniscus), fibular/LCL (cord-like, separated from lateral meniscus by popliteus tendon).\n• Intracapsular (extrasynovial): ACL (anterior tibia -> lateral femoral condyle; prevents anterior tibial translation — Lachman/Anterior Drawer); PCL (posterior tibia -> medial femoral condyle; prevents posterior translation).\n• Menisci: Medial C-shaped, fixed to MCL (less mobile, torn 10x more often); Lateral O-shaped, more mobile. O'Donoghue's unhappy triad = ACL + MCL + Medial meniscus tear.\n• Popliteus unlocks the extended knee by laterally rotating the femur on the fixed tibia."
+        },
+        {
+          "title": "3. Popliteal fossa",
+          "body": "• Diamond-shaped posterior knee space: superolateral (biceps femoris), superomedial (semimembranosus & semitendinosus), inferolateral/medial (lateral & medial heads of gastrocnemius); roof = popliteal fascia pierced by small saphenous vein.\n• Contents superficial to deep: Tibial nerve & Common fibular nerve -> Popliteal vein -> Popliteal artery (deepest against capsule)."
+        },
+        {
+          "title": "4. Leg compartments & nerve injuries",
+          "body": "• Anterior leg (Deep fibular nerve; Anterior tibial artery): Tibialis anterior, EHL, EDL, fibularis tertius (dorsiflex ankle, extend toes). Prone to anterior compartment syndrome.\n• Lateral leg (Superficial fibular nerve): Fibularis longus & brevis (evert foot).\n• Posterior leg (Tibial nerve; Posterior tibial & fibular arteries): Superficial (gastrocnemius, soleus, plantaris — plantarflex) & Deep (popliteus, FHL, FDL, tibialis posterior).\n• Common fibular nerve wraps around the fibular neck: injury causes Foot Drop (loss of dorsiflexion & eversion) + high-stepping gait + lateral leg/dorsal foot numbness."
+        },
+        {
+          "title": "5. Genicular anastomosis & bursae around knee",
+          "body": "• Five genicular branches of popliteal artery (superomedial/lateral, middle, inferomedial/lateral) + descending genicular (femoral) + recurrent tibial branches form collateral network around patella.\n• Knee bursae: Suprapatellar bursa (communicates with joint cavity — distends in joint effusion!), Prepatellar ('housemaid's knee'), Superficial infrapatellar ('clergyman's knee'), Pes anserinus bursa (under Sartorius, Gracilis, Semitendinosus 'Say Grace before Tea' insertion on medial proximal tibia)."
+        },
+        {
+          "title": "6. Deep vein thrombosis (DVT) & saphenous system",
+          "body": "• Soleal venous sinuses in posterior calf act as peripheral muscle pump; prolonged immobility promotes DVT.\n• Great saphenous vein (longest vein, drains into femoral vein at saphenofemoral junction 3–4 cm inferolateral to pubic tubercle) vs Small saphenous vein (drains into popliteal vein). Perforators have one-way valves directing superficial -> deep flow."
+        }
+      ]
+    },
+    {
+      "id": "foot",
+      "title": "Ankle and foot",
+      "category": "Lower limb dissection",
+      "summary": "Talocrural ankle stability & sprains, tarsals, tarsal tunnel, foot arches, and plantar neurovascular layers.",
+      "sections": [
+        {
+          "title": "1. Ankle (talocrural) joint & sprains",
+          "body": "• Hinge joint between tibial/fibular mortise and talar trochlea (wider anteriorly -> most stable in dorsiflexion); dorsiflexion & plantarflexion occur here, whereas inversion & eversion occur at subtalar & transverse tarsal joints.\n• Medial (deltoid) ligament: very strong 4-part fan resisting eversion (severe eversion can avulse medial malleolus — Pott's fracture).\n• Lateral ligament: Anterior talofibular (ATFL — weakest, torn first in inversion sprains), Calcaneofibular (CFL), Posterior talofibular (PTFL)."
+        },
+        {
+          "title": "2. Tarsals & tarsal tunnel",
+          "body": "• Seven tarsals: Talus (no muscle attachments, transmits full body weight), Calcaneus (calcaneal tendon), Navicular, Cuboid, Medial/Intermediate/Lateral cuneiforms.\n• Tarsal tunnel (behind medial malleolus deep to flexor retinaculum), anterior-to-posterior ('Tom, Dick And Very Nervous Harry'): Tibialis posterior, flexor Digitorum longus, posterior tibial Artery, Vein, tibial Nerve, flexor Hallucis longus. Tibial nerve compression here causes burning plantar paresthesia."
+        },
+        {
+          "title": "3. Arches of the foot",
+          "body": "• Medial longitudinal arch (higher, elastic): calcaneus, talus (keystone), navicular, 3 cuneiforms, medial 3 metatarsals; supported by plantar calcaneonavicular (spring) ligament, tibialis posterior tendon, FHL/FDL, and plantar aponeurosis.\n• Lateral longitudinal arch (low, weight-bearing): calcaneus, cuboid, lateral 2 metatarsals; supported by long & short plantar ligaments and fibularis longus tendon.\n• Transverse arch: cuneiforms, cuboid, metatarsal bases; maintained by fibularis longus & tibialis posterior stirrup."
+        },
+        {
+          "title": "4. Sole layers, pulses & venous drainage",
+          "body": "• Sole has 4 muscle layers beneath thick plantar aponeurosis (inflammation = plantar fasciitis); tibial nerve splits into medial plantar (3.5 digits, mirror of median) and lateral plantar (1.5 digits + deep muscles, mirror of ulnar).\n• Pulses: Posterior tibial (behind medial malleolus); Dorsalis pedis (lateral to EHL tendon on dorsum).\n• Great saphenous vein ascends ANTERIOR to medial malleolus (accompanied by saphenous nerve); Small saphenous vein ascends POSTERIOR to lateral malleolus (accompanied by sural nerve)."
+        },
+        {
+          "title": "5. Four plantar muscle layers & vascular supply",
+          "body": "• Layer 1: Abductor hallucis, Flexor digitorum brevis, Abductor digiti minimi.\n• Layer 2: Quadratus plantae, 4 Lumbricals (+ FDL & FHL tendons).\n• Layer 3: Flexor hallucis brevis, Adductor hallucis, Flexor digiti minimi brevis.\n• Layer 4: 4 Dorsal interossei (DAB around 2nd toe axis!), 3 Plantar interossei (PAD toward 2nd toe!).\n• Plantar arch formed by lateral plantar artery + deep plantar branch of dorsalis pedis (in 1st intermetatarsal space)."
+        },
+        {
+          "title": "6. Ankle fractures & foot deformities",
+          "body": "• Pes planus (flatfoot): collapse of medial longitudinal arch (spring ligament / tibialis posterior dysfunction).\n• Pes cavus: abnormally high arch.\n• Talipes equinovarus (clubfoot): plantarflexed (equinus), inverted (varus), and forefoot adducted.\n• Morton's neuroma: entrapment/fibrosis of interdigital nerve (usually 3rd web space between 3rd & 4th metatarsal heads)."
+        }
+      ]
+    },
+    {
+      "id": "skull",
+      "title": "Skull and face",
+      "category": "Head and neck dissection",
+      "summary": "Cranial fossae and foramina, pterion & epidural bleed, trigeminal sensory zones, facial nerve, mastication, and cavernous sinus.",
+      "sections": [
+        {
+          "title": "1. Cranial fossae & foramina",
+          "body": "• Anterior cranial fossa: Cribriform plate of ethmoid (CN I olfactory filaments).\n• Middle cranial fossa: Optic canal (CN II + ophthalmic artery); Superior orbital fissure (CN III, IV, V1, VI + superior ophthalmic vein); Foramen rotundum (V2); Foramen ovale (V3 + accessory meningeal artery + lesser petrosal); Foramen spinosum (middle meningeal artery); Carotid canal (ICA + sympathetic plexus).\n• Posterior cranial fossa: Internal acoustic meatus (CN VII, VIII + labyrinthine artery); Jugular foramen (CN IX, X, XI + IJV); Hypoglossal canal (CN XII); Foramen magnum (medulla, vertebral arteries, spinal CN XI)."
+        },
+        {
+          "title": "2. Pterion, scalp & meningeal bleeds",
+          "body": "• Scalp layers ('SCALP'): Skin, Connective tissue (dense vascular), Aponeurosis (galea — wounds gape when cut transversely!), Loose areolar tissue ('danger layer' — emissary veins to dural sinuses; blood tracks into eyelids/black eye), Pericranium.\n• Pterion: H-shaped suture junction (frontal, parietal, sphenoid, temporal) overlying anterior branch of middle meningeal artery — trauma causes biconvex Epidural hematoma."
+        },
+        {
+          "title": "3. Face — sensory vs motor & mastication",
+          "body": "• Sensation: Trigeminal nerve — V1 ophthalmic (forehead/cornea), V2 maxillary (cheek/upper lip), V3 mandibular (lower jaw/anterior 2/3 tongue general sensation); angle of mandible = C2–C3 great auricular!\n• Facial expression muscles: Facial nerve (CN VII) exits stylomastoid foramen -> branches inside parotid gland ('To Zanzibar By Motor Car': Temporal, Zygomatic, Buccal, Marginal mandibular, Cervical). LMN palsy (Bell's) paralyzes entire half-face; UMN lesion spares forehead.\n• Muscles of mastication (all V3): Temporalis, Masseter, Medial pterygoid (elevate jaw); Lateral pterygoid (protrudes & depresses jaw to open mouth)."
+        },
+        {
+          "title": "4. Cavernous sinus & danger area of face",
+          "body": "• Cavernous sinus flanks sella turcica: Inside lumen = Internal carotid artery + CN VI (first affected in cavernous sinus pathology!). Lateral dural wall (top to bottom) = CN III, IV, V1, V2.\n• Valveless facial vein connects via superior ophthalmic vein to cavernous sinus — squeezing infections in the 'danger triangle' (upper lip/nose) risks septic cavernous sinus thrombosis."
+        },
+        {
+          "title": "5. Parotid gland & structures inside it",
+          "body": "• Largest salivary gland (serous, Stensen's duct pierces buccinator opposite upper 2nd molar; secretomotor via CN IX -> otic ganglion -> auriculotemporal nerve V3).\n• Structures traversing parotid from superficial to deep: (1) Facial nerve (CN VII) & 5 motor branches, (2) Retromandibular vein, (3) External carotid artery (dividing into maxillary & superficial temporal arteries).\n• Frey's syndrome (gustatory sweating) after parotidectomy: aberrant regeneration of parasympathetic secretomotor fibers into sweat gland sympathetic receptors."
+        },
+        {
+          "title": "6. Infratemporal fossa & pterygoid venous plexus",
+          "body": "• Houses lateral/medial pterygoids, maxillary artery (1st/2nd/3rd parts — middle meningeal artery arises from 1st part!), mandibular nerve (V3), chorda tympani, otic ganglion, and pterygoid venous plexus (communicates with cavernous sinus via emissary veins)."
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "title": "Orbit, ear, nose and tongue",
+      "category": "Head and neck dissection",
+      "summary": "Extraocular muscle actions & palsies, middle/inner ear mechanics, nasal septum & meatuses, and tongue innervation.",
+      "sections": [
+        {
+          "title": "1. Orbit & extraocular muscles",
+          "body": "• 7 orbital bones: frontal, maxilla, zygomatic, ethmoid, lacrimal, sphenoid, palatine. Common tendinous ring (annulus of Zinn) transmits CN II, III, VI, nasociliary (V1).\n• Nerve rule 'LR6 SO4': Lateral rectus = CN VI; Superior oblique = CN IV; Superior/Inferior/Medial recti, Inferior oblique & Levator palpebrae superioris = CN III.\n• Pure actions: MR adducts, LR abducts; SR elevates/intorts, IR depresses/extorts; SO depresses & intorts (tested looking down-and-in), IO elevates & extorts. CN III palsy -> ptosis, 'down-and-out' eye, dilated pupil (parasympathetic Edinger-Westphal loss)."
+        },
+        {
+          "title": "2. External, middle & inner ear",
+          "body": "• External acoustic meatus: outer 1/3 cartilage, inner 2/3 bone; sensory = auriculotemporal (V3) & vagus Arnold's branch.\n• Middle ear (tympanic cavity): transmits sound across Malleus -> Incus -> Stapes (oval window). Dampening muscles: Tensor tympani (V3) & Stapedius (VII — palsy causes hyperacusis). Chorda tympani crosses tympanic membrane inner face. Eustachian tube connects to nasopharynx.\n• Inner ear: Bony labyrinth (perilymph) houses Membranous labyrinth (endolymph) — Cochlea (organ of Corti for hearing, CN VIII) + Vestibule/Semicircular canals (balance)."
+        },
+        {
+          "title": "3. Nasal cavity & paranasal sinuses",
+          "body": "• Nasal septum: perpendicular plate of ethmoid, vomer, septal cartilage. Anteroinferior Kiesselbach's plexus (Little's area) is the commonest anterior epistaxis site (4–5 arteries anastomose).\n• Lateral wall meatus openings: Sphenoethmoidal recess = Sphenoid sinus; Superior meatus = Posterior ethmoid; Middle meatus (hiatus semilunaris) = Frontal, Maxillary & Anterior/Middle ethmoid; Inferior meatus = Nasolacrimal duct ONLY."
+        },
+        {
+          "title": "4. Tongue — sensory, taste & motor",
+          "body": "• Anterior 2/3: general sensation = Lingual nerve (V3); taste = Chorda tympani (CN VII).\n• Posterior 1/3: BOTH general sensation & taste = Glossopharyngeal (CN IX).\n• Root/vallecula: Internal laryngeal (CN X).\n• Motor: ALL intrinsic & extrinsic tongue muscles supplied by Hypoglossal nerve (CN XII) EXCEPT Palatoglossus (CN X). In right CN XII palsy, protruded tongue deviates toward the right (weak) side."
+        },
+        {
+          "title": "5. Pupillary light reflex, accommodation & autonomic ganglia",
+          "body": "• Pupillary light reflex: Afferent = Optic nerve (CN II) -> pretectal nucleus -> bilateral Edinger-Westphal nuclei -> Efferent = CN III -> ciliary ganglion -> sphincter pupillae (direct + consensual constriction).\n• Four head parasympathetic ganglia: Ciliary (CN III -> sphincter pupillae/ciliaris), Pterygopalatine (CN VII greater petrosal -> lacrimal/nasal glands), Submandibular (CN VII chorda tympani -> submandibular/sublingual glands), Otic (CN IX lesser petrosal -> parotid)."
+        },
+        {
+          "title": "6. Clinical syndromes: Horner's, Weber's, Otitis & Mastoiditis",
+          "body": "• Horner's syndrome (sympathetic interruption): Ptosis (superior tarsal Müller's muscle), Miosis, Anhidrosis.\n• Middle ear infection can spread superiorly through thin tegmen tympani -> temporal lobe abscess/meningitis, or posteriorly into mastoid air cells -> mastoiditis (threatening facial nerve & sigmoid sinus)."
+        }
+      ]
+    },
+    {
+      "id": "neck",
+      "title": "Neck spaces, pharynx and larynx",
+      "category": "Head and neck dissection",
+      "summary": "Cervical fascia & triangles, carotid sheath, pharyngeal constrictors & tonsils, and laryngeal cartilages, muscles & nerves.",
+      "sections": [
+        {
+          "title": "1. Deep cervical fascia & neck triangles",
+          "body": "• Fascial layers: Investing (splits around SCM & trapezius), Pretracheal (encloses thyroid, trachea, esophagus), Prevertebral (covers scalenes & vertebral muscles -> axillary sheath), Carotid sheath.\n• Retropharyngeal space lies between buccopharyngeal and alar fascia — 'danger space' behind alar fascia extends from skull base to posterior mediastinum.\n• Sternocleidomastoid (CN XI) divides neck into Anterior triangle (submental, submandibular, carotid, muscular) and Posterior triangle (occipital, supraclavicular — floor has splenius, levator scapulae, scalenes; crossed superficially by Spinal accessory nerve CN XI -> trapezius drop if injured)."
+        },
+        {
+          "title": "2. Carotid sheath & neurovascular relations",
+          "body": "• Carotid sheath extends skull base to aortic arch: Common/Internal carotid artery MEDIAL, Internal jugular vein LATERAL, Vagus nerve (CN X) POSTERIOR between them; Ansa cervicalis (C1–C3, supplies infrahyoid strap muscles except thyrohyoid) lies in anterior wall; sympathetic trunk lies posterior OUTSIDE sheath."
+        },
+        {
+          "title": "3. Pharynx — subdivisions & musculature",
+          "body": "• Extends skull base to C6 (cricoid lower border): Nasopharynx (adenoids, Eustachian tube opening + torus tubarius), Oropharynx (palatine tonsils in tonsillar fossa between palatoglossal & palatopharyngeal arches), Laryngopharynx (piriform fossa — common foreign body site overlying internal laryngeal nerve).\n• Superior, Middle & Inferior constrictors + Salpingopharyngeus + Palatopharyngeus = CN X (pharyngeal plexus). Stylopharyngeus = CN IX ONLY."
+        },
+        {
+          "title": "4. Larynx — cartilages, movements & nerves",
+          "body": "• Unpaired cartilages: Thyroid, Cricoid (only complete 360° ring, C6), Epiglottis. Paired: Arytenoid, Corniculate, Cuneiform.\n• Vocal fold actions: Posterior cricoarytenoid is the ONLY abductor ('safety muscle' opening glottis); Lateral cricoarytenoid & transverse arytenoid adduct; Cricothyroid tenses (high pitch); Thyroarytenoid/vocalis relaxes.\n• Nerve supply: External laryngeal nerve -> Cricothyroid ONLY; Internal laryngeal nerve -> sensory above vocal cords; Recurrent laryngeal nerve -> ALL other intrinsic muscles + sensory below vocal cords (unilateral injury = hoarseness; bilateral = airway stridor)."
+        },
+        {
+          "title": "5. Submandibular & carotid triangles in detail",
+          "body": "• Submandibular triangle: bounded by mandible + anterior/posterior digastric bellies; contains submandibular gland (Wharton's duct crossed TWICE by lingual nerve!), facial artery/vein, hypoglossal nerve (CN XII).\n• Carotid triangle: bounded by SCM, posterior digastric, superior omohyoid; contains carotid bifurcation (C3–C4 upper thyroid cartilage: carotid sinus baroreceptor CN IX & carotid body chemoreceptor), IJV, CN X, CN XI, CN XII."
+        },
+        {
+          "title": "6. Tracheostomy & cricothyrotomy landmarks",
+          "body": "• Emergency cricothyrotomy pierces the cricothyroid membrane (between inferior thyroid cartilage and cricoid ring) — rapid, superficial, avascular.\n• Elective tracheostomy enters tracheal rings 2–4 (retracting/dividing thyroid isthmus; beware inferior thyroid veins & rare thyroidea ima artery)."
+        }
+      ]
+    },
+    {
+      "id": "histology",
+      "title": "Microscopy and primary tissues",
+      "category": "Microanatomy and histology",
+      "summary": "H&E staining rules and high-yield microscopic identification of epithelia, connective tissue, cartilage, bone, muscle, and nerves.",
+      "sections": [
+        {
+          "title": "1. Microscopy & H&E staining principles",
+          "body": "• Always scan at 4x/10x to establish lumen, capsule, and layers before switching to 40x.\n• Hematoxylin (basic dye) binds negatively charged acidic molecules (DNA in nuclei, RNA in ribosomes/rough ER) -> stains BLUE-PURPLE (basophilic).\n• Eosin (acidic dye) binds positively charged basic proteins (cytoplasm, collagen, mitochondria, RBCs) -> stains PINK-RED (eosinophilic)."
+        },
+        {
+          "title": "2. Epithelial tissue identification",
+          "body": "• Simple squamous: flat single layer (lung alveoli, Bowman's capsule, vascular endothelium/mesothelium).\n• Simple cuboidal: square cells, central round nuclei (thyroid follicles, renal tubules, ovary surface).\n• Simple columnar: tall cells, basal oval nuclei (stomach; + microvilli/goblet cells in intestine; + cilia in fallopian tube).\n• Pseudostratified ciliated columnar with goblet cells: all cells touch basement membrane, nuclei at staggered heights (trachea, bronchi).\n• Stratified squamous: Non-keratinized (esophagus, cornea, vagina — surface nuclei retained); Keratinized (thick/thin skin — anucleate keratin squames).\n• Transitional (urothelium): multi-layered with plump dome-shaped umbrella cells (renal pelvis, ureter, bladder)."
+        },
+        {
+          "title": "3. Connective tissue, cartilage & bone",
+          "body": "• Loose areolar CT vs Dense regular (parallel collagen & flattened fibrocytes — tendons) vs Dense irregular (dermis).\n• Cartilage (avascular, chondrocytes in lacunae): Hyaline (homogeneous glassy basophilic matrix, isogenous groups — trachea, articular); Elastic (dark-staining elastic fibers — epiglottis, external ear); Fibrocartilage (parallel type I collagen rows — intervertebral disc, meniscus).\n• Compact bone: Osteons (Haversian systems) with concentric lamellae around Haversian canal, linked transversely by Volkmann's canals; osteocytes sit in lacunae connected by canaliculi."
+        },
+        {
+          "title": "4. Muscle & peripheral nervous tissue",
+          "body": "• Skeletal: parallel unbranched striated fibers, multiple peripheral nuclei. Cardiac: branched striated cells, central nuclei, intercalated discs. Smooth: spindle cells, central cigar-shaped nuclei, no striations.\n• Peripheral nerve: Endoneurium (individual axon + myelin), Perineurium (concentric epithelioid barrier around a fascicle), Epineurium (outer dense CT binding fascicles)."
+        },
+        {
+          "title": "5. Cell junctions, apical specializations & glands",
+          "body": "• Junctional complex (apical to basal): Tight junctions (zonula occludens — seal paracellular space), Adherens junctions (zonula adherens — cadherins + actin), Desmosomes (macula adherens — keratin intermediate filaments; target in pemphigus vulgaris), Gap junctions (connexons), Hemidesmosomes (basal integrin anchor to basement membrane).\n• Apical specializations: Microvilli (actin core, brush border absorption), Stereocilia (long non-motile actin projections in epididymis & inner ear), Cilia (9+2 microtubule axoneme + dynein — Kartagener immotile cilia syndrome)."
+        },
+        {
+          "title": "6. Exocrine gland classification & special stains",
+          "body": "• Modes of secretion: Merocrine (exocytosis — pancreas, salivary), Apocrine (pinches apical cytoplasm — lactating breast, axillary sweat), Holocrine (entire cell lyses — sebaceous glands).\n• Special stains: PAS (magenta — glycogen, mucin, basement membrane); Masson's trichrome (collagen blue/green); Silver/reticulin (black — reticular fibers in spleen/lymph node/liver); Sudan black/Oil Red O (lipids on frozen section); Prussian blue (iron/hemosiderin)."
+        }
+      ]
+    },
+    {
+      "id": "organ-histology",
+      "title": "Organ histology",
+      "category": "Microanatomy and histology",
+      "summary": "Key spotter features of vessels, lymph nodes/spleen/thymus, respiratory alveoli, GI tract, liver lobule, and renal cortex.",
+      "sections": [
+        {
+          "title": "1. Vessels & lymphoid organs",
+          "body": "• Elastic artery (aorta): thick tunica media packed with wavy elastic laminae. Muscular artery: thick smooth muscle media, distinct wavy internal elastic lamina, round lumen. Vein: wide collapsed lumen, thin media, thickest tunica adventitia.\n• Lymph node: capsule + subcapsular sinus, outer cortex (B-cell lymphoid follicles with germinal centers), paracortex (T-cells, HEVs), medullary cords & sinuses.\n• Spleen: lacks cortex/medulla; shows White pulp (PALS + eccentric central arteriole) and Red pulp (splenic cords of Billroth & sinusoids).\n• Thymus: lobulated cortex (dense thymocytes) & pale medulla containing concentric eosinophilic Hassall's corpuscles (no follicles!)."
+        },
+        {
+          "title": "2. Respiratory tract & lung alveoli",
+          "body": "• Trachea: pseudostratified ciliated columnar epithelium + goblet cells + seromucinous glands + C-shaped hyaline cartilage.\n• Bronchiole: simple ciliated columnar/cuboidal (Clara/club cells), NO cartilage, NO submucosal glands, prominent smooth muscle.\n• Alveoli: thin-walled air spaces lined by 90% flat Type I pneumocytes (gas exchange) and cuboidal/foamy Type II pneumocytes (lamellar bodies -> surfactant), plus alveolar macrophages (dust cells) in septa."
+        },
+        {
+          "title": "3. GI tract & liver lobule",
+          "body": "• Small intestine: mucosal villi + crypts of Lieberkühn lined by enterocytes (brush border) and pale washed-out goblet cells; central lacteal in lamina propria core. Regional ID: Duodenum = submucosal Brunner's glands; Jejunum = tallest villi, plicae circulares; Ileum = mucosal/submucosal Peyer's patches.\n• Colon: NO villi, straight deep crypts packed with goblet cells, teniae coli.\n• Liver: hexagonal hepatic lobules with central vein at center, radiating plates of polygonal (often binucleate) hepatocytes separated by sinusoids (Kupffer macrophages), and Portal triads at corners (portal vein branch, hepatic artery branch, cuboidal-lined bile duct)."
+        },
+        {
+          "title": "4. Kidney, thyroid & pancreas",
+          "body": "• Renal cortex: Renal corpuscles (glomerular capillary tuft + podocytes + urinary Bowman's space + simple squamous parietal Bowman's capsule); PCT (tall eosinophilic cells, fuzzy brush border, star-shaped lumen); DCT (paler cuboidal cells, clear wide lumen, macula densa).\n• Endocrine spotters: Thyroid = colloid-filled follicles (cuboidal epithelium + parafollicular C cells); Pancreas = dark serous acini (centroacinar cells) + pale islets of Langerhans."
+        },
+        {
+          "title": "5. Endocrine, skin & reproductive histology",
+          "body": "• Thick skin (palms/soles — 5 epidermal strata: Basale, Spinosum, Granulosum, Lucidum, Corneum; NO hair follicles/sebaceous glands); Thin skin (lacks stratum lucidum, contains pilosebaceous units).\n• Testis: seminiferous tubules (Sertoli tight junctions = blood-testis barrier + spermatogenic stages) + interstitial Leydig cells (Reinke crystals).\n• Ovary: primordial, primary, secondary, Graafian follicles + corpus luteum; Endometrium cycles through proliferative (straight glands), secretory (saw-tooth coiled glycogen glands), and menstrual phases."
+        },
+        {
+          "title": "6. Spotter traps: differentiating look-alike slides",
+          "body": "• Lymph node (subcapsular sinus, cortex+medulla) vs Spleen (white pulp with eccentric central arteriole + red pulp, no subcapsular sinus) vs Thymus (Hassall's corpuscles, no germinal centers).\n• Esophagus (non-keratinized stratified squamous + submucosal mucous glands) vs Vagina (no glands).\n• Parotid (pure serous, dark acini, intralobular adipocytes) vs Submandibular (mixed, serous demilunes) vs Sublingual (predominantly pale mucous acini)."
+        }
+      ]
+    },
+    {
+      "id": "development",
+      "title": "Early development and placenta",
+      "category": "Embryology and genetics",
+      "summary": "Week 1–3 embryogenesis, bilaminar & trilaminar disc, neurulation, neural crest derivatives, somites, and placental barrier.",
+      "sections": [
+        {
+          "title": "1. Week 1 — Fertilization to implantation",
+          "body": "• Fertilization in ampulla of uterine tube: capacitation (removal of glycoprotein coat in female tract) -> acrosome reaction (hyaluronidase/acrosin penetrate corona radiata & zona pellucida) -> cortical/zona reaction (prevents polyspermy) -> meiosis II completion -> syngamy (2n = 46 zygote).\n• Cleavage forms 16-cell morula (day 3) -> Blastocyst (day 4–5): outer Trophoblast (placenta) + inner cell mass / Embryoblast (embryo). Implantation into posterior/superior uterine endometrium begins ~day 6–7."
+        },
+        {
+          "title": "2. Week 2 ('Week of twos')",
+          "body": "• Embryoblast splits into columnar Epiblast (amniotic cavity floor) + cuboidal Hypoblast (primary yolk sac roof).\n• Trophoblast splits into inner Cytotrophoblast + outer invasive multinucleated Syncytiotrophoblast (secretes hCG).\n• Extraembryonic mesoderm splits into somatic and splanchnic layers enclosing the chorionic cavity."
+        },
+        {
+          "title": "3. Week 3 — Gastrulation, notochord & neurulation",
+          "body": "• Gastrulation: Primitive streak + primitive node (Hensen's) appear on epiblast -> migrating epiblast cells displace hypoblast (Endoderm), fill middle (Mesoderm), and leave surface (Ectoderm). Remnant = sacrococcygeal teratoma.\n• Notochord (axial midline) induces overlying ectoderm to form Neural Plate -> folds into Neural Tube (CNS; cranial neuropore closes day 25 — failure = anencephaly; caudal closes day 27–28 — failure = spina bifida).\n• Neural crest cells ('4th germ layer'): PNS ganglia, Schwann cells, adrenal medulla, melanocytes, facial bones, odontoblasts, aorticopulmonary septum."
+        },
+        {
+          "title": "4. Germ-layer derivatives & placenta",
+          "body": "• Mesoderm divides into Paraxial (somites -> sclerotome vertebrae, myotome skeletal muscle, dermatome dermis), Intermediate (kidneys, gonads), Lateral plate (body wall, gut smooth muscle, heart/vessels).\n• Placenta: fetal Chorion frondosum + maternal Decidua basalis. Umbilical cord contains 2 arteries (deoxygenated to placenta) + 1 left vein (oxygenated to fetus) in Wharton's jelly. Placental membrane thins in late pregnancy to syncytiotrophoblast + fetal capillary endothelium."
+        },
+        {
+          "title": "5. Teratology, twinning & congenital anomalies",
+          "body": "• Critical period of organogenesis: Weeks 3 to 8 (peak teratogen vulnerability — thalidomide, isotretinoin, alcohol, rubella, valproate).\n• Monozygotic twinning timing determines membranes: Day 1–3 (dichorionic diamniotic); Day 4–8 (monochorionic diamniotic — commonest, twin-twin transfusion risk); Day 9–12 (monochorionic monoamniotic); Day 13+ (conjoined twins)."
+        },
+        {
+          "title": "6. Placental abnormalities & amniotic fluid",
+          "body": "• Placenta previa: implantation over internal cervical os (painless 3rd-trimester bleeding). Placenta accreta/increta/percreta: absent decidua basalis allows villi to invade myometrium/serosa.\n• Polyhydramnios (>2000 mL): esophageal/duodenal atresia or anencephaly (impaired fetal swallowing). Oligohydramnios (<400 mL): bilateral renal agenesis (Potter sequence -> pulmonary hypoplasia, limb deformities, flattened facies)."
+        }
+      ]
+    },
+    {
+      "id": "organ-development",
+      "title": "Systemic embryology",
+      "category": "Embryology and genetics",
+      "summary": "Pharyngeal arches & pouches, heart septation & fetal shunts, midgut rotation, and urogenital duct differentiation.",
+      "sections": [
+        {
+          "title": "1. Pharyngeal apparatus (arches, pouches, clefts)",
+          "body": "• Arch 1 (CN V): maxilla/mandible, malleus, incus, mastication muscles, anterior 2/3 tongue.\n• Arch 2 (CN VII): stapes, styloid, lesser horn/upper hyoid, facial expression muscles.\n• Arch 3 (CN IX): greater horn/lower hyoid, stylopharyngeus.\n• Arches 4 & 6 (CN X — SLN & RLN): laryngeal cartilages, pharyngeal & laryngeal muscles.\n• Pouches (endoderm): 1st = middle ear & Eustachian tube; 2nd = palatine tonsil fossa; 3rd = thymus + INFERIOR parathyroids; 4th = SUPERIOR parathyroids. Cleft 1 = external auditory meatus (2–4 obliterate; persistence = branchial cyst anterior to SCM)."
+        },
+        {
+          "title": "2. Cardiac septation & fetal circulation",
+          "body": "• Atrial septation: Septum primum descends toward endocardial cushions (ostium primum closes while ostium secundum opens), then muscular Septum secundum grows to the right leaving Foramen ovale.\n• Outflow septation: Neural crest cells form spiral aorticopulmonary septum dividing truncus arteriosus into aorta & pulmonary trunk (failure to spiral = Transposition of great arteries; unequal division = Tetralogy of Fallot).\n• Fetal shunts & adult remnants: Ductus venosus -> ligamentum venosum; Foramen ovale -> fossa ovalis; Ductus arteriosus -> ligamentum arteriosum; Umbilical vein -> ligamentum teres; Umbilical arteries -> medial umbilical ligaments."
+        },
+        {
+          "title": "3. GI tract rotation & anomalies",
+          "body": "• Midgut elongates rapidly, herniates into umbilical cord (week 6), rotates 270° counterclockwise around SMA axis, and returns (week 10). Failure to return = Omphalocele (covered by amnion); abdominal wall defect = Gastroschisis.\n• Meckel's diverticulum: patent vitelline (omphalomesenteric) duct on antimesenteric ileum ('Rule of 2s': 2% prevalence, 2 inches long, 2 feet from ileocecal valve, often contains ectopic gastric mucosa)."
+        },
+        {
+          "title": "4. Urinary & reproductive development",
+          "body": "• Pronephros (vestigial) -> Mesonephros (interim) -> Metanephros (week 5, definitive kidney): Ureteric bud (mesonephric duct outgrowth -> ureter, pelvis, calyces, collecting ducts) induces Metanephric blastema (glomeruli to DCT). Failure of ascent -> pelvic kidney; fusion of lower poles -> horseshoe kidney trapped under IMA.\n• SRY gene on Y chromosome -> testes -> Sertoli AMH/MIS regresses Müllerian ducts + Leydig testosterone develops Wolffian ducts (epididymis, vas deferens, seminal vesicles). Without SRY/AMH -> ovaries + Müllerian ducts form fallopian tubes, uterus, upper vagina."
+        },
+        {
+          "title": "5. Respiratory & diaphragmatic development",
+          "body": "• Respiratory diverticulum buds from ventral foregut (week 4) separated from esophagus by tracheoesophageal septum — defect produces Tracheoesophageal Fistula (commonest: blind upper esophageal pouch + lower esophagus connected to trachea -> polyhydramnios + choking on first feed).\n• Lung maturation: Pseudoglandular (wk 5–16) -> Canalicular (wk 16–26) -> Terminal sac (wk 26–birth, Type II surfactant begins ~wk 24, L:S ratio >= 2 matures by wk 35) -> Alveolar (late fetal–8 yrs).\n• Diaphragm forms from 4 sources: septum transversum (central tendon), pleuroperitoneal membranes (failure on left -> Bochdalek congenital diaphragmatic hernia!), dorsal mesentery of esophagus, body wall."
+        },
+        {
+          "title": "6. Aortic arches & venous development",
+          "body": "• Aortic arch derivatives: 3rd = common carotid & proximal ICA; 4th = LEFT aortic arch, RIGHT proximal subclavian; 6th = pulmonary arteries + LEFT ductus arteriosus (note: left RLN hooks under 6th arch/ligamentum arteriosum while right RLN hooks under 4th arch/right subclavian!).\n• DiGeorge (22q11.2) syndrome: failed 3rd & 4th pharyngeal pouch neural crest development -> thymic aplasia + parathyroid hypoplasia + conotruncal cardiac defects."
+        }
+      ]
+    },
+    {
+      "id": "genetics",
+      "title": "Human genetics",
+      "category": "Embryology and genetics",
+      "summary": "Mendelian & non-Mendelian pedigrees, chromosomal aneuploidies/translocations, Lyonization, and cytogenetic testing.",
+      "sections": [
+        {
+          "title": "1. Mendelian pedigree analysis",
+          "body": "• Autosomal Dominant (AD): vertical transmission (every generation), both sexes equal, male-to-male transmission occurs, 50% offspring risk (Marfan, achondroplasia, Huntington, familial hypercholesterolemia).\n• Autosomal Recessive (AR): horizontal pattern (skips generations), carrier parents unaffected, increased by consanguinity, 25% recurrence risk (sickle cell, cystic fibrosis, thalassemia, PKU).\n• X-Linked Recessive (XLR): mostly males affected, NO male-to-male transmission, carrier females pass to 50% of sons & 50% of daughters as carriers, affected fathers have 100% carrier daughters (Duchenne MD, hemophilia A/B, G6PD, red-green color blindness)."
+        },
+        {
+          "title": "2. Non-Mendelian patterns & X-inactivation",
+          "body": "• X-Linked Dominant (XLD): affected males pass to ALL daughters and ZERO sons (hypophosphatemic rickets, Rett syndrome).\n• Mitochondrial inheritance: exclusively maternal transmission (sperm mitochondria eliminated); affected mother transmits to ALL children; affected father transmits to NONE (LHON, MELAS).\n• Genomic imprinting: expression depends on parent of origin (15q11–q13: paternal loss = Prader-Willi; maternal loss = Angelman).\n• Lyonization: random X-inactivation in females yields Barr bodies = (Number of X chromosomes − 1)."
+        },
+        {
+          "title": "3. Chromosomal abnormalities",
+          "body": "• Trisomy 21 (Down syndrome, 47,XX/XY,+21): flat nasal bridge, Brushfield spots, simian crease, duodenal atresia, AVSD; ~95% meiotic nondisjunction, ~4% Robertsonian translocation (14;21).\n• Trisomy 18 (Edwards): rocker-bottom feet, clenched overlapping fingers, micrognathia. Trisomy 13 (Patau): holoprosencephaly, polydactyly, cleft lip/palate.\n• Turner (45,X, 0 Barr bodies): short stature, webbed neck, shield chest, streak ovaries, coarctation of aorta.\n• Klinefelter (47,XXY, 1 Barr body): tall eunuchoid habitus, gynecomastia, small firm testes, infertility."
+        },
+        {
+          "title": "4. Cytogenetic & molecular diagnostics",
+          "body": "• G-banded Karyotype (metaphase arrest with colchicine): detects aneuploidy (>5 Mb) & balanced/unbalanced translocations.\n• FISH: fluorescent probe detects specific microdeletions (22q11.2 DiGeorge) rapidly even in interphase.\n• Chromosomal Microarray (CMA): submicroscopic copy-number variants.\n• PCR / Sanger / NGS sequencing: single-base mutations."
+        },
+        {
+          "title": "5. Hardy-Weinberg equilibrium & population genetics",
+          "body": "• Allele frequencies p + q = 1; genotype frequencies p² + 2pq + q² = 1 (assumes random mating, no mutation, no selection, no migration, large population).\n• For a rare autosomal recessive disease with incidence q² = 1/10,000 -> q = 1/100 -> carrier frequency 2pq ≈ 1/50."
+        },
+        {
+          "title": "6. Trinucleotide repeats, multifactorial & mosaicism",
+          "body": "• Trinucleotide repeat expansion diseases show Anticipation (earlier onset & worse severity in successive generations): Huntington (CAG), Fragile X (CGG), Myotonic dystrophy (CTG), Friedreich ataxia (GAA).\n• Mosaicism: two or more genetically distinct cell lines from a post-zygotic mitotic error (somatic vs germline mosaicism explains unaffected parents having two affected children with an AD disorder)."
+        }
+      ]
+    },
+    {
+      "id": "brain-anatomy",
+      "title": "Brain, meninges and CSF",
+      "category": "Neuroanatomy",
+      "summary": "Dural reflections & venous sinuses, cerebral cortex/lobes, ventricles & CSF circulation, and Circle of Willis stroke territories.",
+      "sections": [
+        {
+          "title": "1. Meninges, dural folds & venous sinuses",
+          "body": "• Dura mater has outer periosteal & inner meningeal layers separating to form valveless dural venous sinuses.\n• Folds: Falx cerebri (longitudinal fissure), Tentorium cerebelli (supports occipital lobes over cerebellum; tentorial notch transmits midbrain — uncal herniation compresses ipsilateral CN III -> blown pupil), Falx cerebelli, Diaphragma sellae.\n• Venous drainage: Superior sagittal sinus + Straight sinus (great cerebral vein of Galen + inferior sagittal) -> Confluence of sinuses -> Transverse sinuses -> Sigmoid sinuses -> Internal jugular vein.\n• Clinical bleeds: Epidural (middle meningeal artery -> biconvex lens, suture-limited); Subdural (bridging veins -> crescentic, crosses sutures); Subarachnoid (berry aneurysm rupture -> 'worst headache of life')."
+        },
+        {
+          "title": "2. Cerebral cortex & functional areas",
+          "body": "• Frontal lobe: Precentral gyrus (Area 4 primary motor cortex — somatotopic homunculus: leg medial, arm/face lateral); Broca's area (Areas 44/45 dominant inferior frontal gyrus -> motor/expressive aphasia).\n• Parietal lobe: Postcentral gyrus (Areas 3,1,2 primary somatosensory cortex).\n• Temporal lobe: Superior temporal gyrus (Areas 41/42 primary auditory; Wernicke's area 22 posteriorly -> fluent sensory/receptive aphasia).\n• Occipital lobe: Calcarine sulcus banks (Area 17 primary visual cortex).\n• White matter: Corpus callosum (commissural), Internal capsule (projection: anterior limb, genu with corticobulbar, posterior limb with corticospinal & thalamocortical)."
+        },
+        {
+          "title": "3. Ventricles & CSF circulation",
+          "body": "• ~500 mL/day CSF produced by choroid plexus (~150 mL circulating).\n• Flow: Lateral ventricles (anterior/body/posterior/inferior horns) -> Interventricular foramina of Monro -> Third ventricle (between thalami) -> Cerebral aqueduct of Sylvius (midbrain) -> Fourth ventricle (pons/medulla) -> Median foramen of Magendie & Lateral foramina of Luschka -> Subarachnoid space -> Reabsorbed into superior sagittal sinus via Arachnoid granulations."
+        },
+        {
+          "title": "4. Circle of Willis & stroke localization",
+          "body": "• Anastomosis between Internal Carotid (ACA, MCA) and Vertebrobasilar (PCA) systems via Anterior & Posterior communicating arteries (commonest berry aneurysm site = AComA).\n• ACA occlusion: contralateral LOWER limb paralysis/sensory loss + abulia.\n• MCA occlusion: contralateral FACE & UPPER limb paralysis/sensory loss + aphasia (dominant) or hemineglect (non-dominant).\n• PCA occlusion: contralateral homonymous hemianopia WITH macular sparing."
+        },
+        {
+          "title": "5. Basal ganglia, limbic system & cerebellum",
+          "body": "• Basal ganglia (striatum = caudate + putamen; lentiform = putamen + globus pallidus; plus subthalamic nucleus & substantia nigra): coordinate smooth voluntary movement initiation. Substantia nigra pars compacta loss -> Parkinson's (resting tremor, bradykinesia, cogwheel rigidity); Caudate atrophy -> Huntington's chorea.\n• Limbic system (hippocampus, amygdala, mammillary bodies, cingulate gyrus, fornix): memory consolidation (Papez circuit — thiamine deficiency damages mammillary bodies in Wernicke-Korsakoff) and emotion.\n• Cerebellum (deep nuclei: 'Don't Eat Greasy Food' = Dentate, Emboliform, Globose, Fastigial): ipsilateral coordination ('VANISHED': Vertigo, Ataxia, Nystagmus, Intention tremor, Slurred speech, Hypotonia, Dysdiadochokinesia)."
+        },
+        {
+          "title": "6. Hydrocephalus & herniation syndromes",
+          "body": "• Non-communicating (obstructive) hydrocephalus: aqueductal stenosis, 4th ventricular tumor. Communicating: impaired arachnoid granulation absorption after subarachnoid hemorrhage/meningitis. Normal pressure hydrocephalus: 'Wet, Wacky, Wobbly' (urinary incontinence, dementia, gait apraxia).\n• Herniation types: Subfalcine (cingulate under falx -> ACA compression); Uncal/transtentorial (medial temporal -> ipsilateral CN III blown pupil + contralateral hemiparesis, or Kernohan's notch ipsilateral); Tonsillar (cerebellar tonsils through foramen magnum -> medullary respiratory arrest)."
+        }
+      ]
+    },
+    {
+      "id": "spine",
+      "title": "Spinal cord and vertebral canal",
+      "category": "Neuroanatomy",
+      "summary": "Cord extent & enlargements, spinal nerve numbering, lumbar puncture layers, internal horns, and anterior/posterior spinal arteries.",
+      "sections": [
+        {
+          "title": "1. Gross anatomy & vertebral alignment",
+          "body": "• 31 spinal cord segments (8C, 12T, 5L, 5S, 1Co); cervical enlargement (C5–T1 brachial plexus) & lumbosacral enlargement (L1–S3).\n• Adult spinal cord ends at Conus Medullaris at L1–L2 disc (L3 in newborn); Pia continues as Filum terminale to coccyx; Dura & Arachnoid sac extend to S2. Descending lumbosacral roots below L2 form the Cauda equina.\n• Nerve exit rule: C1–C7 exit ABOVE their vertebrae; C8 exits BETWEEN C7 and T1; T1–Co1 exit BELOW their vertebrae."
+        },
+        {
+          "title": "2. Lumbar puncture (spinal tap) anatomy",
+          "body": "• Performed at L3–L4 or L4–L5 (intercristal/Tuffier's line joining iliac crests marks L4 spinous process) safely below conus medullaris.\n• Structures pierced from superficial to deep: Skin -> Subcutaneous tissue -> Supraspinous ligament -> Interspinous ligament -> Ligamentum flavum (distinct 'give/pop') -> Epidural space (internal venous plexus & fat) -> Dura mater -> Arachnoid mater -> Subarachnoid lumbar cistern."
+        },
+        {
+          "title": "3. Internal gray & white matter",
+          "body": "• Gray matter H-shape: Dorsal horn (sensory lamination Rexed I–VI, substantia gelatinosa II); Lateral/Intermediolateral horn (preganglionic sympathetic T1–L2; sacral parasympathetic S2–S4); Ventral horn (alpha/gamma motor neurons — medial groups = axial trunk, lateral groups = distal limbs).\n• White matter funiculi: Dorsal (gracile & cuneate fasciculi), Lateral (lateral corticospinal, spinothalamic, spinocerebellar), Ventral."
+        },
+        {
+          "title": "4. Vascular supply & spinal syndromes",
+          "body": "• One Anterior spinal artery (from vertebral arteries) supplies anterior 2/3 of cord; Two Posterior spinal arteries supply dorsal 1/3 (dorsal columns); reinforced by segmental radicular arteries — chiefly Artery of Adamkiewicz (T9–L2, usually left).\n• Anterior spinal artery occlusion: bilateral motor loss below lesion + bilateral pain/temperature loss, SPARING vibration & proprioception."
+        },
+        {
+          "title": "5. Myotomes, deep tendon reflexes & cauda equina",
+          "body": "• Upper limb myotomes: C5 shoulder abduction, C6 elbow flexion/wrist extension, C7 elbow extension/wrist flexion, C8 finger flexion, T1 finger abduction.\n• Lower limb myotomes: L2 hip flexion, L3 knee extension, L4 ankle dorsiflexion, L5 great toe extension, S1 plantarflexion.\n• Reflexes: Biceps C5–6, Triceps C7, Patellar L3–4, Achilles S1.\n• Conus medullaris vs Cauda equina syndrome: Conus (L1–L2) gives early symmetric saddle anesthesia + bladder/bowel incontinence; Cauda equina (below L2) gives severe asymmetric radicular leg pain, LMN weakness, absent ankle jerks, late sphincter involvement."
+        }
+      ]
+    },
+    {
+      "id": "tracts",
+      "title": "Brainstem, pathways and cranial nerves",
+      "category": "Neuroanatomy",
+      "summary": "DCML, spinothalamic & corticospinal tracts, decussation levels, UMN vs LMN signs, brainstem Rule of 4, and Wallenberg syndrome.",
+      "sections": [
+        {
+          "title": "1. Dorsal column–medial lemniscus (DCML)",
+          "body": "• Function: fine discriminative touch, vibration, conscious proprioception.\n• 1st-order (DRG) -> ascends ipsilaterally in Fasciculus gracilis (medial, lower limb below T6) or Fasciculus cuneatus (lateral, upper limb T6+) -> synapses in Nucleus gracilis/cuneatus in caudal medulla -> 2nd-order internal arcuate fibers DECUSSATE in LOWER MEDULLA -> ascend as Medial Lemniscus -> VPL nucleus of thalamus -> 3rd-order -> postcentral gyrus."
+        },
+        {
+          "title": "2. Anterolateral (spinothalamic) system",
+          "body": "• Function: pain, temperature (lateral tract), crude touch/pressure (anterior tract).\n• 1st-order (DRG) -> Lissauer's tract (ascends 1–2 segments) -> synapses in dorsal horn (substantia gelatinosa) -> 2nd-order fibers DECUSSATE IMMEDIATELY via anterior white commissure of SPINAL CORD -> ascend contralaterally -> VPL of thalamus -> postcentral gyrus."
+        },
+        {
+          "title": "3. Corticospinal (pyramidal) tract & UMN vs LMN",
+          "body": "• Origin: primary motor/premotor cortex (Betz cells) -> corona radiata -> posterior limb of internal capsule -> middle 3/5 of cerebral peduncle -> basis pontis -> medullary pyramid -> ~85–90% DECUSSATE in lower medulla (lateral corticospinal tract); ~10–15% descend ipsilaterally (anterior corticospinal tract) and decussate segmentally.\n• UMN lesion: spasticity, clasp-knife rigidity, hyperreflexia, clonus, positive Babinski, mild disuse wasting.\n• LMN lesion: flaccid paralysis, hyporeflexia, marked atrophy, fasciculations."
+        },
+        {
+          "title": "4. Brainstem 'Rule of 4' & clinical syndromes",
+          "body": "• Cranial nerves by level: Midbrain (III, IV); Pons (V, VI, VII, VIII); Medulla (IX, X, XI, XII).\n• 4 Midline structures ('M'): Motor pathway (corticospinal), Medial lemniscus, MLF, Motor nuclei divisible into 12 (III, IV, VI, XII). 4 Lateral ('S'): Spinocerebellar, Spinothalamic, Sensory nucleus of V, Sympathetic pathway.\n• Brown-Séquard (cord hemisection): ipsilateral UMN + DCML loss below lesion; contralateral pain/temperature loss 1–2 segments below.\n• Lateral medullary (Wallenberg, PICA): dysphagia/hoarseness (nucleus ambiguus), vertigo/nystagmus, ipsilateral ataxia, ipsilateral Horner's, ipsilateral facial pain loss + contralateral body pain/temperature loss."
+        },
+        {
+          "title": "5. Cranial nerve brainstem reflexes & lesions",
+          "body": "• Corneal blink reflex: Afferent = V1 (nasociliary); Efferent = CN VII (bilateral orbicularis oculi).\n• Gag reflex: Afferent = CN IX; Efferent = CN X.\n• Jaw jerk: Afferent & Efferent = CN V3.\n• Medial medullary syndrome (ASA/vertebral): contralateral hemiparesis (pyramid), contralateral vibration/proprioception loss (medial lemniscus), IPSILATERAL tongue deviation (CN XII).\n• Pontine Weber vs Millard-Gubler: Midbrain Weber (PCA) = ipsilateral CN III palsy + contralateral hemiparesis; Lateral pons (AICA) = facial paralysis (CN VII) + vertigo/deafness (CN VIII)."
+        }
+      ]
+    },
+    {
+      "id": "surface",
+      "title": "Surface anatomy",
+      "category": "Surface, sectional and practical anatomy",
+      "summary": "Thoracic/cardiac auscultation sites, abdominal reference planes, arterial pulse landmarks, dermatomes, and nerve blocks.",
+      "sections": [
+        {
+          "title": "1. Thorax, heart & lung surface markings",
+          "body": "• Sternal angle (T4–T5) = 2nd costal cartilage. Apex beat = left 5th ICS, 9 cm from midline (MCL).\n• Heart valve auscultation areas: Aortic = right 2nd ICS parasternal; Pulmonary = left 2nd ICS parasternal; Tricuspid = left 4th–5th ICS lower sternal; Mitral = apex (left 5th ICS MCL).\n• Lung vs Pleura lower borders: MCL = Rib 6 vs 8; Midaxillary = Rib 8 vs 10; Paravertebral = Rib 10 vs 12."
+        },
+        {
+          "title": "2. Abdominal reference planes & visceral points",
+          "body": "• Transpyloric plane (L1, midway suprasternal notch to pubic symphysis): pylorus, pancreatic neck, portal vein formation, renal hila, SMA origin, gallbladder fundus (right 9th costal cartilage tip).\n• Subcostal plane (L3, lowest 10th costal cartilage margin); Intercristal/Supracristal plane (L4, iliac crests — LP landmark); Intertubercular plane (L5).\n• McBurney's point: junction of lateral 1/3 and medial 2/3 along line from right ASIS to umbilicus (base of appendix)."
+        },
+        {
+          "title": "3. Palpable peripheral pulse points",
+          "body": "• Superficial temporal (anterior to tragus), Facial (lower mandible border anterior to masseter), Carotid (anterior border of SCM at thyroid cartilage), Brachial (medial to biceps tendon in cubital fossa), Radial (lateral wrist lateral to FCR tendon), Femoral (mid-inguinal point, halfway ASIS to pubic symphysis), Popliteal (deep in flexed popliteal fossa), Posterior tibial (posterior to medial malleolus), Dorsalis pedis (lateral to EHL tendon on foot dorsum)."
+        },
+        {
+          "title": "4. Key dermatomes, myotomes & safe landmarks",
+          "body": "• Dermatomes: C5 (lateral arm), C6 (thumb), C7 (middle finger), C8 (little finger), T4 (nipple), T10 (umbilicus), L1 (inguinal), L4 (medial leg/big toe), L5 (dorsum foot), S1 (lateral foot/little toe), S2–S4 (perianal).\n• Spinal processes: C7 (vertebra prominens), T3 (scapular spine root), T7 (inferior scapular angle), L4 (iliac crests).\n• Safe gluteal IM injection = upper-outer quadrant; safe radial-wrist cannulation = cephalic vein over distal radius."
+        },
+        {
+          "title": "5. Emergency procedures & surface anatomy rules",
+          "body": "• Needle decompression (tension pneumothorax): 2nd ICS midclavicular line (or 4th–5th ICS anterior/midaxillary in adults), superior to lower rib.\n• Pericardiocentesis: subxiphoid angle (between xiphoid & left 7th costal cartilage) aimed toward left shoulder tip.\n• Femoral vein access (for central line/venipuncture): remember medial to femoral artery pulse (NAVEL) just below inguinal ligament.\n• External jugular vein crosses SCM obliquely from angle of mandible toward middle of clavicle."
+        }
+      ]
+    },
+    {
+      "id": "sectional",
+      "title": "Cross sections and imaging",
+      "category": "Surface, sectional and practical anatomy",
+      "summary": "CT/MRI viewing conventions, Hounsfield densities, T1 vs T2 MRI signals, and landmark axial levels in head, thorax, and abdomen.",
+      "sections": [
+        {
+          "title": "1. Standard CT & MRI interpretation rules",
+          "body": "• Axial slices are viewed from the patient's feet looking upward: Top = Anterior, Bottom = Posterior, Image Left = Patient's RIGHT, Image Right = Patient's LEFT.\n• CT attenuation (Hounsfield Units): Bone/acute blood/contrast = Hyperdense (white, +1000); Soft tissue/organs = Gray (+30 to +70); Water/CSF = Dark gray (0); Fat = Darker (-50 to -100); Air/lung = Black (-1000).\n• MRI signals: T1 ('fat is bright, water/CSF is dark' — great for anatomy); T2 ('WW2: Water is White', CSF & edema bright — great for pathology)."
+        },
+        {
+          "title": "2. Head CT & chest radiograph landmarks",
+          "body": "• Brain CT: check midline falx, basal cisterns, gray-white differentiation, ventricles (lateral, 3rd, 4th), internal capsule & basal ganglia (caudate, putamen/globus pallidus, thalamus). Epidural bleed = biconvex/lens; Subdural = crescentic.\n• PA chest X-ray (preferred over AP because AP magnifies heart): Right border = SVC + Right Atrium; Left border = Aortic knob + Pulmonary trunk + Left auricle + Left Ventricle; check sharp costophrenic angles & right hemidiaphragm slightly higher than left."
+        },
+        {
+          "title": "3. Axial thorax levels (T4 & T7–T8)",
+          "body": "• T4 (sternal angle): aortic arch (or ascending + descending aorta just below), SVC to right of ascending aorta, trachea/carina midline, esophagus directly behind trachea.\n• T7–T8 (cardiac ventricles): RV sits immediately behind sternum; LV forms left lateral/apical bulge; RA forms right border; LA sits posteriorly directly in front of esophagus and descending thoracic aorta."
+        },
+        {
+          "title": "4. Axial abdomen level (L1 transpyloric)",
+          "body": "• Liver fills RUQ; gallbladder projects anteriorly under right lobe; spleen sits posterolaterally in LUQ; stomach anteriorly.\n• IVC lies to the RIGHT of vertebral body; Abdominal aorta lies slightly LEFT; SMA emerges anteriorly from aorta surrounded by bright retroperitoneal fat, with left renal vein crossing between aorta and SMA.\n• Pancreas drapes horizontally over aorta/IVC; kidneys flank L1–L2 with psoas major muscles medially."
+        },
+        {
+          "title": "5. Pelvic & neck cross-sectional landmarks",
+          "body": "• Neck axial CT (C6 level): anterior thyroid lobes flanking trachea with cricoid ring, esophagus directly behind trachea, carotid sheath (CCA medial, IJV lateral, vagus posterior), vertebral body & spinal cord.\n• Male pelvis CT: pubic symphysis anteriorly, prostate/bladder base, seminal vesicles posterior to bladder, rectum posterior to prostate/Denonvilliers fascia, obturator internus lining lateral pelvic wall.\n• Female pelvis CT: uterus/cervix between bladder anteriorly and rectum posteriorly."
+        }
+      ]
+    },
+    {
+      "id": "practical",
+      "title": "Dissection and spotter skills",
+      "category": "Surface, sectional and practical anatomy",
+      "summary": "Systematic 4-step spotter answering method, limb bone side-determination rules, viscera orientation, and high-yield viva traps.",
+      "sections": [
+        {
+          "title": "1. The 4-step spotter & viva formula",
+          "body": "• Step 1 — Identify the specimen/region (e.g., 'Left humerus' or 'Sagittal section of pelvis').\n• Step 2 — State its anatomical orientation briefly.\n• Step 3 — Name the exact pinned/colored structure concisely.\n• Step 4 — Give 1–2 crisp high-yield facts (attachment, blood/nerve supply, relationship, or classic lesion). Never leave an answer blank or vague."
+        },
+        {
+          "title": "2. Rapid side-determination of limb bones",
+          "body": "• Clavicle: medial end thick/quadrilateral, lateral flat; medial 2/3 convex anteriorly; subclavian groove inferiorly.\n• Scapula: glenoid lateral, spine posterior, inferior angle down.\n• Humerus: head medial/up, bicipital groove anterior, olecranon fossa posterior.\n• Radius: small disc head up, styloid process lateral/down, dorsal Lister's tubercle posterior.\n• Ulna: olecranon/trochlear notch anterior/up, styloid process medial/down, sharp interosseous border lateral.\n• Femur: head medial/up, shaft convex anteriorly, linea aspera posterior.\n• Tibia: medial malleolus medial/down, sharp shin border anterior, fibular facet lateral."
+        },
+        {
+          "title": "3. Viscera & specimen orientation checks",
+          "body": "• Heart: apex left/down/forward, pulmonary trunk & coronary sulcus anterior, LA + 4 pulmonary veins + IVC posterior.\n• Lung: sharp anterior border, thick rounded posterior border, oblique fissure down-and-forward; count lobes & hilar arrangement (Right = 3 lobes, eparterial bronchus highest; Left = 2 lobes, cardiac notch).\n• Kidney: ureter/pelvis posterior & directed downward; renal vein most anterior at hilum.\n• Liver: thick rounded posterior surface with IVC groove; sharp inferior border; gallbladder fossa inferior-anterior."
+        },
+        {
+          "title": "4. Classic viva pairings to keep on your tongue",
+          "body": "• Surgical neck humerus -> Axillary nerve (deltoid).\n• Midshaft humerus -> Radial nerve (wrist drop).\n• Medial epicondyle / Guyon's canal -> Ulnar nerve (claw hand).\n• Fibular neck -> Common fibular nerve (foot drop).\n• Superior pole thyroid -> External laryngeal nerve; Inferior pole -> Recurrent laryngeal nerve.\n• Pterion trauma -> Middle meningeal artery (epidural hematoma)."
+        },
+        {
+          "title": "5. Dissection planes & high-yield spotter traps",
+          "body": "• Classic 'look-alike' spotter pairs:\n  - Median nerve vs Ulnar nerve at elbow: median lies medial to brachial artery in cubital fossa; ulnar passes posterior to medial epicondyle.\n  - Phrenic nerve vs Vagus nerve in thorax: BOTH pass anterior to/behind lung root? Remember: Phrenic passes ANTERIOR to lung root along pericardium; Vagus passes POSTERIOR to lung root!\n  - Left vs Right recurrent laryngeal nerve: Left hooks aortic arch; Right hooks right subclavian artery.\n  - Ilioinguinal nerve runs INSIDE inguinal canal; Iliohypogastric stays above."
         }
       ]
     }

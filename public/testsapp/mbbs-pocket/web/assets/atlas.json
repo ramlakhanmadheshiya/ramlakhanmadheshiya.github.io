@@ -4166,19 +4166,6 @@
     "fact": ""
   },
   {
-    "id": "skin",
-    "name": "Skin",
-    "concepts": [
-      "FMA7163"
-    ],
-    "region": "Entire body",
-    "layer": "Surface",
-    "lesson": "orientation",
-    "function": "Forms an external protective barrier.",
-    "description": "Use the contour to locate superficial landmarks, then hide this layer to inspect deeper structures.",
-    "fact": ""
-  },
-  {
     "id": "inferior-vena-cava",
     "name": "Inferior vena cava",
     "concepts": [

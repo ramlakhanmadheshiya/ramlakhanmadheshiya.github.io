@@ -1,4 +1,4 @@
-const cacheName = 'mbbs-pocket-0.3.0';
+const cacheName = 'mbbs-pocket-0.4.0';
 const shell = [
   './', './index.html', './styles.css', './app.js', './assets/curriculum.txt',
   './assets/curriculum-questions.json', './assets/shoulder.json', './assets/atlas.json',
