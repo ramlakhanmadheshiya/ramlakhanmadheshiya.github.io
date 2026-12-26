@@ -12,7 +12,7 @@
     // Apply the saved theme before first paint (no flash)
     try { var t = localStorage.getItem("ghtrack_theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
   </script>
-  <link rel="stylesheet" href="./app.css?v=9e70eb1021" />
+  <link rel="stylesheet" href="./app.css?v=12472c850d" />
 </head>
 <body>
   <header class="app-header">
@@ -133,7 +133,6 @@
       <div class="sync" id="sync">
         <span class="sync-dot"></span>
         <span id="stream-text">Loading…</span>
-        <button type="button" class="sync-action" id="btn-load-full" hidden>Load full history</button>
         <button type="button" class="sync-action sync-token-cta" id="btn-sync-token" hidden>Add free token</button>
         <div class="sync-bar"><div class="sync-fill" id="stream-progress-fill"></div></div>
       </div>
@@ -464,6 +463,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="./app.js?v=9e70eb1021"></script>
+  <script src="./app.js?v=12472c850d"></script>
 </body>
 </html>
